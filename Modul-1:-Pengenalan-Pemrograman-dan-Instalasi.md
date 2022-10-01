@@ -4,7 +4,7 @@
 * Pengenalan Github
 * Pengenalan Hackerrank
 * Input & Output
-# Pengenalan Algoritma dan Pemrograman (#Pengenalan-Algoritma-dan-Pemrograman)
+# [Pengenalan Algoritma dan Pemrograman](#Pengenalan-Algoritma-dan-Pemrograman)
 ## Algoritma
 ```` Markdown
 Algoritma adalah sebuah prosedur yang berisi baris-baris langkah untuk
