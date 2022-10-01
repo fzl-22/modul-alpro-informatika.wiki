@@ -175,3 +175,65 @@ Output
 ```````
 a memiliki nilai = 3
 ```````
+
+Namun saat menginputkan teks yang mengadung **spasi**, maka akan terjadi error atau terpecah seperti contoh dibawah ini : 
+``````` C
+#include <stdio.h>
+
+int main () {
+    char name[20], web[30];
+    printf("Nama: ");
+    scanf("%s", &name);
+
+    printf("web: ");
+    scanf("%s", &web);
+
+    printf("Nama yang diinputkan: %s\n", name);
+    printf("Web yang diinputkan: %s\n", web);
+   
+    return 0;
+}
+```````
+Input 
+```````
+nama: git hub  // git hub merupakan imputan
+web:           // tidak menerima inputan karena sudah menerima inputan sebelumnya
+```````
+Output
+```````
+Nama yang diinputkan: git
+Web yang diinputkan: hub
+```````
+untuk mengatasi masalah tersebut, kita ubah format pada `scanf()` menjadi sebagai berikut : 
+``````` 
+printf("Nama: ");
+scanf("%[^\n]s", &name);
+```````
+dan setelah menambahkan format sesuai contoh diatas, maka dibawahnya ditambahkan fungsi `fflush(stdin);` karena akan terjadi error apabila terdapat inputan selain contoh diatas.
+``````` C
+#include <stdio.h>
+
+int main () {
+    char name[20], web[30];
+    printf("Nama: ");
+    scanf("%s", &name);
+    fflush(stdin);
+    printf("web: ");
+    scanf("%s", &web);
+
+    printf("Nama yang diinputkan: %s\n", name);
+    printf("Web yang diinputkan: %s\n", web);
+   
+    return 0;
+}
+```````
+Input 
+```````
+nama: git hub          // git hub merupakan imputan
+web: www.github.com    // www.github.com merupakan inputan
+```````
+Output
+```````
+Nama yang diinputkan: git hub
+Web yang diinputkan: www.github.com
+```````
