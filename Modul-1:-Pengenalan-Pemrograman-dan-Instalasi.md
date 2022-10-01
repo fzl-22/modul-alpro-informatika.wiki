@@ -5,7 +5,7 @@
 
 # Pengenalan Algoritma dan Pemrograman
 ```` Markdown
-Algoritma adalah sebuah barisan *terhingga* dari instruksi-instruksi
+Algoritma adalah sebuah barisan **terhingga** dari instruksi-instruksi
 untuk menyelesaikan suatu masalah. (Kenneth H. Rosen)
 ````
 
