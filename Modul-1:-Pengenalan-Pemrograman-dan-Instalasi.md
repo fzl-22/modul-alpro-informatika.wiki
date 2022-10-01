@@ -1,8 +1,8 @@
-# Daftar Isi
-* Pengenalan Pemrograman
+## Daftar Isi
 * Instalasi IDE (Integrated Development Environment)
+* Pengenalan Github
 * Pengenalan Hackerrank
-
+* Input & Output
 # Pengenalan Algoritma dan Pemrograman
 ```` Markdown
 Algoritma adalah sebuah prosedur yang berisi baris-baris langkah untuk
