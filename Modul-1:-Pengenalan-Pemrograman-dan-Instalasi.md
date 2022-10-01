@@ -1,5 +1,5 @@
 ## Daftar Isi
-* Pengenalan algoritma dan pemrogramman
+* 
 * Instalasi IDE (Integrated Development Environment)
 * Pengenalan Github
 * Pengenalan Hackerrank
