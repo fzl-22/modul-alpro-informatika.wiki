@@ -136,3 +136,5 @@ note : <br/>
 `%s` digunakan untuk tipe data `string` <br/>
 ## Input Dasar
 ### Fungsi `scanf()`
+
+![format Input User](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/formatInput.png)
