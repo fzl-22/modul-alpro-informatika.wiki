@@ -14,7 +14,7 @@ IDE singkatan dari Integrated Development Environment merupakan program komputer
 
 
 
-```````
+``````` C
 #include <stdio.h>
 
 int main()
