@@ -41,14 +41,15 @@ Berikut merupakan IDE bahasa C/C++ yang dapat digunakan :
 Dalam pemograman, kita dapat memasukkan(_input_) data ke dalam program dan dapat mengeluarkan (_output_) data. Operasi _input_ dan _output_ dilakukan dengan menggunakan fungsi-fungsi yang ada pada library `<stdio.h>`. Sebelum itu, mari kita mengenal struktur utama program C.
 ``````C
 #include <stdio.h> //header file
-
+// global declaration
 int main() // fungsi utama (main)
 { // pembuka fungsi utama
    printf("Hello World\n"); //statement
    return 0; //statement
 } // penutup fungsi utama
 ``````
-
+Keterangan:
+1. Header file. File dengan ekstensi `.h` dan memiliki preprocessor directive (`c #include`) 
 ## Output Dasar
 ### Fungsi `printf()`
 Fungsi `printf()` merupakan fungsi untu menampilkan output ke layar komputer. Fungsi ini terdapat pada library `stdio.h`, untuk itu kita diharuskan untuk menulis `#include <stdio.h>` dibagian atas program agar fungsi ini dapat digunakan.
