@@ -40,6 +40,7 @@ Berikut merupakan IDE bahasa C/C++ yang dapat digunakan :
 
 # # Pengenalan Github
 # Pengenalan Hackerrank
+![image](https://user-images.githubusercontent.com/96810584/193409653-1f7572b3-7a6d-4029-aa9b-0f27d2cdd794.png)
 
 Selain IDE dan _version control system_, kita juga membutuhkan platform untuk mengasah kemampuan pemrograman kita. [Hackerrank](https://www.hackerrank.com/) merupakan satu dari sekian banyak platform tersebut. Kita akan menggunakan Hackerrank untuk menunjang kegiatan praktikum Algoritma dan Pemrograman di Informatika. Berikut adalah tutorial mengakses Hackerrank:
 
