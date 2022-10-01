@@ -19,10 +19,8 @@ Dalam hal ini, maka sebuah algoritma harus memenuhi persyaratan-persyaratan beri
 Berikut ini adalah contoh algoritma sederhana: [[https://twitter.com/tokopedia/status/1286596493726511105]]. Mari kita analisis!
 
 `````
-Bahasa pemrograman adalah bahasa komputer, yaitu bahasa yang 
-menerjemahkan bahasa manusia (natural language) menjadi bahasa
-mesin (machine language) untuk mengimplementasikan suatu algoritma 
-ke dalam komputer
+Bahasa pemrograman adalah bahasa yang menerjemahkan bahasa manusia (natural language) menjadi bahasa
+mesin (machine language) untuk mengimplementasikan suatu algoritma ke dalam komputer
 `````
 Bahasa pemrograman berbentuk istilah-istilah atau kata kunci yang memiliki maksud tertentu. Contoh bahasa pemrograman antara lain : C, C++, Java, PHP, Python, dll. Dalam buku ini bahasa pemrograman yang kita gunakan adalah C. Kenapa C? karena C merupakan bahasa yang paling dasar yang mendekati dengan bahasa mesin komputer. Setiap instruksi di C berupa case sensitive.
 
