@@ -3,35 +3,35 @@ Repository ini berisi modul - modul Algoritma dan Pemrograman, yang dibuat untuk
 - Informatika ITTS
 
 # Daftar Modul
-## Modul 1: Pengenalan Pemrograman dan Instalasi
+### Modul 1: Pengenalan Pemrograman dan Instalasi
 * Tutorial Instalasi IDE 
 * Pengenalan HackerRank
 * Pengenalan Github
 * input & output
-## Modul 2: Pengenalan Bahasa C
+### Modul 2: Pengenalan Bahasa C
 * Struktur Bahasa C 
 * Tipe Data & Variabel
 * Operasi Aritmatika
 * Operator Logical/Relasional
-## Modul 3: Array dan String
+### Modul 3: Array dan String
 * Array 1 Dimensi
 * Array 2 Dimensi
 * String
-## Modul 4: Percabangan
+###  Modul 4: Percabangan
 * if
 * if else
 * if, else-if
 * switch case
 * Nested if else
-## Modul 5: Array dan String
+### Modul 5: Perulangan 
 * Array 1 Dimensi
 * Array 2 Dimensi
 * String
-## Modul 6: Array dan String
+### Modul 6: Fungsi dan Prosedur
 * Array 1 Dimensi
 * Array 2 Dimensi
 * String
-## Modul 7: Array dan String
+### Modul 7: Array dan String
 * Array 1 Dimensi
 * Array 2 Dimensi
 * String
