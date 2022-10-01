@@ -24,7 +24,8 @@ Berikut ini adalah contoh algoritma sederhana: [[https://twitter.com/tokopedia/s
 Pemrograman adalah pemberian instruksi kepada komputer untuk melakukan suatu tugas tertentu.
 `````
 Instruksi-instruksi tersebut dituliskan dalam bentuk barisan kode dengan menggunakan bahasa pemrograman. Bahasa pemrograman memungkinkan manusia untuk menuliskan suatu perintah yang dapat dipahami oleh komputer. Menurut _Online Historical Encyclopaedia of Programming Languages_, ada 8945 bahasa pemrograman yang pernah dibuat oleh manusia. Beberapa di antaranya sangat populer, seperti Python, Javascript, PHP, dan tentunya bahasa yang akan kita gunakan nanti, yaitu bahasa C.
-Bahasa pemrograman berbentuk istilah-istilah atau kata kunci yang memiliki maksud tertentu. Contoh bahasa pemrograman antara lain : C, C++, Java, PHP, Python, dll. Dalam buku ini bahasa pemrograman yang kita gunakan adalah C. Kenapa C? karena C merupakan bahasa yang paling dasar yang mendekati dengan bahasa mesin komputer. Setiap instruksi di C berupa case sensitive.
+
+Kenapa kita menggunakan bahasa C? karena C merupakan bahasa yang paling dasar yang mendekati dengan bahasa mesin (machine language). Setiap instruksi di C berupa case sensitive. Selain itu, bahasa C termasuk dalam bahasa yang paling teroptimasi.
 
 # Instalasi IDE (Integrated Development Environment)
 ### IDE(Integrated Development Environment)
