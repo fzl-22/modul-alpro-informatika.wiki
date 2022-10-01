@@ -2,7 +2,7 @@
 * [Pengenalan Algoritma dan Pemrograman](#pengenalan-algoritma-dan-pemrograman)
 * [Instalasi IDE](#instalasi-ide)
 * [Input & Output](#io)
-* [Pengenalan Hackerrank](#hackerrank)
+* [Pengenalan HackerRank](#hackerrank)
 # Pengenalan Algoritma dan Pemrograman
 ### Algoritma
 ```` Markdown
