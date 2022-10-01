@@ -31,7 +31,7 @@ Kenapa kita menggunakan bahasa C? karena C merupakan bahasa yang paling mendekat
 ### IDE(Integrated Development Environment)
 IDE singkatan dari Integrated Development Environment merupakan program komputer sebagai lingkungan pengembangan aplikasi atau program komputer yang memiliki beberapa fasilitas yang diperlukan dalam pembangunan perangkat lunak. Tujuan dari IDE adalah untuk menyediakan semua utilitas yang diperlukan dalam membangun perangkat lunak.
 
-# Pengenalan Github
+# # Pengenalan Github
 # Pengenalan Hackerrank
 # Input & Output
 
