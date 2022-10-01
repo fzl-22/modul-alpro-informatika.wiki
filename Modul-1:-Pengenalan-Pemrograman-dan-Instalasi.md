@@ -4,7 +4,11 @@
 * Pengenalan Hackerrank
 
 # Pengenalan Pemrograman
-Berdasarkan KBBI, pemrograman adalah aktivitas untuk memberikan perintah kepada komputer.
+Berdasarkan KBBI, program adalah urutan perintah yang diberikan kepada computer untuk melaksanakan tugas tertentu.
+sedangkan Sedangkan Bahasa pemrograman adalah bahasa yang dimengerti komputer untuk melaksanakan perintah tertentu. 
+Jadi dengan bahasa pemrograman, kita dapat menuliskan perintah-perintah yang akan dilaksanakan komputer.
+
+
 
 ```````
 #include <stdio.h>
