@@ -2,6 +2,9 @@ Repository ini berisi modul-modul mata kuliah Algoritma dan Pemrograman Informat
 
 # Daftar Modul
 ## Modul 1: Pengenalan Pemrograman dan Instalasi
+* Pengenalan Pemrograman
+* Tutorial Instalasi IDE (Integrated Development Environment)
+* Pengenalan Hackerrank
 ## Modul 2: Pengenalan Bahasa C
 ## Modul 3: Array dan String
 # Peraturan Kelas
