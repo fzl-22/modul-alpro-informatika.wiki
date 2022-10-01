@@ -5,7 +5,8 @@
 
 # Pengenalan Algoritma dan Pemrograman
 ```` Markdown
-Algoritma adalah sebuah prosedur yang berisi baris-baris langkah untuk melakukan komputasi atau menyelesaikan suatu masalah. (Kenneth H. Rosen)
+Algoritma adalah sebuah prosedur yang berisi baris-baris langkah untuk
+melakukan komputasi atau menyelesaikan suatu masalah. (Kenneth H. Rosen)
 ````
 Dalam hal ini, maka sebuah algoritma harus memenuhi persyaratan-persyaratan berikut:
 * Terhingga (_finite_)
