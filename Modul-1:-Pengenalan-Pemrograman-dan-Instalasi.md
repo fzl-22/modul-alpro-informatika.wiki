@@ -5,7 +5,7 @@
 
 # Pengenalan Algoritma dan Pemrograman
 ````
-Algoritma adalah sebuah **barisan terhingga** dari **instruksi-instruksi** untuk **menyelesaikan suatu masalah**. (Kenneth H. Rosen)
+Algoritma adalah sebuah *barisan terhingga* dari **instruksi-instruksi** untuk **menyelesaikan suatu masalah**. (Kenneth H. Rosen)
 ````
 
 Bahasa pemrograman berbentuk istilah-istilah atau kata kunci yang memiliki maksud tertentu. Contoh bahasa pemrograman antara lain : C, C++, Java, PHP, Python, dll. Dalam buku ini bahasa pemrograman yang kita gunakan adalah C. Kenapa C? karena C merupakan bahasa yang paling dasar yang mendekati dengan bahasa mesin komputer. Setiap instruksi di C atau Langkah-langkah harus dituliskan dengan detail
