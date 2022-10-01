@@ -1,9 +1,9 @@
 # Daftar Isi
 * [Pengenalan Algoritma dan Pemrograman](#Pengenalan-Algoritma-dan-Pemrograman)
-* Instalasi IDE (Integrated Development Environment)
-* Pengenalan Github
-* Pengenalan Hackerrank
-* Input & Output
+* [Instalasi IDE (Integrated Development Environment)](#Instalasi-IDE)
+* [Pengenalan Github](#github)
+* [Pengenalan Hackerrank](#hackerrank)
+* [Input & Output](#io)
 # [Pengenalan Algoritma dan Pemrograman](#Pengenalan-Algoritma-dan-Pemrograman)
 ## Algoritma
 ```` Markdown
