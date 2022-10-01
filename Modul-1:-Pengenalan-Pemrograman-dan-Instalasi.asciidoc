@@ -8,7 +8,7 @@ Berdasarkan KBBI, pemrograman adalah aktivitas untuk memberikan perintah kepada 
 
 
 `
-#include <stdio.h>
+include <stdio.h>
 
 int main()
 {
