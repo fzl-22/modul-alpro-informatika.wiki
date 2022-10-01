@@ -1,6 +1,6 @@
 Repository ini berisi modul - modul Algoritma dan Pemrograman, yang dibuat untuk menunjang proses belajar mengajar dalam praktikum mata kuliah Algoritma dan Pemrograman
 
-> Informatika ITTS
+-- Informatika ITTS
 
 # Daftar Modul
 ### Modul 1: Pengenalan Pemrograman dan Instalasi
