@@ -1,1 +1,1 @@
-Dibuat pada tahun 2022 oleh Asisten Praktikum Algoritma dan Pemrogramman
+Dibuat pada tahun 2022 oleh Tim Asisten Praktikum Algoritma dan Pemrograman Informatika, ITTelkom Surabaya
