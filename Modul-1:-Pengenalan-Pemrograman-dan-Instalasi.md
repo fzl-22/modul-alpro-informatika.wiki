@@ -147,5 +147,31 @@ note : <br/>
 `%s` digunakan untuk tipe data `string` <br/>
 ## Input Dasar
 ### Fungsi `scanf()`
+Input merupakan interaksi antara user dengan program, sehingga program dapat menerima data yang diberikan oleh user dan disimpan di suatu variabel. Pada bahasa C, fungsi yang digunakan untuk menerima inputan dari user yakni `scanf()`. Pada fungsi ini, kita menggunakan **Format Specifier**.<br/>
+Perhatikan Format dibawah ini : <br/>
+![format Input User](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/formatInput.png)<br/>
+* fungsi `scanf()` merupakan fungsi untuk mengambil input dari keyboard
+* `"Format"` yang diberikan tergantung dari jenis tipe data apa yang ingin kita ambil.
+* `&` merupakan simbol untuk mengambil alamat memori dari variabel.
+* `var` merupakan variabel yang digunakan untuk menyimpan inputan user.
 
-![format Input User](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/formatInput.png)
+coba perhatikan contoh dibawah ini : <br/>
+``````` C
+#include <stdio.h>
+
+int main()
+{
+   int a;
+   scanf("%d", &a);
+   printf("angka a = %d", a);
+   return 0;
+}
+```````
+Input
+```````
+3
+```````
+Output
+```````
+a memiliki nilai = 3
+```````
