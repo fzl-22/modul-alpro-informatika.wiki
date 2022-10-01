@@ -49,7 +49,7 @@ int main() // fungsi utama (main)
 } // penutup fungsi
 ``````
 | Struktur | Keterangan |
-|----|----|
+|:----:|:----|
 |**Header File**|File dengan ekstensi `.h` dan memiliki preprocessor directive (`#include`). Dalam kasus ini, `#include <stdio.h>` berarti program menyertakan _header file_' `<stdio.h>` yang memungkinkan program untuk melakukan operasi input dan output standar.|
 |**Global Declaration**|Tempat di mana variabel global, kelas, prosedur, dan fungsi dapat dideklarasikan.|
 |**Fungsi Utama**|Fungsi `int main()` adalah fungsi utama, yaitu fungsi yang akan dieksekusi terlebih dahulu oleh compiler.|
