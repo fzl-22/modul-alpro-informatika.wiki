@@ -31,6 +31,13 @@ Kenapa kita menggunakan bahasa C? karena C merupakan bahasa yang paling mendekat
 ### IDE(Integrated Development Environment)
 IDE singkatan dari Integrated Development Environment merupakan program komputer sebagai lingkungan pengembangan aplikasi atau program komputer yang memiliki beberapa fasilitas yang diperlukan dalam pembangunan perangkat lunak. Tujuan dari IDE adalah untuk menyediakan semua utilitas yang diperlukan dalam membangun perangkat lunak.
 
+Berikut merupakan IDE bahasa C/C++ yang dapat digunakan :
+* [Code::Block](https://www.codeblocks.org/downloads/binaries/#imagesoswindows48pnglogo-microsoft-windows)
+* [Dev C++](https://www.bloodshed.net/)
+* [Visual Studio Code](https://code.visualstudio.com/)
+* [MinGW](https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/mingw-builds/8.1.0/threads-win32/seh/)
+
+
 # # Pengenalan Github
 # Pengenalan Hackerrank
 # Input & Output
