@@ -4,8 +4,8 @@
 * [Pengenalan Github](#github)
 * [Pengenalan Hackerrank](#hackerrank)
 * [Input & Output](#io)
-# [Pengenalan Algoritma dan Pemrograman](#Pengenalan-Algoritma-dan-Pemrograman)
-## Algoritma
+# Pengenalan Algoritma dan Pemrograman
+### Algoritma
 ```` Markdown
 Algoritma adalah sebuah prosedur yang berisi baris-baris langkah untuk
 melakukan komputasi atau menyelesaikan suatu masalah. (Kenneth H. Rosen)
@@ -19,7 +19,7 @@ Dalam hal ini, maka sebuah algoritma harus memenuhi persyaratan-persyaratan beri
 
 BMari kita analisis contoh algoritma sederhana berikut ini: [[https://twitter.com/tokopedia/status/1286596493726511105]].
 
-## Pemrograman
+### Pemrograman
 `````
 Pemrograman adalah pemberian instruksi kepada komputer untuk melakukan suatu tugas tertentu.
 `````
@@ -27,13 +27,13 @@ Instruksi-instruksi tersebut dituliskan dalam bentuk barisan kode dengan menggun
 
 Kenapa kita menggunakan bahasa C? karena C merupakan bahasa yang paling mendekati dengan bahasa mesin (__machine language__). Setiap instruksi di C berupa __case sensitive__. Selain itu, C adalah bahasa pemrograman yang paling cepat dan efisien.
 
-# [Instalasi Integrated Development Environment](#Instalasi-IDE)
+# Instalasi Integrated Development Environment
 ### IDE(Integrated Development Environment)
 IDE singkatan dari Integrated Development Environment merupakan program komputer sebagai lingkungan pengembangan aplikasi atau program komputer yang memiliki beberapa fasilitas yang diperlukan dalam pembangunan perangkat lunak. Tujuan dari IDE adalah untuk menyediakan semua utilitas yang diperlukan dalam membangun perangkat lunak.
 
-# [Pengenalan Github](#github)
-# [Pengenalan Hackerrank](#hackerrank)
-# [Input & Output](#io)
+# Pengenalan Github
+# Pengenalan Hackerrank
+# Input & Output
 
 ``````` C
 #include <stdio.h>
