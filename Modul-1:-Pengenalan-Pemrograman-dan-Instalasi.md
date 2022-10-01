@@ -48,12 +48,13 @@ int main() // fungsi utama (main)
    return 0; //statement
 } // penutup fungsi
 ``````
-Keterangan:
-1. **Header File**. File dengan ekstensi `.h` dan memiliki preprocessor directive (`#include`). Dalam kasus ini, '#include <stdio.h>' berarti program menyertakan _header file_' `<stdio.h>` yang memungkinkan program untuk melakukan operasi input dan output standar.
-2. **Global Declaration**. Tempat di mana variabel global, kelas, prosedur, dan fungsi dapat dideklarasikan.
-3. **Fungsi Utama**. Fungsi `int main()` adalah fungsi utama, yaitu fungsi yang akan dieksekusi terlebih dahulu oleh compiler.
-4. **Pembuka dan Penutup Fungsi**. Simbol `{` dan `}` secara berturut-turut merupakan awal dan akhir sebuah fungsi. Di antara kedua simbol tersebut, terdapat tubuh fungsi (_function body_) yang berisikan statement dari fungsi tersebut.
-5. **Statement**. Sebaris program yang berisi perintah tertentu dan diakhiri oleh simbol semicolon (`;`). Dalam kasus ini, `printf("Hello World\n");` memerintahkan komputer untuk mencetak string bertuliskan "Hello World" dan baris baru (\n). Sedangkan, `return 0` pada fungsi main memerintahkan untuk mengakhiri program.
+| Struktur | Keterangan |
+|----|----|
+|**Header File**|File dengan ekstensi `.h` dan memiliki preprocessor directive (`#include`). Dalam kasus ini, `#include <stdio.h>` berarti program menyertakan _header file_' `<stdio.h>` yang memungkinkan program untuk melakukan operasi input dan output standar.|
+|**Global Declaration**|Tempat di mana variabel global, kelas, prosedur, dan fungsi dapat dideklarasikan.|
+|**Fungsi Utama**|Fungsi `int main()` adalah fungsi utama, yaitu fungsi yang akan dieksekusi terlebih dahulu oleh compiler.|
+|**Pembuka dan Penutup Fungsi**|Simbol `{` dan `}` secara berturut-turut merupakan awal dan akhir sebuah fungsi. Di antara kedua simbol tersebut, terdapat tubuh fungsi (_function body_) yang berisikan statement dari fungsi tersebut.|
+|**Statement**|Sebaris program yang berisi perintah tertentu dan diakhiri oleh simbol semicolon (`;`). Dalam kasus ini, `printf("Hello World\n");` memerintahkan komputer untuk mencetak string bertuliskan "Hello World" dan baris baru (\n). Sedangkan, `return 0` pada fungsi main memerintahkan untuk mengakhiri program.|
  
 ## Output Dasar
 ### Fungsi `printf()`
