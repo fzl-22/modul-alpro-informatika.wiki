@@ -1,13 +1,11 @@
-Repository ini berisi modul - modul Algoritma dan Pemrograman, yang dibuat untuk menunjang proses belajar mengajar dalam praktikum mata kuliah Algoritma dan Pemrograman.
-
--- Informatika ITTS
+Repository ini berisi modul-modul praktikum mata kuliah Algoritma dan Pemrograman, Program Studi Informatika, ITTelkom Surabaya.
 
 # Daftar Modul
-### Modul 1: Pengenalan Pemrograman dan Instalasi
-* Tutorial Instalasi IDE 
+### Modul 1: Pengenalan Pemrograman dan Instalasi IDE
+* Pengenalan Algoritma dan Pemrograman 
+* Input & Output
 * Pengenalan HackerRank
 * Pengenalan Github
-* input & output
 ### Modul 2: Pengenalan Bahasa C
 * Struktur Bahasa C 
 * Tipe Data & Variabel
