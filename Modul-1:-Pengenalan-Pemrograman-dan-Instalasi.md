@@ -1,4 +1,4 @@
-## Daftar Isi
+# Daftar Isi
 * Pengenalan Algoritma dan Pemrograman
 * Instalasi IDE (Integrated Development Environment)
 * Pengenalan Github
