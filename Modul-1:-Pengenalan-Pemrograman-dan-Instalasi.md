@@ -1,9 +1,8 @@
 # Daftar Isi
 * [Pengenalan Algoritma dan Pemrograman](#pengenalan-algoritma-dan-pemrograman)
 * [Instalasi IDE](#instalasi-ide)
-* [Pengenalan Github](#github)
-* [Pengenalan Hackerrank](#hackerrank)
 * [Input & Output](#io)
+* [Pengenalan Hackerrank](#hackerrank)
 # Pengenalan Algoritma dan Pemrograman
 ### Algoritma
 ```` Markdown
@@ -50,11 +49,11 @@ int main() // fungsi utama (main)
 ``````
 | Struktur | Keterangan |
 |:----:|:----|
-|**Header File**|File dengan ekstensi `.h` dan memiliki preprocessor directive (`#include`). Dalam kasus ini, `#include <stdio.h>` berarti program menyertakan _header file_' `<stdio.h>` yang memungkinkan program untuk melakukan operasi input dan output standar.|
-|**Global Declaration**|Tempat di mana variabel global, kelas, prosedur, dan fungsi dapat dideklarasikan.|
-|**Fungsi Utama**|Fungsi `int main()` adalah fungsi utama, yaitu fungsi yang akan dieksekusi terlebih dahulu oleh compiler.|
-|**Pembuka dan Penutup Fungsi**|Simbol `{` dan `}` secara berturut-turut merupakan awal dan akhir sebuah fungsi. Di antara kedua simbol tersebut, terdapat tubuh fungsi (_function body_) yang berisikan statement dari fungsi tersebut.|
-|**Statement**|Sebaris program yang berisi perintah tertentu dan diakhiri oleh simbol semicolon (`;`). Dalam kasus ini, `printf("Hello World\n");` memerintahkan komputer untuk mencetak string bertuliskan "Hello World" dan baris baru (\n). Sedangkan, `return 0` pada fungsi main memerintahkan untuk mengakhiri program.|
+|Header File|File dengan ekstensi `.h` dan memiliki preprocessor directive (`#include`). Dalam kasus ini, `#include <stdio.h>` berarti program menyertakan _header file_' `<stdio.h>` yang memungkinkan program untuk melakukan operasi input dan output standar.|
+|Global Declaration|Tempat di mana variabel global, kelas, prosedur, dan fungsi dapat dideklarasikan.|
+|Fungsi Utama|Fungsi `int main()` adalah fungsi utama, yaitu fungsi yang akan dieksekusi terlebih dahulu oleh compiler.|
+|Pembuka dan Penutup Fungsi|Simbol `{` dan `}` secara berturut-turut merupakan awal dan akhir sebuah fungsi. Di antara kedua simbol tersebut, terdapat tubuh fungsi (_function body_) yang berisikan statement dari fungsi tersebut.|
+|Statement|Sebaris program yang berisi perintah tertentu dan diakhiri oleh simbol semicolon (`;`). Dalam kasus ini, `printf("Hello World\n");` memerintahkan komputer untuk mencetak string bertuliskan "Hello World" dan baris baru (\n). Sedangkan, `return 0` pada fungsi main memerintahkan untuk mengakhiri program.|
  
 ## Output Dasar
 ### Fungsi `printf()`
