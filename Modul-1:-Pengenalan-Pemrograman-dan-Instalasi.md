@@ -5,6 +5,7 @@
 * Pengenalan Hackerrank
 * Input & Output
 # Pengenalan Algoritma dan Pemrograman (#Pengenalan-Algoritma-dan-Pemrograman)
+## Algoritma
 ```` Markdown
 Algoritma adalah sebuah prosedur yang berisi baris-baris langkah untuk
 melakukan komputasi atau menyelesaikan suatu masalah. (Kenneth H. Rosen)
@@ -18,10 +19,11 @@ Dalam hal ini, maka sebuah algoritma harus memenuhi persyaratan-persyaratan beri
 
 Berikut ini adalah contoh algoritma sederhana: [[https://twitter.com/tokopedia/status/1286596493726511105]]. Mari kita analisis!
 
+## Pemrograman
 `````
-Bahasa pemrograman adalah bahasa yang menerjemahkan bahasa manusia (natural language) menjadi bahasa
-mesin (machine language) untuk mengimplementasikan suatu algoritma ke dalam komputer
+Pemrograman adalah pemberian instruksi kepada komputer untuk melakukan suatu tugas tertentu.
 `````
+Instruksi-instruksi tersebut dituliskan dalam bentuk barisan kode dengan menggunakan bahasa pemrograman. Bahasa pemrograman memungkinkan manusia untuk menuliskan suatu perintah yang dapat dipahami oleh komputer. Menurut _Online Historical Encyclopaedia of Programming Languages_, ada 8945 bahasa pemrograman yang pernah dibuat oleh manusia. Beberapa di antaranya sangat populer, seperti Python, Javascript, PHP, dan tentunya bahasa yang akan kita gunakan nanti, yaitu bahasa C.
 Bahasa pemrograman berbentuk istilah-istilah atau kata kunci yang memiliki maksud tertentu. Contoh bahasa pemrograman antara lain : C, C++, Java, PHP, Python, dll. Dalam buku ini bahasa pemrograman yang kita gunakan adalah C. Kenapa C? karena C merupakan bahasa yang paling dasar yang mendekati dengan bahasa mesin komputer. Setiap instruksi di C berupa case sensitive.
 
 # Instalasi IDE (Integrated Development Environment)
