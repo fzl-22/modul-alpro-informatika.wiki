@@ -41,6 +41,25 @@ Berikut merupakan IDE bahasa C/C++ yang dapat digunakan :
 # # Pengenalan Github
 # Pengenalan Hackerrank
 # Input & Output
+Dalam pemograman, kita dapat memasukkan(_input_) data ke dalam program dan dapat mengeluarkan(_output_) data. Operasi _input output_ dilakukan denan menggunakan function yang ada pada library `<stdio.h>` 
+
+## Output Dasar
+### Fungsi `printf()`
+Fungsi `printf()` merupakan fungsi untu menampilkan output ke layar komputer. Fungsi ini terdapat pada library `stdio.h`, untuk itu kita diharuskan untuk menulis `#include <stdio.h>` dibagian atas program agar fungsi ini dapat digunakan.
+
+``````` C
+#include <stdio.h>
+
+int main()
+{
+   printf("ini adalah sebuah string");
+   return 0;
+}
+```````
+Output
+```````
+ini adalah sebuah string
+```````
 
 ``````` C
 #include <stdio.h>
