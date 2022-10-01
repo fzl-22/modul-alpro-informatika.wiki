@@ -6,4 +6,7 @@
 # Pengenalan Pemrograman
 Berdasarkan KBBI, pemrograman adalah aktivitas untuk memberikan perintah kepada komputer.
 
+```````
+print("Hello world")
 
+```````
