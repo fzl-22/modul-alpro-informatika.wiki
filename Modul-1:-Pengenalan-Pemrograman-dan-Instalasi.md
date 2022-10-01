@@ -196,7 +196,7 @@ int main () {
 }
 ```````
 Input 
-```````
+``````` C
 nama: git hub  // git hub merupakan imputan
 web:           // tidak menerima inputan karena sudah menerima inputan sebelumnya
 ```````
@@ -229,7 +229,7 @@ int main () {
 }
 ```````
 Input 
-```````
+``````` C
 nama: git hub          // git hub merupakan imputan
 web: www.github.com    // www.github.com merupakan inputan
 ```````
