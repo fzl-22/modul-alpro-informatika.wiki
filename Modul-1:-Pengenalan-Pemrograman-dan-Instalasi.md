@@ -184,7 +184,7 @@ int main () {
 Input 
 ``````` C
 nama: git hub  // git hub merupakan imputan
-web:           // tidak menerima inputan karena sudah menerima inputan sebelumnya
+web:           // tidak menerima inputan karena ketika menekan enter untuk input, enter tersebut dianggap input variabel string setelahnya
 ```````
 Output
 ```````
