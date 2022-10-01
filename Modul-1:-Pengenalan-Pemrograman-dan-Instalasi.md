@@ -9,10 +9,11 @@ Algoritma adalah sebuah prosedur yang berisi baris-baris langkah untuk
 melakukan komputasi atau menyelesaikan suatu masalah. (Kenneth H. Rosen)
 ````
 Dalam hal ini, maka sebuah algoritma harus memenuhi persyaratan-persyaratan berikut:
-* Terhingga (_finite_)
-* Jelas (_well-defined_)
+* Terhingga (_finiteness_)
+* Jelas (_definiteness_)
 * Memiliki masukan dan keluaran (_input and output_)
-* Efektif (_effective_)
+* Efektif (_effectiveness_)
+* Bersifat umum dan menghasilkan keluaran yang benar (_generality and correctness_)
 
 Bahasa pemrograman berbentuk istilah-istilah atau kata kunci yang memiliki maksud tertentu. Contoh bahasa pemrograman antara lain : C, C++, Java, PHP, Python, dll. Dalam buku ini bahasa pemrograman yang kita gunakan adalah C. Kenapa C? karena C merupakan bahasa yang paling dasar yang mendekati dengan bahasa mesin komputer. Setiap instruksi di C atau Langkah-langkah harus dituliskan dengan detail
 
