@@ -27,7 +27,7 @@ Instruksi-instruksi tersebut dituliskan dalam bentuk barisan kode dengan menggun
 
 Kenapa kita menggunakan bahasa C? karena C merupakan bahasa yang paling mendekati dengan bahasa mesin (machine language). Setiap instruksi di C berupa case sensitive. Selain itu, C adalah bahasa pemrograman yang paling cepat dan efisien.
 
-# (#Instalasi-IDE)
+# [Instalasi IDE (Integrated Development Environment)](#Instalasi-IDE)
 ### IDE(Integrated Development Environment)
 IDE singkatan dari Integrated Development Environment merupakan program komputer sebagai lingkungan pengembangan aplikasi atau program komputer yang memiliki beberapa fasilitas yang diperlukan dalam pembangunan perangkat lunak. Tujuan dari IDE adalah untuk menyediakan semua utilitas yang diperlukan dalam membangun perangkat lunak.
 
