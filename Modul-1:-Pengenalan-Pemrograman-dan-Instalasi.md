@@ -135,4 +135,4 @@ note : <br/>
 `%c` digunakan untuk tipe data `char` <br/>
 `%s` digunakan untuk tipe data `string` <br/>
 ## Input Dasar
-### Fungsi `printf()`
+### Fungsi `scanf()`
