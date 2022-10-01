@@ -108,35 +108,28 @@ ini adalah sebuah string
 aku belajar bahasa C
 Ini sangat menyenangkan
 ```````
-
-
-
-
-
-
-
-
-
-
-
-
-
+### Format Specifier
+default dari fungsi `printf()` selalu berupa string. untuk menampilkan nilai pada suatu tipe data dapat menggunakan **Format Specifier**. Setiap tipe data memiliki **Format Specifier** masing masing.
+```````
+printf("format",var);
+```````
+Sebagai contoh, kita mempunyai variabel int `a = 3`. untuk mencetak variabel tersebut, maka di dalam fungsi `printf()` dapat ditulis seperti ini :
 ``````` C
 #include <stdio.h>
 
 int main()
 {
-    int a,b;
-    printf("A : ");
-    scanf("%i\n", &a);
-    printf("B : ");
-    scanf("%i\n", &b);
-    
-    float hasil = (float) a/b;
-    
-    printf("hasilnya adalah : %.2f", hasil);
-
+    int a = 3;
+    printf("output a = %i",a);
     return 0;
 }
 
 ```````
+output
+```````
+output a = 3
+```````
+`%i` & `%d` digunakan untuk tipe data `int` <br/>
+`%f` digunakan untuk tipe data `float` <br/>
+`%c` digunakan untuk tipe data `char` <br/>
+`%s` digunakan untuk tipe data `string` <br/>
