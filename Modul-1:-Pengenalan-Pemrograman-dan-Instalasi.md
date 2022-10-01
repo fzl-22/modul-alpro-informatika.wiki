@@ -129,7 +129,10 @@ output
 ```````
 output a = 3
 ```````
+note : <br/>
 `%i` & `%d` digunakan untuk tipe data `int` <br/>
 `%f` digunakan untuk tipe data `float` <br/>
 `%c` digunakan untuk tipe data `char` <br/>
 `%s` digunakan untuk tipe data `string` <br/>
+## Input Dasar
+### Fungsi `printf()`
