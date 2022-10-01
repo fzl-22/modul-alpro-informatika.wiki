@@ -13,4 +13,3 @@ Berikut adalah peraturan yang harus dipatuhi di kelas praktikum ALPRO Informatik
 * Harus good looking
 * Harus jago assembly
 
-`Print Hello world`
