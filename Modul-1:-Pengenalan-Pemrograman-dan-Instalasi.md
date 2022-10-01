@@ -1,6 +1,6 @@
 # Daftar Isi
-* [Pengenalan Algoritma dan Pemrograman](#Pengenalan-Algoritma-dan-Pemrograman)
-* [Instalasi Integrated Development Environment](#Instalasi-IDE)
+* [Pengenalan Algoritma dan Pemrograman](#pengenalan-algoritma-dan-pemrograman)
+* [Instalasi Integrated Development Environment](#instalasi-ide)
 * [Pengenalan Github](#github)
 * [Pengenalan Hackerrank](#hackerrank)
 * [Input & Output](#io)
