@@ -2,7 +2,8 @@ Repository ini berisi modul-modul praktikum mata kuliah Algoritma dan Pemrograma
 
 # Daftar Modul
 ### Modul 1: Pengenalan Pemrograman dan Instalasi IDE
-* Pengenalan Algoritma dan Pemrograman 
+* Pengenalan Algoritma dan Pemrograman
+* Instalasi IDE
 * Input & Output
 * Pengenalan HackerRank
 * Pengenalan Github
