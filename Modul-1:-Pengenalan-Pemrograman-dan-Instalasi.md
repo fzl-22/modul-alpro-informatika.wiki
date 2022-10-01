@@ -41,7 +41,12 @@ Berikut merupakan IDE bahasa C/C++ yang dapat digunakan :
 # # Pengenalan Github
 # Pengenalan Hackerrank
 
-Selain IDE dan _version control system_, kita juga membutuhkan platform untuk mengasah kemampuan pemrograman kita. [Hackerrank](https://www.hackerrank.com/) merupakan satu dari sekian banyak platform tersebut. Kita akan menggunakan Hackerrank untuk menunjang kegiatan praktikum Algoritma dan Pemrograman di Informatika. Sebelum itu, silakan membuat akun terlebih dahulu dengan klik tautan di atas, kemudian pilih "**Sign Up and Code**". Setelah masuk ke **Dashboard**, scroll ke bawah hingga menemukan **Prepare by Topics**. Selanjutnya, pilih bahasa C.
+Selain IDE dan _version control system_, kita juga membutuhkan platform untuk mengasah kemampuan pemrograman kita. [Hackerrank](https://www.hackerrank.com/) merupakan satu dari sekian banyak platform tersebut. Kita akan menggunakan Hackerrank untuk menunjang kegiatan praktikum Algoritma dan Pemrograman di Informatika. Berikut adalah tutorial mengakses Hackerrank:
+
+1. Masuk ke [Hackerrank](https://www.hackerrank.com/).
+2. Pilih **Sign Up and Code**, kemudian pilih **Log In** jika sudah memiliki akun. Jika belum, pilih **Sign Up** dan isikan data diri yang diminta.
+3. Sesudah sampai di **Dashboard**, scroll ke bawah hingga ke **Prepare by Topics**.
+4. Pilih bahasa C.
 
 # Input & Output
 Dalam pemograman, kita dapat memasukkan(_input_) data ke dalam program dan dapat mengeluarkan(_output_) data. Operasi _input output_ dilakukan denan menggunakan function yang ada pada library `<stdio.h>` 
