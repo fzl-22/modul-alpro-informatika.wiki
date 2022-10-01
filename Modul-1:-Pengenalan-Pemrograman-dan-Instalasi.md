@@ -7,6 +7,7 @@
 Berdasarkan KBBI, pemrograman adalah aktivitas untuk memberikan perintah kepada komputer.
 
 ```````
-print("Hello world")
-
+void main(){
+println("Hello world");
+}
 ```````
