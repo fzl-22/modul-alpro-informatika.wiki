@@ -240,12 +240,12 @@ Nama yang diinputkan: git hub
 Web yang diinputkan: www.github.com
 ```````
 
-# Pengenalan Hackerrank
+# Pengenalan HackerRank
 ![image](https://user-images.githubusercontent.com/96810584/193409653-1f7572b3-7a6d-4029-aa9b-0f27d2cdd794.png)
 
-Selain IDE dan _version control system_, kita juga membutuhkan platform untuk mengasah kemampuan pemrograman kita. [Hackerrank](https://www.hackerrank.com/) merupakan satu dari sekian banyak platform tersebut. Kita akan menggunakan Hackerrank untuk menunjang kegiatan praktikum Algoritma dan Pemrograman di Informatika. Berikut adalah tutorial mengakses Hackerrank:
+Selain IDE, kita juga membutuhkan platform untuk mengasah kemampuan pemrograman kita. [HackerRank](https://www.hackerrank.com/) merupakan satu dari sekian banyak platform tersebut. Kita akan menggunakan HackerRank untuk menunjang kegiatan praktikum Algoritma dan Pemrograman di Informatika. Berikut adalah tutorial mengakses HackerRank:
 
-1. Masuk ke [Hackerrank](https://www.hackerrank.com/).
+1. Masuk ke [HackerRank](https://www.hackerrank.com/).
 2. Pilih **Sign Up and Code**, kemudian pilih **Log In** jika sudah memiliki akun. Jika belum, pilih **Sign Up** dan isikan data diri yang diminta.
 3. Sesudah sampai di **Dashboard**, scroll ke bawah hingga ke **Prepare by Topics**.
 4. Pilih bahasa C.
