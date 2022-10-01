@@ -38,7 +38,15 @@ Berikut merupakan IDE bahasa C/C++ yang dapat digunakan :
 * [MinGW](https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/mingw-builds/8.1.0/threads-win32/seh/)
 
 # Input & Output
-Dalam pemograman, kita dapat memasukkan(_input_) data ke dalam program dan dapat mengeluarkan (_output_) data. Operasi _input_ dan _output_ dilakukan dengan menggunakan fungsi-fungsi yang ada pada library `<stdio.h>`. 
+Dalam pemograman, kita dapat memasukkan(_input_) data ke dalam program dan dapat mengeluarkan (_output_) data. Operasi _input_ dan _output_ dilakukan dengan menggunakan fungsi-fungsi yang ada pada library `<stdio.h>`. Sebelum itu, mari kita mengenal struktur utama program C.
+``````C
+#include <stdio.h>
+
+int main(){
+   printf("Hello World\n");
+   return 0;
+}
+``````
 
 ## Output Dasar
 ### Fungsi `printf()`
