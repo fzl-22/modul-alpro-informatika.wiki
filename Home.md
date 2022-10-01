@@ -9,5 +9,7 @@ Repository ini berisi modul-modul mata kuliah Algoritma dan Pemrograman Informat
 ## Modul 3: Array dan String
 # Peraturan Kelas
 Berikut adalah peraturan yang harus dipatuhi di kelas praktikum ALPRO Informatika:
+* PP guthub harus wibu
 * Harus good looking
 * Harus jago assembly
+
