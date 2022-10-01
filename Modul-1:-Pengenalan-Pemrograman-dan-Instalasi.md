@@ -24,7 +24,7 @@ menerjemahkan bahasa manusia (natural language) menjadi bahasa
 mesin (machine language) untuk mengimplementasikan suatu algoritma 
 ke dalam komputer
 `````
-Bahasa pemrograman berbentuk istilah-istilah atau kata kunci yang memiliki maksud tertentu. Contoh bahasa pemrograman antara lain : C, C++, Java, PHP, Python, dll. Dalam buku ini bahasa pemrograman yang kita gunakan adalah C. Kenapa C? karena C merupakan bahasa yang paling dasar yang mendekati dengan bahasa mesin komputer. Setiap instruksi di C berupa case sensitive
+Bahasa pemrograman berbentuk istilah-istilah atau kata kunci yang memiliki maksud tertentu. Contoh bahasa pemrograman antara lain : C, C++, Java, PHP, Python, dll. Dalam buku ini bahasa pemrograman yang kita gunakan adalah C. Kenapa C? karena C merupakan bahasa yang paling dasar yang mendekati dengan bahasa mesin komputer. Setiap instruksi di C berupa case sensitive.
 
 # Instalasi IDE (Integrated Development Environment)
 ### IDE(Integrated Development Environment)
