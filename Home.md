@@ -7,6 +7,7 @@ Repository ini berisi modul-modul praktikum mata kuliah Algoritma dan Pemrograma
 * Input & Output
 * Pengenalan HackerRank
 * Pengenalan Github
+<!---
 ### Modul 2: Pengenalan Bahasa C
 * Struktur Bahasa C 
 * Tipe Data & Variabel
@@ -50,6 +51,6 @@ Repository ini berisi modul-modul praktikum mata kuliah Algoritma dan Pemrograma
 * Quick
 * Insertion
 ### Modul 14: Rekursif
-
+--->
 
 
