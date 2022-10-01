@@ -1,10 +1,10 @@
 # Daftar Isi
-* [Pengenalan Algoritma dan Pemrograman](#Pengenalan_Algoritma_dan_Pemrograman)
+* [Pengenalan Algoritma dan Pemrograman](#1)
 * Instalasi IDE (Integrated Development Environment)
 * Pengenalan Github
 * Pengenalan Hackerrank
 * Input & Output
-# Pengenalan Algoritma dan Pemrograman {: #Pengenalan-Algoritma-dan-Pemrograman}
+# Pengenalan Algoritma dan Pemrograman {: #1}
 ```` Markdown
 Algoritma adalah sebuah prosedur yang berisi baris-baris langkah untuk
 melakukan komputasi atau menyelesaikan suatu masalah. (Kenneth H. Rosen)
