@@ -61,6 +61,66 @@ Output
 ini adalah sebuah string
 ```````
 
+Namun, contoh diatas tidak bisa menambahkan baris baru
+``````` C
+#include <stdio.h>
+
+int main()
+{
+   printf("ini adalah sebuah string");
+   printf("aku adalah baris baru");
+   return 0;
+}
+```````
+Output
+```````
+ini adalah sebuah stringaku adalah baris baru
+```````
+Untuk membuat baris baru, harus menambahkan `\n` setelah baris pertama. `\n` dapat disebut **escape sequence**
+``````` C
+#include <stdio.h>
+
+int main()
+{
+   printf("ini adalah sebuah string\n");
+   printf("aku belajar bahasa C");
+   return 0;
+}
+```````
+Output
+```````
+ini adalah sebuah string
+aku belajar bahasa C
+```````
+kita juga bisa menampilkan beberapa baris dengan satu fungsi `printf()`
+``````` C
+#include <stdio.h>
+
+int main()
+{
+   printf("ini adalah sebuah string\naku belajar bahasa C\nIni sangat menyenangkan");
+   return 0;
+}
+```````
+Output
+```````
+ini adalah sebuah string
+aku belajar bahasa C
+Ini sangat menyenangkan
+```````
+
+
+
+
+
+
+
+
+
+
+
+
+
 ``````` C
 #include <stdio.h>
 
