@@ -17,7 +17,7 @@ Repository ini berisi modul - modul Algoritma dan Pemrograman, yang dibuat untuk
 * Array 1 Dimensi
 * Array 2 Dimensi
 * String
-## Modul 3: Array dan String
+## Modul 4: Percabangan
 * Array 1 Dimensi
 * Array 2 Dimensi
 * String
