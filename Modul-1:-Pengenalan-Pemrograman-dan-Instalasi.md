@@ -8,6 +8,8 @@ Berdasarkan KBBI, pemrograman adalah aktivitas untuk memberikan perintah kepada 
 
 `
 void main(){
-print("Hello world")
+
+println("Hello world");
+
 }
 `
