@@ -17,7 +17,7 @@ Dalam hal ini, maka sebuah algoritma harus memenuhi persyaratan-persyaratan beri
 * Efektif (_effectiveness_)
 * Bersifat umum dan menghasilkan keluaran yang benar (_generality and correctness_)
 
-Berikut ini adalah contoh algoritma sederhana: [[https://twitter.com/tokopedia/status/1286596493726511105]]. Mari kita analisis!
+BMari kita analisis contoh algoritma sederhana berikut ini: [[https://twitter.com/tokopedia/status/1286596493726511105]].
 
 ## Pemrograman
 `````
@@ -25,7 +25,7 @@ Pemrograman adalah pemberian instruksi kepada komputer untuk melakukan suatu tug
 `````
 Instruksi-instruksi tersebut dituliskan dalam bentuk barisan kode dengan menggunakan bahasa pemrograman. Bahasa pemrograman memungkinkan manusia untuk menuliskan suatu perintah yang dapat dipahami oleh komputer. Menurut _Online Historical Encyclopaedia of Programming Languages_, ada 8945 bahasa pemrograman yang pernah dibuat oleh manusia. Beberapa di antaranya sangat populer, seperti Python, Javascript, PHP, dan tentunya bahasa yang akan kita gunakan nanti, yaitu bahasa C.
 
-Kenapa kita menggunakan bahasa C? karena C merupakan bahasa yang paling mendekati dengan bahasa mesin (machine language). Setiap instruksi di C berupa case sensitive. Selain itu, C adalah bahasa pemrograman yang paling cepat dan efisien.
+Kenapa kita menggunakan bahasa C? karena C merupakan bahasa yang paling mendekati dengan bahasa mesin (__machine language__). Setiap instruksi di C berupa __case sensitive__. Selain itu, C adalah bahasa pemrograman yang paling cepat dan efisien.
 
 # [Instalasi Integrated Development Environment](#Instalasi-IDE)
 ### IDE(Integrated Development Environment)
