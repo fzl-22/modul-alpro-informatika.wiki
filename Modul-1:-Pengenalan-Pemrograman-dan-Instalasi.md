@@ -1,7 +1,7 @@
 # Daftar Isi
 * [Pengenalan Algoritma dan Pemrograman](#pengenalan-algoritma-dan-pemrograman)
 * [Instalasi IDE](#instalasi-ide)
-* [Input & Output](#input-dan-output)
+* [Input dan Output](#input-dan-output)
 * [Pengenalan HackerRank](#pengenalan-hackerrank)
 # Pengenalan Algoritma dan Pemrograman
 ### Algoritma
