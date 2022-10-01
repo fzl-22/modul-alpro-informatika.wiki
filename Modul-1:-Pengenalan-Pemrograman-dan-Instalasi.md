@@ -48,6 +48,8 @@ Selain IDE dan _version control system_, kita juga membutuhkan platform untuk me
 3. Sesudah sampai di **Dashboard**, scroll ke bawah hingga ke **Prepare by Topics**.
 4. Pilih bahasa C.
 
+Setelah itu, klik **Solve Challenge** pada soal pertama kita yang berjudul **"Hello World!" in C**!
+
 # Input & Output
 Dalam pemograman, kita dapat memasukkan(_input_) data ke dalam program dan dapat mengeluarkan(_output_) data. Operasi _input output_ dilakukan denan menggunakan function yang ada pada library `<stdio.h>` 
 
