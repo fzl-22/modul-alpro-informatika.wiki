@@ -22,7 +22,7 @@ Bahasa pemrograman berbentuk istilah-istilah atau kata kunci yang memiliki maksu
 
 # Instalasi IDE (Integrated Development Environment)
 ### IDE(Integrated Development Environment)
-IDE singkatan dari Integrated Development Environment merupakan program komputer sebagai lingkungan pengembangan aplikasi atau program komputer yang memiliki beberapa fasilitas yang diperlukan dalam pembangunan perangkat lunak. Tujuan dari IDE adalah untuk menyediakan semua utilitas yang diperlukan dalam membangun perangkat lunak. Menjadi seorang programmer diharuskan untuk mengetahui berbagai IDE untuk pembangunan perangkat lunak. Biasanya, fasilitas yang dimiliki oleh IDE adalah Editor, Compiler, Debuger, Frame/Views.
+IDE singkatan dari Integrated Development Environment merupakan program komputer sebagai lingkungan pengembangan aplikasi atau program komputer yang memiliki beberapa fasilitas yang diperlukan dalam pembangunan perangkat lunak. Tujuan dari IDE adalah untuk menyediakan semua utilitas yang diperlukan dalam membangun perangkat lunak.
 
 
 
