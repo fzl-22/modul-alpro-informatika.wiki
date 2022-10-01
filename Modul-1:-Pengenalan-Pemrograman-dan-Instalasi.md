@@ -140,11 +140,12 @@ output
 ```````
 output a = 3
 ```````
-note : <br/>
-`%i` & `%d` digunakan untuk tipe data `int` <br/>
-`%f` digunakan untuk tipe data `float` <br/>
-`%c` digunakan untuk tipe data `char` <br/>
-`%s` digunakan untuk tipe data `string` <br/>
+| format | keterangan |
+| ------ | ---------- |
+| `%i` & `%d` | digunakan untuk tipe data `int` |
+| `%f` | digunakan untuk tipe data `float` |
+| `%c` | digunakan untuk tipe data `char` |
+| `%s` | digunakan untuk tipe data `string` |
 ## Input Dasar
 ### Fungsi `scanf()`
 Input merupakan interaksi antara user dengan program, sehingga program dapat menerima data yang diberikan oleh user dan disimpan di suatu variabel. Pada bahasa C, fungsi yang digunakan untuk menerima inputan dari user yakni `scanf()`. Pada fungsi ini, kita menggunakan **Format Specifier**.<br/>
