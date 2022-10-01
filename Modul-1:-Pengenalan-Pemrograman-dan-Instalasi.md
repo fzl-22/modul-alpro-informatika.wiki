@@ -1,6 +1,6 @@
 # Daftar Isi
 * [Pengenalan Algoritma dan Pemrograman](#pengenalan-algoritma-dan-pemrograman)
-* [Instalasi Integrated Development Environment](#instalasi-ide)
+* [Instalasi IDE](#instalasi-ide)
 * [Pengenalan Github](#github)
 * [Pengenalan Hackerrank](#hackerrank)
 * [Input & Output](#io)
@@ -27,7 +27,7 @@ Instruksi-instruksi tersebut dituliskan dalam bentuk barisan kode dengan menggun
 
 Kenapa kita menggunakan bahasa C? karena C merupakan bahasa yang paling mendekati dengan bahasa mesin (__machine language__). Setiap instruksi di C berupa __case sensitive__. Selain itu, C adalah bahasa pemrograman yang paling cepat dan efisien.
 
-# Instalasi Integrated Development Environment
+# Instalasi IDE
 ### IDE (Integrated Development Environment)
 IDE singkatan dari Integrated Development Environment merupakan program komputer sebagai lingkungan pengembangan aplikasi atau program komputer yang memiliki beberapa fasilitas yang diperlukan dalam pembangunan perangkat lunak. Tujuan dari IDE adalah untuk menyediakan semua utilitas yang diperlukan dalam membangun perangkat lunak.
 
@@ -38,7 +38,7 @@ Berikut merupakan IDE bahasa C/C++ yang dapat digunakan :
 * [MinGW](https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/mingw-builds/8.1.0/threads-win32/seh/)
 
 
-# # Pengenalan Github
+# Pengenalan Github
 # Pengenalan Hackerrank
 ![image](https://user-images.githubusercontent.com/96810584/193409653-1f7572b3-7a6d-4029-aa9b-0f27d2cdd794.png)
 
