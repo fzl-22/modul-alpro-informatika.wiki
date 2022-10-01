@@ -24,47 +24,33 @@ Repository ini berisi modul - modul Algoritma dan Pemrograman, yang dibuat untuk
 * switch case
 * Nested if else
 ### Modul 5: Perulangan 
-* Array 1 Dimensi
-* Array 2 Dimensi
-* String
+* for
+* while
+* do-while
+* nested loop
 ### Modul 6: Fungsi dan Prosedur
-* Array 1 Dimensi
-* Array 2 Dimensi
-* String
-### Modul 7: Array dan String
-* Array 1 Dimensi
-* Array 2 Dimensi
-* String
-## Modul 3: Array dan String
-* Array 1 Dimensi
-* Array 2 Dimensi
-* String
-## Modul 3: Array dan String
-* Array 1 Dimensi
-* Array 2 Dimensi
-* String
-## Modul 3: Array dan String
-* Array 1 Dimensi
-* Array 2 Dimensi
-* String
-## Modul 3: Array dan String
-* Array 1 Dimensi
-* Array 2 Dimensi
-* String
-## Modul 3: Array dan String
-* Array 1 Dimensi
-* Array 2 Dimensi
-* String
-## Modul 3: Array dan String
-* Array 1 Dimensi
-* Array 2 Dimensi
-* String
-## Modul 3: Array dan String
-* Array 1 Dimensi
-* Array 2 Dimensi
-* String
-Berikut adalah peraturan yang harus dipatuhi di kelas praktikum ALPRO Informatika:
-* PP github harus anime
-* Harus good looking
-* Harus jago assembly
+* Fungsi 
+* Prosedur
+### Modul 7: Pointer
+
+* Pengertian Pointer
+* Address dan Nilai Variabel
+* Deklarasi Pointer
+* Penggunaan Pointer dalam array
+
+### Modul 8: Operasi file
+* Read
+* Write
+* Append
+### Modul 9: Search Algorithm
+* Binary
+* Sequential
+### Modul 10 - 13: Sort algorithm
+* Bubble
+* Selection
+* Quick
+* Insertion
+### Modul 14: Rekursif
+
+
 
