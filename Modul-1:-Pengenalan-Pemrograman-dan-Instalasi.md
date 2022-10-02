@@ -16,7 +16,7 @@ Dalam hal ini, maka sebuah algoritma harus memenuhi persyaratan-persyaratan beri
 * Efektif (_effectiveness_)
 * Bersifat umum dan menghasilkan keluaran yang benar (_generality and correctness_)
 
-BMari kita analisis contoh algoritma sederhana berikut ini: [[https://twitter.com/tokopedia/status/1286596493726511105]].
+Mari kita analisis contoh algoritma sederhana berikut ini: [[https://twitter.com/tokopedia/status/1286596493726511105]].
 
 ### Pemrograman
 `````
@@ -35,6 +35,9 @@ Berikut merupakan IDE bahasa C/C++ yang dapat digunakan :
 * [Dev C++](https://www.bloodshed.net/)
 * [Visual Studio Code](https://code.visualstudio.com/)
 * [MinGW](https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/mingw-builds/8.1.0/threads-win32/seh/)
+
+# Instalasi Visual Studio Code
+* 1. Download visual studio code pada link berikut [Visual Studio Code](https://code.visualstudio.com/)
 
 # Input dan Output
 Dalam pemograman, kita dapat memasukkan(_input_) data ke dalam program dan dapat mengeluarkan (_output_) data. Operasi _input_ dan _output_ dilakukan dengan menggunakan fungsi-fungsi yang ada pada library `<stdio.h>`. Sebelum itu, mari kita mengenal struktur utama program C.
