@@ -65,7 +65,7 @@ Berikut merupakan IDE bahasa C/C++ yang dapat digunakan :
 Dalam pemograman, kita dapat memasukkan(_input_) data ke dalam program dan dapat mengeluarkan (_output_) data. Operasi _input_ dan _output_ dilakukan dengan menggunakan fungsi-fungsi yang ada pada library `<stdio.h>`. Sebelum itu, mari kita mengenal struktur utama program C.
 ``````C
 #include <stdio.h>              // header file
-                                // global declaration
+                                
 int main()                      // fungsi utama (main)
 {                               // pembuka fungsi
    printf("Hello World\n");     // statement
