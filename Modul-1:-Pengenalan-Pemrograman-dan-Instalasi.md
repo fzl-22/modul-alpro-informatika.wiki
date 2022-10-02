@@ -44,7 +44,19 @@ Berikut merupakan IDE bahasa C/C++ yang dapat digunakan :
 ![](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Screenshot%20(97).png)
 ![](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Screenshot%20(98).png)
 ![](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Screenshot%20(99).png)
-
+* Setelah instalasi selesai, akses folder instalasi MinGW dan cari folder dengan nama bin
+* Kemudian copy letak folder bin seperti gambar berikut (sesuaikan dengan alamat folder kalian menginstall MinGW)
+![](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Screenshot%20(101).png)
+* Buka windows dan cari `environment`
+![](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Screenshot%20(103).png)
+* Klik pada tab `environment variabel`
+![](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Screenshot%20(104).png)
+* Kemudian pada bagan `system variabel` pilih tab `path` dan klik `edit`
+![](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Screenshot%20(105).png)
+* Setelah tab edit environment variabel terbuka, klik tab `edit`
+![](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Screenshot%20(106).png)
+* Kemudian pastekan alamat folder bin MinGW yang telah dicopy sebelumnya
+![](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Screenshot%20(109).png)
 
 # Input dan Output
 Dalam pemograman, kita dapat memasukkan(_input_) data ke dalam program dan dapat mengeluarkan (_output_) data. Operasi _input_ dan _output_ dilakukan dengan menggunakan fungsi-fungsi yang ada pada library `<stdio.h>`. Sebelum itu, mari kita mengenal struktur utama program C.
