@@ -34,12 +34,14 @@ Berikut merupakan IDE bahasa C/C++ yang dapat digunakan :
 * [Code::Block](https://www.codeblocks.org/downloads/binaries/#imagesoswindows48pnglogo-microsoft-windows)
 * [Dev C++](https://www.bloodshed.net/)
 * [Visual Studio Code](https://code.visualstudio.com/)
-* [MinGW](https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/mingw-builds/8.1.0/threads-win32/seh/)
+* [MinGW](https://telkomuniversity.dl.sourceforge.net/project/mingw-w64/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/installer/mingw-w64-install.exe)
 
 # Instalasi Visual Studio Code
-* Download visual studio code pada link berikut [Visual Studio Code](https://code.visualstudio.com/) sesuaikan dengan OS yang dipakai
+* Download visual studio code sesuai dengan OS yang dipakai pada link berikut [Visual Studio Code](https://code.visualstudio.com/) 
 ![Tampilan Website Download VScode](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Screenshot%20(94).png)
-* 
+* Download compiler C yaitu minGW pada link berikut [MinGW Download](https://telkomuniversity.dl.sourceforge.net/project/mingw-w64/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/installer/mingw-w64-install.exe) 
+![MinGW Download](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Screenshot%20(95).png)
+* Setelah MinGW berhasil didownload, lakukan instalasi MinGW. Pastikan anda mengingat letak folder instalasi. Untuk 
 
 
 # Input dan Output
