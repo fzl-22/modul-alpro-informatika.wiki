@@ -37,25 +37,25 @@ Berikut merupakan IDE bahasa C/C++ yang dapat digunakan :
 * [MinGW](https://telkomuniversity.dl.sourceforge.net/project/mingw-w64/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/installer/mingw-w64-install.exe)
 
 # Instalasi Visual Studio Code
-* Download visual studio code sesuai dengan OS yang dipakai pada link berikut [Visual Studio Code](https://code.visualstudio.com/) 
+1. Download visual studio code sesuai dengan OS yang dipakai pada link berikut [Visual Studio Code](https://code.visualstudio.com/) 
 ![Tampilan Website Download VScode](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Screenshot%20(94).png)
-* Download compiler C yaitu minGW pada link berikut [MinGW Download](https://telkomuniversity.dl.sourceforge.net/project/mingw-w64/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/installer/mingw-w64-install.exe) 
-* Setelah MinGW berhasil didownload, lakukan instalasi MinGW sesuai dengan gambar di bawah ini.
+2. Download compiler C yaitu minGW pada link berikut [MinGW Download](https://telkomuniversity.dl.sourceforge.net/project/mingw-w64/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/installer/mingw-w64-install.exe) 
+3. Setelah MinGW berhasil didownload, lakukan instalasi MinGW sesuai dengan gambar di bawah ini.
 ![](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Screenshot%20(97).png)
 ![](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Screenshot%20(98).png)
 ![](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Screenshot%20(99).png)
-* Setelah instalasi selesai, akses folder instalasi MinGW dan cari folder dengan nama bin
-* Kemudian copy letak folder bin seperti gambar berikut (sesuaikan dengan alamat folder kalian menginstall MinGW)
+4. Setelah instalasi selesai, akses folder instalasi MinGW dan cari folder dengan nama bin
+5. Kemudian copy letak folder bin seperti gambar berikut (sesuaikan dengan alamat folder kalian menginstall MinGW)
 ![](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Screenshot%20(101).png)
-* Buka windows dan cari `environment`
+6. Buka windows dan cari `environment`
 ![](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Screenshot%20(103).png)
-* Klik pada tab `environment variabel`
+7. Klik pada tab `environment variabel`
 ![](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Screenshot%20(104).png)
-* Kemudian pada bagan `system variabel` pilih tab `path` dan klik `edit`
+8. Kemudian pada bagan `system variabel` pilih tab `path` dan klik `edit`
 ![](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Screenshot%20(105).png)
-* Setelah tab edit environment variabel terbuka, klik tab `edit`
+9. Setelah tab edit environment variabel terbuka, klik tab `edit`
 ![](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Screenshot%20(106).png)
-* Kemudian pastekan alamat folder bin MinGW yang telah dicopy sebelumnya
+10. Kemudian pastekan alamat folder bin MinGW yang telah dicopy sebelumnya
 ![](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Screenshot%20(109).png)
 
 # Input dan Output
