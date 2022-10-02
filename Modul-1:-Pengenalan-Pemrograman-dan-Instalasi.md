@@ -57,6 +57,9 @@ Berikut merupakan IDE bahasa C/C++ yang dapat digunakan :
 ![](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Screenshot%20(106).png)
 10. Kemudian pastekan alamat folder bin MinGW yang telah dicopy sebelumnya
 ![](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Screenshot%20(109).png)
+11. Untuk instalisasi VSCode dapat melihat video pada link berikut ini [Instalasi VSCode](https://youtu.be/oWriY67kGQ0)
+12. Tambahan untuk bahasa C/C++ pada VSCode dilakukan pemasangan ekstension seperti pada gambar berikut dengan klik install
+![](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Screenshot%20(110).png)
 
 # Input dan Output
 Dalam pemograman, kita dapat memasukkan(_input_) data ke dalam program dan dapat mengeluarkan (_output_) data. Operasi _input_ dan _output_ dilakukan dengan menggunakan fungsi-fungsi yang ada pada library `<stdio.h>`. Sebelum itu, mari kita mengenal struktur utama program C.
