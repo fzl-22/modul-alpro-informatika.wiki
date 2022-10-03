@@ -158,8 +158,8 @@ Ini sangat menyenangkan
 ```````
 ### Format Specifier
 default dari fungsi `printf()` selalu berupa string. untuk menampilkan nilai pada suatu tipe data dapat menggunakan **Format Specifier**. Setiap tipe data memiliki **Format Specifier** masing masing.
-```````
-printf("format",var);
+```````C
+printf("%<format specifier>", var);
 ```````
 Sebagai contoh, kita mempunyai variabel int `a = 3`. untuk mencetak variabel tersebut, maka di dalam fungsi `printf()` dapat ditulis seperti ini :
 ``````` C
