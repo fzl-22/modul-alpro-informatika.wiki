@@ -39,7 +39,7 @@ Berikut merupakan IDE bahasa C/C++ yang dapat digunakan :
 # Instalasi Visual Studio Code
 1. Download visual studio code sesuai dengan OS yang dipakai pada link berikut [Visual Studio Code](https://code.visualstudio.com/) 
 ![Tampilan Website Download VScode](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Screenshot%20(94).png)
-2. Download compiler C yaitu minGW pada link berikut [MinGW Download](https://telkomuniversity.dl.sourceforge.net/project/mingw-w64/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/installer/mingw-w64-install.exe) 
+2. Download compiler C yaitu minGW pada link berikut [MinGW Download](https://sourceforge.net/projects/mingw/) 
 3. Setelah MinGW berhasil didownload, lakukan instalasi MinGW sesuai dengan gambar di bawah ini.
 ![](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Screenshot%20(97).png)
 ![](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Screenshot%20(98).png)
