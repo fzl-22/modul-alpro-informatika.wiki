@@ -41,9 +41,17 @@ Berikut merupakan IDE bahasa C/C++ yang dapat digunakan :
 ![Tampilan Website Download VScode](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Screenshot%20(94).png)
 2. Download compiler C yaitu minGW pada link berikut [MinGW Download](https://sourceforge.net/projects/mingw/) 
 3. Setelah MinGW berhasil didownload, lakukan instalasi MinGW sesuai dengan gambar di bawah ini.
-![](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Screenshot%20(97).png)
-![](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Screenshot%20(98).png)
-![](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Screenshot%20(99).png)
+![](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Screenshot%20(112).png)
+![](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Screenshot%20(112).png)
+![](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Screenshot%20(113).png)
+ - klik `continue`
+![](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Screenshot%20(114).png)
+ - klik `continue`
+![](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Screenshot%20(115).png)
+ - klik `mark for installation` pada semua package
+![](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Screenshot%20(116).png)
+ - klik `apply changes`
+![](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Screenshot%20(117).png)
 4. Setelah instalasi selesai, akses folder instalasi MinGW dan cari folder dengan nama bin
 5. Kemudian copy letak folder bin seperti gambar berikut (sesuaikan dengan alamat folder kalian menginstall MinGW)
 ![](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Screenshot%20(101).png)
@@ -60,7 +68,9 @@ Berikut merupakan IDE bahasa C/C++ yang dapat digunakan :
 11. Untuk instalisasi VSCode dapat melihat video pada link berikut ini [Instalasi VSCode](https://youtu.be/oWriY67kGQ0)
 12. Tambahan untuk bahasa C/C++ pada VSCode dilakukan pemasangan ekstension seperti pada gambar berikut dengan klik install
 ![](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Screenshot%20(110).png)
-13. Yang Terakhir ubah konfigurasi untuk running programnya ke terminal dengan cara klik **file > preferences > settings > Extension > Run code configuration > check list bagian yang bertulisan Run in Terminal**
+13. Pasang ekstensi Code Runner
+![](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Screenshot%20(111).png) 
+14. Yang Terakhir ubah konfigurasi untuk running programnya ke terminal dengan cara klik **file > preferences > settings > Extension > Run code configuration > check list bagian yang bertulisan Run in Terminal**
 
 # Input dan Output
 Dalam pemograman, kita dapat memasukkan(_input_) data ke dalam program dan dapat mengeluarkan (_output_) data. Operasi _input_ dan _output_ dilakukan dengan menggunakan fungsi-fungsi yang ada pada library `<stdio.h>`. Sebelum itu, mari kita mengenal struktur utama program C.
