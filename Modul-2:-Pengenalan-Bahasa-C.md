@@ -120,12 +120,15 @@ Berikut merupakan **ATURAN** untuk penamaan variabel :
 * kata kata yang terdapat pada fungsi bahasa C ( seperti `int` / `if` / `float` ) tidak bisa digunakan sebagai nama variabel.
 
 ## Tipe Data
+Tipe data merupakan jenis data yang ditampung oleh variabel. Tipe data menentukan jenis data seperti apa yang akan dimiliki oleh suatu variabel.
+<br><br>
+Dalam Bahasa C, terdapat beberapa jenis tipe data yaitu `Char`, `Integer`, `Float`, `Array`, `Structure`, `Pointer`, `Enum`, dan `Void`. Dan apabila kita kelompokkan, maka akan terdapat empat kelompok tipe data, diantaranya adalah tipe data dasar, tipe data turunan, tipe data enum (bentukan), dan void. Untuk kali ini kita akan berfokus pada tipe data dasar, yang berisi `Char`, `Int`, `Float`, dan `double`.
+<br><br>
 
-
-
-
-
-
-
-
+| Tipe Data | Memori (byte) | Jangkauan Nilai | format Specifier |
+| -- | :--:| -- | :--: |
+| int | 4 | -32768 s/d 32767| `%i` & `%d` |
+| Float | 4 | 3.4E-38 s/d 3.4E+38 | `%f` |
+| Char | 1 | 128 s/d 127 | `%c` |
+| Double | 8 | 1.7E-308 s/d 1.7E+308 | `%s` |
 
