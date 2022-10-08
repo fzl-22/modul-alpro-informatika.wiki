@@ -132,3 +132,84 @@ Dalam Bahasa C, terdapat beberapa jenis tipe data yaitu `Char`, `Integer`, `Floa
 | Char | 1 | 128 s/d 127 | `%c` |
 | Double | 8 | 1.7E-308 s/d 1.7E+308 | `%s` |
 
+# Aritmatika Dalam Bahasa Pemrograman 
+Adalah operator yang digunakan untuk memproses operasi **Aritmatika**, beberapa contoh operasi matematika yang sering digunakan adalah penjumlahan, pengurangan, perkalian, dan pembagian
+
+## Operator Aritmatika
+#### Berikut adalah beberapa operator **aritmatika** <br/>
+`+` **Addition** (Penjumlahan) untuk menjumlahkan dua angka atau lebih. <br/>
+`-` **Subtraction** (Pengurangan) untuk mengurangi dua angka atau lebih. <br/>
+`*` **Multiplication** (Perkalian) untuk proses perkalian. <br/>
+`/` **Division** (Pembagian) untuk membagi bilangan. <br/>
+`%` **Mod** (Modular) untuk mendapatkan sisa hasil bagi. <br/>
+## Penggunaan Operasi
+Operasi **Aritmatika** dapat digunakan secara langsung dengan memangil sebuah variabel
+````C
+int number; // variabel number belum memiliki nilai (null)
+number = 1 + 1; 
+printf("%d",number); // hasilnya adalah 2
+ 
+number = 1 - 1;
+printf("%d",number); // hasilnya adalah 0
+````
+selain itu operator juga bisa digunakan langsung saat melakukan output
+````C
+printf("%d",7*2); //output 14
+
+printf("%d",7%2); //output 1
+````
+
+# Operator
+Terdapat 2 jenis operator yaitu operator **relasional/logical** yang secara fungsi sama yaitu  untuk membandingkan dua buah nilai, hasil dari proses ini adalah True atau False.
+
+## Operator Relasional
+#### Contoh operator **Relasional** dalam bahasa C <br/>
+`> ` **Grater than** (lebih dari). <br/>
+`< ` **Less than** (kurang dari). <br/>
+`>=` **Greater than or equal to** (lebih dari sama dengan). <br/>
+`<=` **Less than or equal to** (kurang dari sama dengan). <br/>
+`==` **Equal to** (sama dengan). <br/>
+`!=` **Not equal to** (tidak sama dengan). <br/>
+#### Operator Relasional dapat dioutputkan secara langsung
+````C
+printf("%d",1==2); //hasilnya adalah 0 atau false
+````
+#### Operator ini akan sangat dibutuhkan pada saat mengecek suatu kondisi pada percabangan if
+````C
+int x = 3;
+int y = 5;
+if(x>=y){   //Cek apa `x` >= `y` ?
+  printf("true");  //jika ya, outputkan true;
+}  //jika tidak, lanjut (skip)
+````
+Note : If akan dibahas lebih lanjut pada modul selanjutnya 
+
+## Operator Logical
+#### Contoh operator **Logical** dalam bahasa C <br/>
+* `!` **NOT** (tidak benar) dengan menggunakan tanda `!` maka nilai yang sebenarnya true akan dibaca menjadi false, begitu pula sebaliknya. <br/>
+* `&&` **AND** (dan) akan bernilai true apabila semua nilai bernilai true. Tetapi akan bernilai false jika salah satu/semua nilai bernilai false<br/>
+````C
+true && true = true
+true && false = false
+false && true = false
+false && false = false
+````
+* `||` **OR** (or) akan bernilai true jika salah satu nilai bernilai true. Tetapi akan bernilai false jika semua nilai false  <br/>
+````C
+true && true = true 
+true && false = true 
+false && true = true 
+false && false = false 
+````
+#### Operator **logical** biasanya digunakan untuk membandingakan hasil dari operator **relasional**
+````C
+int x = 2;
+int y = 5;
+printf("%d", (x<=y) && (x==2) );  //output true
+/*
+karena (x<=y) adalah true dan (x==2) juga true,
+maka nilai AND keduanya adalah True
+*/
+````
+
+
