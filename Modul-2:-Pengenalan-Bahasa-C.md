@@ -65,13 +65,61 @@ printf("Hello World");
 ![image](https://user-images.githubusercontent.com/90125356/194712726-0f27b7c4-c95f-430c-91e7-1c308407cb0c.png)
 
 # Tipe Data & Variabel
+## Variabel
+### Pengenalan Variabel
+Variabel adalah suatu tempat yang digunakan untuk menampung data di memori yang mempunyai nilai yang dapat berubah–ubah selama proses program. Dalam Bahasa Pemograman C, variabel menyimpan data sesuai dengan tipe data tertentu, seperti variabel menyimpan angka yang termasuk dalam tipe integer (bilangan bulat).
+<br><br>
+Variabel ini dapat kita analogikan sebagai gelas. Gelas ini dapat kita definisikan sebagai variabel. Gelas ini pada umumnya hanya untuk menampung cairan. cairan ini bisa kita sebut sebagai Tipe data. kemudian contoh dari cairan adalah air, sehingga air ini dapat disebut sebagai data yang ditampung oleh gelas
+
+### Deklarasi Variabel
+Dalam bahasa pemograman C, variabel harus dideklarasikan terlebih dahulu sebelum digunakan. Di bawah ini merupakan syntax mendeklarasikan variabel dalam bahasa C :
+```````
+<tipe_data> <nama_variabel> = <value>;
+```````
+`tipe_data` ini merupakan tipe data yang ada pada Bahasa C (seperti `int`), dan `nama_variabel` merupakan nama variabel yang kita inginkan seperti `x` atau `myAge`. tanda `=` ini digunakan untuk memberikan nilai pada variabel, dan `value` merupakan data yang ingin disimpan pada variabel seperti ( `10` atau `20` ) serta jangan melupakan untuk menutup dengan menggunakan simbol `;`.
+``````` C
+int x = 10;
+int myAge = 20;
+```````
+Kalian juga bisa mendeklarasikan variabel tanpa memberikan nilai, dan bisa memberikan nilai nanti, seperti contoh di bawah ini ;
+``````` C
+int x;
+x = 10;
+```````
+Apabila ingin mendeklarasikan lebih dari 1 variabel, bisa menggunakan simbol koma ( `,` ) untuk memisahkan antar variabel
+``````` C
+int x, y;
+```````
+**Note** : Jika memberikan nilai baru ke variabel yang sudah memiliki nilai, maka nilai yang baru akan menimpa nilai sebelumnya : 
+``````` C
+int x = 10;    // x bernilai 10
+x = 15;        // sekarang x bernilai 15
+```````
+### Mengoutputkan Variabel
+Di [materi](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/wiki/Modul-1:-Pengenalan-Pemrograman-dan-Instalasi#input-dan-output) sebelumnya, kita telah mempelajari bagaimana cara mengoutputkan sebuah variabel. Untuk bisa mengoutputkan variabel, bisa menggunakan fungsi `printf()`, lalu di dalam fungsi `printf()` diberi format yang dimulai dengan tanda persentase `%`, dan diikuti dengan karakter. misalnya, untuk menampilkan nilai variabel `int`, maka bisa menggunakan format `%d` atau `%i` dan diapit oleh tanda kutip dua ( `" "` ) : 
+
+``````` C
+int x = 10;
+prinf("%d", x);    // output 10
+```````
+Untuk menggabungkan teks dan variabel, kalian bisa mengikuti contoh di bawah ini : 
+``````` C
+int x = 10;
+prinf("x bernilai : %d", x);    // output " x bernilai 10 " 
+```````
+dan untuk mencetak berbagai variabel dalam satu fungsi `printf()`, maka variabel dapat dipisahkan menggunakan tanda koma ( `,` ) : 
+``````` C
+int x = 12, myAge = 20;
+prinf("Nomor favorit saya adalah %d dan umur saya adalah %d", x, myAge);    // output " x bernilai 10 " 
+```````
+Berikut merupakan **ATURAN** untuk penamaan variabel : 
+* Variabel dapat berisi huruf, angka, dan garis bawah
+* Variabel harus diawali dengan huruf atau garis bawah ( `_` )
+* Variabel peka huruf besar-kecil ( `myAge` dan `myage` merupakan variabel yang berbeda)
+* Nama tidak boleh berisi spasi putih atau karakter khusus seperti !, #, %, dll.
+* kata kata yang terdapat pada fungsi bahasa C ( seperti `int` / `if` / `float` ) tidak bisa digunakan sebagai nama variabel.
+
 ## Tipe Data
-
-
-
-
-
-
 
 
 
