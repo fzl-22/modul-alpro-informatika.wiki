@@ -56,9 +56,10 @@ Setelah mengetahui Komentar Single-line, ada juga komentar yang disebut Komentar
 ``````` C
 /* 
 Ini adalah komentar multi-line 
-Semua yang berada di sini akan 
-diabaikan 
-*/  
+Kode dibawah ini akan me-outputkan
+kalimat "Hello World"
+*/
+printf("Hello World");  
 ```````
 
 ![image](https://user-images.githubusercontent.com/90125356/194712726-0f27b7c4-c95f-430c-91e7-1c308407cb0c.png)
