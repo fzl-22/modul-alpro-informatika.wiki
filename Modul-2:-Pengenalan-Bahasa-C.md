@@ -169,6 +169,22 @@ Dalam Bahasa C, terdapat beberapa jenis tipe data yaitu `Char`, `Integer`, `Floa
 | Double | 8 | ±1.7 x 10<sup>±308</sup> (estimasi) | `%lf` |
 | Char | 1 | -2<sup>7</sup> s.d 2<sup>7</sup> - 1 | `%c` |
 
+## Tipe Data Boolean
+Tipe data ini hanya bisa diisi dengan salah satu dari 2 nilai: `TRUE` atau `FALSE`. Tipe data boolean banyak dipakai dalam percabangan kode program, atau untuk memutuskan apa yang harus dijalankan pada sebuah kondisi if else. Sebagai contoh, `boolean` bisa digunakan untuk menentukan apakah sebuah angka genap atau ganjil berdasarkan input dari pengguna. Untuk keperluan ini kita harus memeriksa apakah angka itu bisa dibagi 2 (untuk angka genap), atau tidak bisa dibagi 2 (untuk angka ganjil). Tipe data boolean bisa digunakan untuk menampung kondisi seperti ini, benar atau salah (True atau False).
+<br><br>
+Yang cukup menarik, atau mungkin agak “aneh”, bahasa pemrograman C tidak memiliki tipe data Boolean bawaan. Operasi perbandingan yang seharusnya menghasilkan nilai boolean True atau False hanya menghasilkan integer 1 atau 0. Dalam bahasa C, nilai int `1` dianggap sebagai `true` sedangkan `0` dianggap sebagai `false`.
+
+``````` C
+#include <stdio.h>
+
+int main()
+{
+     int a = 1;
+     printf("%d \n",a==1); // output 1
+     printf("%d \n",a==2); // output 0
+     return 0;
+}
+```````
 
 # Aritmatika Dalam Bahasa Pemrograman 
 Adalah operator yang digunakan untuk memproses operasi **Aritmatika**, beberapa contoh operasi matematika yang sering digunakan adalah penjumlahan, pengurangan, perkalian, dan pembagian
