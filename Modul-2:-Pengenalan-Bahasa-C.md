@@ -248,6 +248,11 @@ Terdapat 2 jenis operator yaitu operator **relasional/logical** yang secara fung
 ````C
 printf("%d",1==2); //hasilnya adalah 0 atau false
 ````
+#### Namun dapat juga diassigemnt terlebih dahulu dalam nilai boolean
+````C
+bool isEqual = (1>=2);
+printf("%d",isEqual); //hasilnya false
+````
 #### Operator ini akan sangat dibutuhkan pada saat mengecek suatu kondisi pada percabangan if
 ````C
 int x = 3;
@@ -285,8 +290,9 @@ karena (x<=y) adalah true dan (x==2) juga true,
 maka nilai AND keduanya adalah True
 */
 ````
-<!---
+
 Contoh Kasus
 1. Buatlah sebuah program yang menginputkan nama dari driver gojek, jumlah penumpang per hari dalam kurun waktu 5 hari, lalu tampilkan nama, rata rata penumpang per hari, dan rata rata waktu kerja per hari (asumsikan tiap penumpang membutuhkan waktu 37 menit).
+![image](https://user-images.githubusercontent.com/114791455/194764171-c5d023f5-73bb-40e8-9539-642339be4778.png)
+
 2. Buatlah program untuk menghitung volume dan luas tabung dari inputan user! (gunakan constanta phi)
---->
