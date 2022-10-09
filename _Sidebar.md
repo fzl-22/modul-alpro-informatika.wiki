@@ -1,3 +1,4 @@
 [Home](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/wiki)
 
 * [Modul 1 : Pengenalan Pemrograman dan Instalasi IDE](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/wiki/Modul-1:-Pengenalan-Pemrograman-dan-Instalasi)
+* [Modul 2 : Pengenalan Bahasa C](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/wiki/Modul-2:-Pengenalan-Bahasa-C)
