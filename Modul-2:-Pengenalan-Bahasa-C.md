@@ -185,6 +185,26 @@ int main()
      return 0;
 }
 ```````
+Untuk tipe data `boolean` juga dapat menggunakan cara lain yaitu menambahkan file header `#include <stdbool.h>`, header ini tersedia untuk compiler **C99** ke atas. Bisa dibilang bahwa ini adalah cara “standar” untuk membuat tipe data boolean dalam bahasa C:
+``````` C
+#include <stdio.h>
+#include <stdbool.h>
+
+int main()
+{
+  bool a;
+  a = false;
+
+  if (a == true ) {
+    printf("Ini bernilai true\n");
+  }
+  else {
+    printf("Ini bernilai false\n");
+  }
+  return 0;
+}
+
+```````
 
 # Aritmatika Dalam Bahasa Pemrograman 
 Adalah operator yang digunakan untuk memproses operasi **Aritmatika**, beberapa contoh operasi matematika yang sering digunakan adalah penjumlahan, pengurangan, perkalian, dan pembagian
