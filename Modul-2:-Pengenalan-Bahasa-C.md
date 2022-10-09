@@ -156,11 +156,19 @@ Dalam Bahasa C, terdapat beberapa jenis tipe data yaitu `Char`, `Integer`, `Floa
 <br><br>
 
 | Tipe Data | Memori (byte) | Jangkauan Nilai | format Specifier |
-| -- | :--:| -- | :--: |
-| int | 4 | -32768 s/d 32767| `%i` & `%d` |
-| Float | 4 | 3.4E-38 s/d 3.4E+38 | `%f` |
-| Char | 1 | 128 s/d 127 | `%c` |
-| Double | 8 | 1.7E-308 s/d 1.7E+308 | `%s` |
+| -- | :--:| :--: | :--: |
+| short | 2 | -2<sup>15</sup> s/d 2<sup>15</sup> - 1 | `%hi` |
+| unsigned short | 2-4 | 0 s/d 2<sup>16</sup> - 1 | `%hu` |
+| int | 4 | -2<sup>31</sup> s/d 2<sup>31</sup> - 1 | `%d` |
+| unsigned int | 4 | 0 s/d 2<sup>32</sup> - 1| `%u` |
+| long | 4 | -2<sup>31</sup> s/d 2<sup>31</sup> - 1 | `%ld` |
+| unsigned long | 4 | 0 s/d 2<sup>32</sup> - 1| `%lu` |
+| long long | 8 | -2<sup>63</sup> s/d 2<sup>63</sup> - 1 | `%lld` |
+| unsigned long long | 8 | 0 s/d 2<sup>64</sup> - 1| `%llu` |
+| Float | 4 | ±3.4 x 10<sup>±38</sup> (estimasi) | `%f` |
+| Double | 8 | ±1.7 x 10<sup>±308</sup> (estimasi) | `%lf` |
+| Char | 1 | -2<sup>7</sup> s.d 2<sup>7</sup> - 1 | `%c` |
+
 
 # Aritmatika Dalam Bahasa Pemrograman 
 Adalah operator yang digunakan untuk memproses operasi **Aritmatika**, beberapa contoh operasi matematika yang sering digunakan adalah penjumlahan, pengurangan, perkalian, dan pembagian
