@@ -119,6 +119,36 @@ Berikut merupakan **ATURAN** untuk penamaan variabel :
 * Nama tidak boleh berisi spasi putih atau karakter khusus seperti !, #, %, dll.
 * kata kata yang terdapat pada fungsi bahasa C ( seperti `int` / `if` / `float` ) tidak bisa digunakan sebagai nama variabel.
 
+## Konstanta
+Konstanta sama halnya seperti variabel, bedanya terdapat pada nilainya yang bersifat tetap (konstan) Sesuai dengan namanya dan tidak bisa diubah sepanjang program berjalan. Inilah yang menjadi pembeda antara konstanta dengan variabel.
+<br><br>
+Terdapat dua cara untuk mendeklarasikan konstanta yaitu : 
+### preprocessor ( `#define` )
+Syntax yang digunakan adalah : 
+```````
+#define <nama_variabel> <value>
+```````
+Example 
+``````` C
+#include <stdio.h>
+#define phi 3.14
+
+int main()
+{
+     int jari = 7;
+     printf("Luas lingkaran adalah %.2f \n", phi*r*r);
+     return 0;
+}
+```````
+### keyword `const`
+Syntax yang digunakan adalah :
+```````
+const tipe_data nama_konstanta = value;
+```````
+example
+``````` C
+const float phi = 3.14;
+```````
 ## Tipe Data
 Tipe data merupakan jenis data yang ditampung oleh variabel. Tipe data menentukan jenis data seperti apa yang akan dimiliki oleh suatu variabel.
 <br><br>
@@ -212,4 +242,5 @@ maka nilai AND keduanya adalah True
 */
 ````
 
+Contoh Kasus
 
