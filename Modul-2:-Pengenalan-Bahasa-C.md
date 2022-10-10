@@ -110,7 +110,7 @@ prinf("x bernilai : %d", x);    // output " x bernilai 10 "
 dan untuk mencetak berbagai variabel dalam satu fungsi `printf()`, maka variabel dapat dipisahkan menggunakan tanda koma ( `,` ) : 
 ``````` C
 int x = 12, myAge = 20;
-prinf("Nomor favorit saya adalah %d dan umur saya adalah %d", x, myAge);    // output " x bernilai 10 " 
+prinf("Nomor favorit saya adalah %d dan umur saya adalah %d", x, myAge);    // output "Nomor favorit saya adalah 12 dan umur saya adalah 20" 
 ```````
 Berikut merupakan **ATURAN** untuk penamaan variabel : 
 * Variabel dapat berisi huruf, angka, dan garis bawah
