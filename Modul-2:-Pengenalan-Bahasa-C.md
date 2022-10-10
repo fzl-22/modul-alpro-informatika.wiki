@@ -126,17 +126,17 @@ Terdapat dua cara untuk mendeklarasikan konstanta yaitu :
 ### preprocessor ( `#define` )
 Syntax yang digunakan adalah : 
 ```````
-#define <nama_variabel> <value>
+#define <nama_konstanta> <value>
 ```````
 Example 
 ``````` C
 #include <stdio.h>
-#define phi 3.14
+#define pi 3.14
 
 int main()
 {
      int jari = 7;
-     printf("Luas lingkaran adalah %.2f \n", phi*r*r);
+     printf("Luas lingkaran adalah %.2f \n", pi*r*r);
      return 0;
 }
 ```````
@@ -152,7 +152,7 @@ const float phi = 3.14;
 ## Tipe Data
 Tipe data merupakan jenis data yang ditampung oleh variabel. Tipe data menentukan jenis data seperti apa yang akan dimiliki oleh suatu variabel.
 <br><br>
-Dalam Bahasa C, terdapat beberapa jenis tipe data yaitu `Char`, `Integer`, `Float`, `Array`, `Structure`, `Pointer`, `Enum`, dan `Void`. Dan apabila kita kelompokkan, maka akan terdapat empat kelompok tipe data, diantaranya adalah tipe data dasar, tipe data turunan, tipe data enum (bentukan), dan void. Untuk kali ini kita akan berfokus pada tipe data dasar, yang berisi `Char`, `Int`, `Float`, dan `double`.
+Dalam Bahasa C, terdapat beberapa jenis tipe data yaitu `char` (karakter), `int` (_integer_ / bilangan bulat), `float` (_floating point_ / bilangan real), `boolean` (boolean), `array`, `structure`, `pointer`, `enum`, dan `void`. Dan apabila kita kelompokkan, maka akan terdapat empat kelompok tipe data, diantaranya adalah tipe data dasar, tipe data turunan, tipe data enum (bentukan), dan void. Untuk kali ini kita akan berfokus pada tipe data dasar, yang berisi `char`, `int`, `bool`, `float`, dan `double`.
 <br><br>
 
 | Tipe Data | Memori (byte) | Jangkauan Nilai | format Specifier |
@@ -165,14 +165,14 @@ Dalam Bahasa C, terdapat beberapa jenis tipe data yaitu `Char`, `Integer`, `Floa
 | unsigned long | 4 | 0 s/d 2<sup>32</sup> - 1| `%lu` |
 | long long | 8 | -2<sup>63</sup> s/d 2<sup>63</sup> - 1 | `%lld` |
 | unsigned long long | 8 | 0 s/d 2<sup>64</sup> - 1| `%llu` |
-| Float | 4 | ±3.4 x 10<sup>±38</sup> (estimasi) | `%f` |
-| Double | 8 | ±1.7 x 10<sup>±308</sup> (estimasi) | `%lf` |
-| Char | 1 | -2<sup>7</sup> s.d 2<sup>7</sup> - 1 | `%c` |
+| float | 4 | ±3.4 x 10<sup>±38</sup> (estimasi) | `%f` |
+| double | 8 | ±1.7 x 10<sup>±308</sup> (estimasi) | `%lf` |
+| char | 1 | -2<sup>7</sup> s.d 2<sup>7</sup> - 1 | `%c` |
 
 ## Tipe Data Boolean
-Tipe data ini hanya bisa diisi dengan salah satu dari 2 nilai: `TRUE` atau `FALSE`. Tipe data boolean banyak dipakai dalam percabangan kode program, atau untuk memutuskan apa yang harus dijalankan pada sebuah kondisi if else. Sebagai contoh, `boolean` bisa digunakan untuk menentukan apakah sebuah angka genap atau ganjil berdasarkan input dari pengguna. Untuk keperluan ini kita harus memeriksa apakah angka itu bisa dibagi 2 (untuk angka genap), atau tidak bisa dibagi 2 (untuk angka ganjil). Tipe data boolean bisa digunakan untuk menampung kondisi seperti ini, benar atau salah (True atau False).
+Tipe data ini hanya bisa diisi dengan salah satu dari 2 nilai: `true` atau `false`. Tipe data boolean banyak dipakai dalam percabangan kode program, atau untuk memutuskan apa yang harus dijalankan pada sebuah kondisi if else. Sebagai contoh, `boolean` bisa digunakan untuk menentukan apakah sebuah angka genap atau ganjil berdasarkan input dari pengguna. Untuk keperluan ini kita harus memeriksa apakah angka itu bisa dibagi 2 (untuk angka genap), atau tidak bisa dibagi 2 (untuk angka ganjil). Tipe data boolean bisa digunakan untuk menampung kondisi seperti ini, benar atau salah (`true` atau `false`).
 <br><br>
-Yang cukup menarik, atau mungkin agak “aneh”, bahasa pemrograman C tidak memiliki tipe data Boolean bawaan. Operasi perbandingan yang seharusnya menghasilkan nilai boolean True atau False hanya menghasilkan integer 1 atau 0. Dalam bahasa C, nilai int `1` dianggap sebagai `true` sedangkan `0` dianggap sebagai `false`.
+Yang cukup menarik, atau mungkin agak “aneh”, bahasa pemrograman C tidak memiliki tipe data boolean bawaan. Operasi perbandingan yang seharusnya menghasilkan nilai boolean true atau false hanya menghasilkan integer 1 atau 0. Dalam bahasa C, nilai integer `1` dianggap sebagai `true` sedangkan `0` dianggap sebagai `false`.
 
 ``````` C
 #include <stdio.h>
