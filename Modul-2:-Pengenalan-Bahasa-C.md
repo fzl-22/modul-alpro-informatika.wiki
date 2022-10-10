@@ -135,7 +135,7 @@ Example
 
 int main()
 {
-     int jari = 7;
+     int r = 7;
      printf("Luas lingkaran adalah %.2f \n", pi*r*r);
      return 0;
 }
