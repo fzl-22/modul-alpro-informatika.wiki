@@ -294,6 +294,79 @@ maka nilai AND keduanya adalah True
 Contoh Kasus
 1. Buatlah sebuah program yang menginputkan nama dari driver gojek, jumlah penumpang per hari dalam kurun waktu 5 hari, lalu tampilkan nama, rata rata penumpang per hari, dan rata rata waktu kerja per hari (asumsikan tiap penumpang membutuhkan waktu 37 menit).
 ![image](https://user-images.githubusercontent.com/114791455/194764171-c5d023f5-73bb-40e8-9539-642339be4778.png)
+<br>
+
+Penyelesaian :
+
+``````` C
+#include <stdio.h>
+#include <stdlib.h>
+#define phi 3.14
+
+int main()
+{
+    printf("+------------------------+\n");
+    printf("| Volume dan Luas Tabung |\n");  // judul project
+    printf("+------------------------+\n\n");
+
+    float volume, luas;  // deklarasi variabel
+    int r,t; 
+    /* 
+    Variabel r untuk jari-jari,
+    variabel t untuk tinggi.
+    */
+
+    printf("masukkan jari jari tabung: ");
+    scanf("%d",&r);  //inputan user
+    printf("masukkan tinggi tabung: ");
+    scanf("%d",&t);  //inputan user
+
+    volume = phi * r * r * t;     // proses penghitungan
+    luas = 2 * phi * r * (t+r);
+
+    printf("volume tabung adalah %.2f \n",volume); // output volume dan luas permukaan
+    printf("luas permukaan tabung adalah %.2f",luas);
+    
+    return 0;
+}
+```````
 
 2. Buatlah program untuk menghitung volume dan luas tabung dari inputan user! (gunakan constanta phi)
 ![image](https://user-images.githubusercontent.com/114791455/194764835-b40cb315-ec5d-4489-975d-56b953447bdd.png)
+<br>
+penyelesaian : 
+
+``````` C
+#include <stdio.h>
+#include <stdlib.h>
+
+int main()
+{
+    printf("+------------------------------+\n");
+    printf("| Program Penghitung Rata-rata |\n");  // judul project
+    printf("+------------------------------+\n\n");
+
+    int h_kerja, penumpang, rata2;
+    const int waktu = 37; // waktu per penumpang
+        
+    printf("masukkan banyak hari kerja : ");
+    scanf("%d",&h_kerja);  //inputan user
+    printf("masukkan banyak penumpang : ");
+    scanf("%d",&penumpang);  //inputan user
+
+    rata2 = penumpang / h_kerja; //menghitung rata rata penumpang
+
+    printf("Rata rata penumpang dalam sehari sejumlah %d orang\n", rata2);
+
+    int jmlh = penumpang*waktu;
+    
+    int jam = jmlh / 60;
+    int menit = jmlh % 60;
+
+    printf("Jam kerja yang telah dilakukan adalah : \n");   
+    printf("%d jam\n%d menit\n", jam, menit);   
+
+    return 0;
+}
+
+```````
