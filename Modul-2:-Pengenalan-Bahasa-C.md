@@ -275,10 +275,10 @@ false && false = false
 ````
 * `||` **OR** (or) akan bernilai true jika salah satu nilai bernilai true. Tetapi akan bernilai false jika semua nilai false  <br/>
 ````C
-true && true = true 
-true && false = true 
-false && true = true 
-false && false = false 
+true || true = true 
+true || false = true 
+false || true = true 
+false || false = false 
 ````
 #### Operator **logical** biasanya digunakan untuk membandingakan hasil dari operator **relasional**
 ````C
