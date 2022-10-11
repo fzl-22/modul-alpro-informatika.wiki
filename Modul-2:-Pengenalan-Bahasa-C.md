@@ -290,11 +290,10 @@ karena (x<=y) adalah true dan (x==2) juga true,
 maka nilai AND keduanya adalah True
 */
 ````
-<!--
+
 Contoh Kasus
 1. Buatlah sebuah program yang menginputkan nama dari driver gojek, jumlah penumpang per hari dalam kurun waktu 5 hari, lalu tampilkan nama, rata rata penumpang per hari, dan rata rata waktu kerja per hari (asumsikan tiap penumpang membutuhkan waktu 37 menit).
 ![image](https://user-images.githubusercontent.com/114791455/194764171-c5d023f5-73bb-40e8-9539-642339be4778.png)
 
 2. Buatlah program untuk menghitung volume dan luas tabung dari inputan user! (gunakan constanta phi)
 ![image](https://user-images.githubusercontent.com/114791455/194764835-b40cb315-ec5d-4489-975d-56b953447bdd.png)
--->
