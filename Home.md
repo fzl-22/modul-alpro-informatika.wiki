@@ -12,11 +12,11 @@ Repository ini berisi modul-modul praktikum mata kuliah Algoritma dan Pemrograma
 * Tipe Data & Variabel
 * Operasi Aritmatika
 * Operator Logical/Relasional
-<!---
 ### Modul 3: Array dan String
 * Array 1 Dimensi
 * Array 2 Dimensi
 * String
+<!---
 ###  Modul 4: Percabangan
 * if
 * if else
