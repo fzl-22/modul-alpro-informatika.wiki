@@ -9,7 +9,6 @@ Array adalah struktur data pada memori yang terdiri dari sekumpulan elemen yang 
 ````
 Array digunakan untuk menghindari penggunaan nama-nama peubah yang banyak hanya untuk data dengan tipe yang sama dan proses yang sama. Contohnya ketika terdapat lima buah data yang akan diproses. Apabila tidak menggunakan array, maka kita membutuhkan lima variabel untuk menyimpan nilai masing-masing data seperti data1, data2, data3, data4, data5. Namun, jika menggunakan array, maka kita hanya membutuhkan satu variabel yaitu data[].
 
-Berikut adalah perbedaan ketika kita menggunakan array dan tidak.
 * Tidak Menggunakan Array
 ``````C
 #include <stdio.h>
