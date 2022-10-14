@@ -22,5 +22,16 @@ int main()
    return 0;
 }
 ``````
+
+``````C
+#include <stdio.h>
+
+int main()
+{
+   int data[] = {10, 20, 30, 40, 50};
+
+   return 0;
+}
+``````
 # Array 2 Dimensi
 # String
