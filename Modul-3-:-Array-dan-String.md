@@ -75,9 +75,17 @@ int main()
    int nilai[5] = {70, 65, 80, 95, 90};
    
    for(int i = 0; i < 5; i++){
-      printf("Nilai Index ke %d adalah %d\n", i, nilai[i];
+      printf("Nilai Index ke %d adalah %d\n", i, nilai[i]);
    }
 }
+```
+Output
+```C
+Nilai Index ke 0 adalah 70
+Nilai Index ke 1 adalah 65
+Nilai Index ke 2 adalah 80
+Nilai Index ke 3 adalah 95
+Nilai Index ke 4 adalah 90
 ```
 # Array 2 Dimensi
 # String
