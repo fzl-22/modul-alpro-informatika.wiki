@@ -10,7 +10,7 @@ Array adalah struktur data pada memori yang terdiri dari sekumpulan elemen yang 
 Array digunakan untuk menghindari penggunaan nama-nama peubah yang banyak hanya untuk data dengan tipe yang sama dan proses yang sama. Contohnya ketika terdapat lima buah data yang akan diproses. Apabila tidak menggunakan array, maka kita membutuhkan lima variabel untuk menyimpan nilai masing-masing data seperti `data1`, `data2`, `data3`, `data4`, `data5`. Namun, jika menggunakan array, maka kita hanya membutuhkan satu variabel yaitu `data[]`.
 
 * Tidak Menggunakan Array
-``````C
+```C
 #include <stdio.h>
 
 int main()
@@ -25,10 +25,10 @@ int data1 = 10;
 
    return 0;
 }
-``````
+```
 
 * Menggunakan Array
-``````C
+```C
 #include <stdio.h>
 
 int main()
@@ -37,7 +37,7 @@ int main()
 
    return 0;
 }
-``````
+```
 # Array 2 Dimensi
 # String
 ## Pengenalan String
