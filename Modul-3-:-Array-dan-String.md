@@ -41,21 +41,85 @@ int main()
 # Array 2 Dimensi
 # String
 ## Pengenalan String
-Secara umum, string merupakan kumpulan dari satu atau lebih karakter. Spesifik pada bahasa C, string didefinisikan sebagai kumpulan karakter yang diakhiri oleh karakter null ('\0').
+Secara umum, string merupakan kumpulan dari satu atau lebih karakter. Spesifik pada bahasa C, string didefinisikan sebagai kumpulan karakter yang diakhiri oleh karakter null (`'\0'`).
 
 Sehingga apabila digambarkan seperti berikut :
 
 ![](https://www.tutorialspoint.com/functional_programming/images/strings.jpg)
 
 ## Representasi String
-Pada bahasa C, string direpresentasikan oleh array bertipe char. Contoh pendeklarasian string:
+### Deklarasi String
+Pada bahasa C, string direpresentasikan oleh array bertipe `char`. Contoh pendeklarasian string:
 ```C
 #include <stdio.h>
 
 int main () 
 {  
-   char str[]= "String";
-   return 0;
+    char a[]= "Nasa";
+    return 0;
 
+}
+```
+Contoh di atas akan mendeklarasikan string bernama str dengan kapasitas 5 karakter, di mana `str[0] = 'N'`, `str[1] = 'a'`, `str[2] = 's'`, `str[3] = 'a'`, dan`str[4] = '\0'`. Perhatikan bahwa a[4] berisi karakter '\0' (null character), walaupun dalam literal string di atas tidak ada karakter tersebut.
+
+Dalam bahasa C, karakter null digunakan untuk menandakan akhir dari sebuah string.
+
+Contoh pendeklarasian string (2):
+```C
+#include <stdio.h>
+
+int main () 
+{  
+    char b[8];
+    return 0;
+
+}
+```
+Contoh di atas akan mendeklarasikan string bernama array yang dapat menampung maksimal 8 karakter, termasuk null character.
+
+### Input String
+Untuk menerima input string dari user, kita dapat menggunakan `scanf` atau `gets`. Perintah `scanf` akan membaca inputan string dari user dan berhenti ketika ada whitespace ataupun interupsi dari pengguna. Sedangkan `gets` akan membaca satu baris kumpulan karakter hingga enter atau interupsi dari pengguna.
+
+Contoh source code penggunaan `scanf` untuk membaca string:
+```C
+#include <stdio.h>
+
+int main () 
+{  
+    char nama[8];
+
+    printf("Nama : ");
+    scanf("%s", nama);
+
+    printf("Nama anda : %s", nama);
+    return 0;
+}
+```
+
+Kita dapat menggunakan fungsi `fgets` untuk menyimpan String dan fungsi `puts` untuk menampilkan value yang tersimpan. Kedua fungsi tersebut menjadi pengganti dari fungsi scan untuk membaca masukan dan fungsi `printf` untuk menampilkan value dari String. Berikut ini adalah contohnya :
+```C
+#include <stdio.h>
+
+int main () 
+{  
+    char nama[8];
+
+    printf("Nama : ");
+    fgets(nama, sizeof(nama), stdin);
+
+    printf("Nama anda: ");
+    puts(nama);
+    return 0;
+}
+```
+### String Array
+String pada pemrograman C dapat menyimpan 1 kata atau 1 kalimat. Namun yang disimpan beruba karakter per indexnya. Sehingga apabila kita ingin menyimpan 1 kata atau 1 kalimat dalam 1 kelompok, maka kita dapat menggunakan array 2 dimensi. Seperti contoh yang ada dibawah ini. Dimana terdapat 4 nama yang disimpan, setiap nama disimpan dalam 1 row.
+```C
+#include <stdio.h>
+
+int main () 
+{  
+    char team[4][10] = {"Rose", "Jennie", "Jisoo", "Lisa"};
+    return 0;
 }
 ```
