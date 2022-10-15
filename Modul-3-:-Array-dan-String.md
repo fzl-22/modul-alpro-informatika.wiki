@@ -120,6 +120,14 @@ String pada pemrograman C dapat menyimpan 1 kata atau 1 kalimat. Namun yang disi
 int main () 
 {  
     char team[4][10] = {"Rose", "Jennie", "Jisoo", "Lisa"};
+
+    for(int i=0; i<4;i++){
+        for(int j=0; j<10; j++){
+            printf("%c", team[i][j]);
+        }
+        printf("\n");
+    } 
+
     return 0;
 }
 ```
