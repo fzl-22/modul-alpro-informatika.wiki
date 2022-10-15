@@ -56,6 +56,14 @@ Array digunakan untuk memproses banyak algoritma seperti searching, sorting, max
 * **Berbasis Index:**
 Array menggunakan struktur data berbasis indeks yang membantu mengidentifikasi setiap elemen dalam array dengan mudah menggunakan indeks.
 ## Input dan Output Array 1 Dimensi
+Kita dapat melakukan proses input dan output array dengan menggunakan perulangan. Terdapat tiga macam perulangan yaitu for, while, dan do while. Kita dapat menggunakan ketiga jenis perulangan tersebut, namun pada kesempatan kali ini kita akan belajar dengan menggunakan perulangan for (materi perulangan akan dijelaskan lebih lanjut pada beberapa pertemuan selanjutnya).
+Berikut merupakan syntax dari perulangan for:
+```C
+for (initial value; condition; increment or decrement) 
+{
+   statements;
+}
+```
 # Array 2 Dimensi
 # String
 ## Pengenalan String
