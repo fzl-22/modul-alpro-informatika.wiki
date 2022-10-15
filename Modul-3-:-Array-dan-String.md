@@ -15,9 +15,7 @@ Array digunakan untuk menghindari penggunaan nama-nama peubah yang banyak hanya 
 
 int main()
 {
-   
-***
-int data1 = 10;
+   int data1 = 10;
    int data2 = 20;
    int data3 = 30;
    int data4 = 40;
