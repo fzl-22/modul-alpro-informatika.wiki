@@ -35,11 +35,11 @@ int main()
 
    return 0;
 }
+```
 
 Kita dapat mengakses array bedasarkan indexnya. Array memiliki 0 sebagai indeks pertama, bukan 1. Jika ukuran array adalah n, untuk mengakses elemen terakhir, digunakan indeks n-1.
 
 ![](https://media.geeksforgeeks.org/wp-content/uploads/C-Arrays.jpg)
-```
 ## Kekurangan dan Kelebihan Array
 ### Kekurangan Array
 * **Ukurannya Statis:** Memori yang dialokasikan ke array tidak dapat diperluas atau diperkecil. Hal ini tidak memungkinkan penyimpanan data tambahan jika array sudah penuh. Jika ukuran array perlu ditingkatkan selama proses pengembangan di tahap selanjutnya, maka satu-satunya pilihan adalah membuang array yang ada dan membuat array baru dengan ukuran yang diperbesar
