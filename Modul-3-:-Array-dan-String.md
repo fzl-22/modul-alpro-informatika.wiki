@@ -15,7 +15,9 @@ Array digunakan untuk menghindari penggunaan nama-nama peubah yang banyak hanya 
 
 int main()
 {
-   int data1 = 10;
+   
+***
+int data1 = 10;
    int data2 = 20;
    int data3 = 30;
    int data4 = 40;
@@ -38,9 +40,22 @@ int main()
 ``````
 # Array 2 Dimensi
 # String
-```` Markdown
-Dalam pemrograman C, string adalah urutan karakter yang diakhiri dengan karakter nol \0.
-````
+## Pengenalan String
+Secara umum, string merupakan kumpulan dari satu atau lebih karakter. Spesifik pada bahasa C, string didefinisikan sebagai kumpulan karakter yang diakhiri oleh karakter null ('\0').
+
 Sehingga apabila digambarkan seperti berikut :
 
 ![](https://www.tutorialspoint.com/functional_programming/images/strings.jpg)
+
+## Representasi String
+Pada bahasa C, string direpresentasikan oleh array bertipe char. Contoh pendeklarasian string:
+```C
+#include <stdio.h>
+
+int main () 
+{  
+   char str[]= "String";
+   return 0;
+
+}
+```
