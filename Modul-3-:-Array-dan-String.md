@@ -77,6 +77,7 @@ int main()
    for(int i = 0; i < 5; i++){
       printf("Nilai Index ke %d adalah %d\n", i, nilai[i]);
    }
+   return 0;
 }
 ```
 Output
@@ -86,6 +87,30 @@ Nilai Index ke 1 adalah 65
 Nilai Index ke 2 adalah 80
 Nilai Index ke 3 adalah 95
 Nilai Index ke 4 adalah 90
+```
+Selain itu, kita dapat mengubah value dari suatu array yang sudah ada dengan cara berikut.
+```C
+#include <stdio.h>
+
+int main()
+{
+   int nilai[5] = {70, 65, 80, 95, 90};
+   
+   for(int i = 0; i < 5; i++){
+      printf("Nilai Index ke %d adalah %d\n", i, nilai[i]);
+   }
+
+nilai[1] = 75;
+nilai[3] = 90;
+
+printf("\n);
+printf("\nNew Value:\n");
+
+for(int i = 0; i < 5; i++){
+      printf("Nilai Index ke %d adalah %d\n", i, nilai[i]);
+   }
+   return 0;
+}
 ```
 # Array 2 Dimensi
 # String
