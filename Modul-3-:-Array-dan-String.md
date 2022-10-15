@@ -38,7 +38,11 @@ int main()
 ```
 ## Kekurangan dan Kelebihan Array
 ### Kekurangan Array
-*
+* Ukurannya Statis: Memori yang dialokasikan ke array tidak dapat diperluas atau diperkecil. Hal ini tidak memungkinkan penyimpanan data tambahan jika array sudah penuh. Jika ukuran array perlu ditingkatkan selama proses pengembangan di tahap selanjutnya, maka satu-satunya pilihan adalah membuang array yang ada dan membuat array baru dengan ukuran yang diperbesar
+* Penggunaan Memori: Seringkali array dideklarasikan dengan ukuran yang besar untuk mengantisipasi apabila dibutuhkan ekspansi data. Ukuran yang besar membuat array memiliki index yang tidak memiliki nilai, hal ini merupakan pemborosan memori.
+```C
+char[100] = {"ALGORITMA"};
+```
 ### Kelebihan Array
 * **Optimasi Kode:**
 Array dapat menyimpan dan mengakses sejumlah besar data dengan menulis sepotong kecil kode tanpa harus mendeklarasikan variabel satu per satu.
@@ -46,8 +50,6 @@ Array dapat menyimpan dan mengakses sejumlah besar data dengan menulis sepotong 
 Array digunakan untuk memproses banyak algoritma seperti searching, sorting, maximum and minimum values, dan reversing dengan cara yang sederhana.
 * **Berbasis Index:**
 Array menggunakan struktur data berbasis indeks yang membantu mengidentifikasi setiap elemen dalam array dengan mudah menggunakan indeks.
-* **Alokasi Memori:**
-Array menyimpan elemen secara berurutan di lokasi memori, jadi tidak akan ada memori tambahan yang dialokasikan sehingga array mencegah pemborosan memori.
 ## Input dan Output Array 1 Dimensi
 # Array 2 Dimensi
 # String
