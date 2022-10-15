@@ -3,7 +3,7 @@
 * [Array 2 Dimensi](#array-2-dimensi)
 * [String](#string)
 # Array 1 Dimensi
-### Pengenalan Array
+## Pengenalan Array
 ```` Markdown
 Array adalah struktur data pada memori yang terdiri dari sekumpulan elemen yang bertipe sama.
 ````
