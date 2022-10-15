@@ -65,6 +65,20 @@ for (<initial_value>; <condition>; <increment_or_decrement>)
    <statements>;
 }
 ```
+### Output
+Berikut merupakan contoh untuk menampilkan keseluruhan value di dalam array.
+```C
+#include <stdio.h>
+
+int main()
+{
+   int nilai[5] = {70, 65, 80, 95, 90};
+   
+   for(int i = 0; i < 5; i++){
+      printf("Nilai Index ke %d adalah %d\n", i, nilai[i];
+   }
+}
+```
 # Array 2 Dimensi
 # String
 ## Pengenalan String
