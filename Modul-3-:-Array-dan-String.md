@@ -103,7 +103,7 @@ int main()
 nilai[1] = 75;
 nilai[3] = 90;
 
-printf("\n);
+printf("\n");
 printf("\nNew Value:\n");
 
 for(int i = 0; i < 5; i++){
