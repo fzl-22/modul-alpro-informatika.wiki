@@ -38,3 +38,6 @@ int main()
 ``````
 # Array 2 Dimensi
 # String
+```` Markdown
+Dalam pemrograman C, string adalah urutan karakter yang diakhiri dengan karakter nol \0.
+````
