@@ -11,7 +11,7 @@ Array digunakan untuk menghindari penggunaan nama-nama peubah yang banyak hanya 
 
 Kita dapat mengakses array bedasarkan indexnya. Array memiliki 0 sebagai indeks pertama, bukan 1. Jika ukuran array adalah n, untuk mengakses elemen terakhir, digunakan indeks n-1.
 
-![][(https://materikuliah.tigaputri.asia/wp-content/uploads/2017/12/Contoh-Array.jpg)](https://media.geeksforgeeks.org/wp-content/uploads/C-Arrays.jpg)
+![](https://media.geeksforgeeks.org/wp-content/uploads/C-Arrays.jpg)
 * Tidak Menggunakan Array
 ```C
 #include <stdio.h>
