@@ -127,6 +127,28 @@ Nilai Index ke 3 adalah 90
 Nilai Index ke 4 adalah 90
 ```
 # Array 2 Dimensi
+Sebuah array dikatakan multidimensional apabila tiap elemen array menampung array lainnya. Apabila array satu dimensi hanya memiliki sebuah index, array multidimensi memiliki dua atau lebih index untuk mengakses elemen dalam array tersebut.
+
+Cara deklarasinya pun berbeda dari array satu dimensi. Kita memerlukan N buah kurung siku untuk membuat array dengan N-dimensi.
+
+Berikut adalah contoh program dengan array dua dimensi:
+```C
+#include <stdio.h>
+
+int main () 
+{  
+    int matrix[4][5];
+    matrix[2][3] = 101;
+    matrix[1][4] = 420;
+    return 0;
+}
+```
+Apabila diilustrasikan, bentuk array dua dimensi layaknya baris dan kolom, seperti gambar di bawah.
+
+<img src="https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/multidimensionalarray-1.jpg" width="800">
+
+Selain bentuk dua dimensi, kita dapat membuat array hingga N-dimensi, sesuai kebutuhan.
+
 # String
 ## Pengenalan String
 Secara umum, string merupakan kumpulan dari satu atau lebih karakter. Spesifik pada bahasa C, string didefinisikan sebagai kumpulan karakter yang diakhiri oleh karakter null (`'\0'`).
