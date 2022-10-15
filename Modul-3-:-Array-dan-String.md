@@ -103,7 +103,6 @@ int main()
 nilai[1] = 75;
 nilai[3] = 90;
 
-printf("\n");
 printf("\nNew Value:\n");
 
 for(int i = 0; i < 5; i++){
@@ -111,6 +110,21 @@ for(int i = 0; i < 5; i++){
    }
    return 0;
 }
+```
+Output
+```C
+Nilai Index ke 0 adalah 70
+Nilai Index ke 1 adalah 65
+Nilai Index ke 2 adalah 80
+Nilai Index ke 3 adalah 95
+Nilai Index ke 4 adalah 90
+
+New Value:
+Nilai Index ke 0 adalah 70
+Nilai Index ke 1 adalah 75
+Nilai Index ke 2 adalah 80
+Nilai Index ke 3 adalah 90
+Nilai Index ke 4 adalah 90
 ```
 # Array 2 Dimensi
 # String
