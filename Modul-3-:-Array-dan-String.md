@@ -38,8 +38,8 @@ int main()
 ```
 ## Kekurangan dan Kelebihan Array
 ### Kekurangan Array
-* Ukurannya Statis: Memori yang dialokasikan ke array tidak dapat diperluas atau diperkecil. Hal ini tidak memungkinkan penyimpanan data tambahan jika array sudah penuh. Jika ukuran array perlu ditingkatkan selama proses pengembangan di tahap selanjutnya, maka satu-satunya pilihan adalah membuang array yang ada dan membuat array baru dengan ukuran yang diperbesar
-* Penggunaan Memori: Seringkali array dideklarasikan dengan ukuran yang besar untuk mengantisipasi apabila dibutuhkan ekspansi data. Ukuran yang besar membuat array memiliki index yang tidak memiliki nilai, hal ini merupakan pemborosan memori.
+* **Ukurannya Statis:** Memori yang dialokasikan ke array tidak dapat diperluas atau diperkecil. Hal ini tidak memungkinkan penyimpanan data tambahan jika array sudah penuh. Jika ukuran array perlu ditingkatkan selama proses pengembangan di tahap selanjutnya, maka satu-satunya pilihan adalah membuang array yang ada dan membuat array baru dengan ukuran yang diperbesar
+* **Penggunaan Memori:** Seringkali array dideklarasikan dengan ukuran yang besar untuk mengantisipasi apabila dibutuhkan ekspansi data. Ukuran yang besar membuat array memiliki index yang tidak memiliki nilai, hal ini merupakan pemborosan memori.
 ```C
 char[100] = {"ALGORITMA"};
 ```
