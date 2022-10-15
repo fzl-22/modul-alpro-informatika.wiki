@@ -37,7 +37,7 @@ int main()
 }
 ```
 ## Kelebihan dan Kekurangan Array
-## Kelebihan Array
+### Kelebihan Array
 * Optimasi Kode
 Array dapat menyimpan dan mengakses sejumlah besar data dengan menulis sepotong kecil kode tanpa harus mendeklarasikan variabel satu per satu.
 * Fungsionalitas
@@ -46,7 +46,7 @@ Array digunakan untuk memproses banyak algoritma seperti searching, sorting, max
 Array menggunakan struktur data berbasis indeks yang membantu mengidentifikasi setiap elemen dalam array dengan mudah menggunakan indeks.
 * Alokasi Memori
 Array menyimpan elemen secara berurutan di lokasi memori, jadi tidak akan ada memori tambahan yang dialokasikan sehingga array mencegah pemborosan memori.
-## Kekurangan Array
+### Kekurangan Array
 *
 ## Input dan Output Array 1 Dimensi
 # Array 2 Dimensi
