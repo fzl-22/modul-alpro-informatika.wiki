@@ -139,7 +139,7 @@ int main ()
 {  
     int matrix[4][5];
     matrix[2][3] = 101;
-    matrix[1][4] = 420;
+    matrix[3][4] = 420;
     return 0;
 }
 ```
