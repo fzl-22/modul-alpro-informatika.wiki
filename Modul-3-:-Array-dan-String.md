@@ -5,7 +5,8 @@
 # Array 1 Dimensi
 ## Pengenalan Array
 ```` Markdown
-Array adalah struktur data pada memori yang terdiri dari sekumpulan elemen yang memiliki tipe data sama.
+Array adalah struktur data pada memori yang terdiri dari  
+sekumpulan elemen yang memiliki tipe data sama.
 ````
 Array digunakan untuk menghindari penggunaan nama-nama peubah yang banyak hanya untuk data dengan tipe yang sama dan proses yang sama. Contohnya ketika terdapat lima buah data yang akan diproses. Apabila tidak menggunakan array, maka kita membutuhkan lima variabel untuk menyimpan nilai masing-masing data seperti `data1`, `data2`, `data3`, `data4`, `data5`. Namun, jika menggunakan array, maka kita hanya membutuhkan satu variabel yaitu `data[]`.
 
@@ -151,7 +152,11 @@ Selain bentuk dua dimensi, kita dapat membuat array hingga N-dimensi, sesuai keb
 
 # String
 ## Pengenalan String
-Secara umum, string merupakan kumpulan dari satu atau lebih karakter. Spesifik pada bahasa C, string didefinisikan sebagai kumpulan karakter yang diakhiri oleh karakter null (`'\0'`).
+````
+Secara umum, string merupakan kumpulan dari satu atau lebih karakter.
+Spesifik pada bahasa C, string didefinisikan sebagai kumpulan karakter
+yang diakhiri oleh karakter null (`'\0'`).
+````
 
 Sehingga apabila digambarkan seperti berikut :
 
