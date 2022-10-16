@@ -202,7 +202,9 @@ int main()
 }
 ```
 Output
-`2`
+```C
+2
+```
 
 Apabila diilustrasikan, bentuk array dua dimensi layaknya baris dan kolom, seperti gambar di bawah.
 
