@@ -153,11 +153,12 @@ int main()
 }
 ```
 Input
-```C50
-Masukkan nilai elemen array ke-1 : 60
-Masukkan nilai elemen array ke-2 : 70
-Masukkan nilai elemen array ke-3 : 75
-Masukkan nilai elemen array ke-4 : 80
+```C
+50
+60
+70
+75
+80
 ```
 Output
 ```C
