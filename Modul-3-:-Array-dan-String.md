@@ -67,7 +67,7 @@ for (<initial_value>; <condition>; <increment_or_decrement>)
 }
 ```
 ### Output
-Berikut merupakan contoh untuk menampilkan value di dalam array.
+Berikut merupakan kode program untuk menampilkan value di dalam array.
 ```C
 #include <stdio.h>
 
@@ -76,7 +76,7 @@ int main()
    int nilai[5] = {70, 65, 80, 95, 90};
    
    // Menampilkan value pada index tertentu
-   printf("%d", nilai[3]);
+   printf("Nilai index ke 3 adalah %d", nilai[3]);
    printf("\n\n");
 
    // Menampilkan seluruh value pada array
@@ -94,7 +94,7 @@ Nilai Index ke 2 adalah 80
 Nilai Index ke 3 adalah 95
 Nilai Index ke 4 adalah 90
 ```
-Selain itu, kita dapat mengubah value dari suatu array yang sudah ada dengan cara berikut.
+Selain itu, kita dapat mengubah value dari suatu array yang sudah ada dengan kode program berikut.
 ```C
 #include <stdio.h>
 
@@ -131,6 +131,42 @@ Nilai Index ke 1 adalah 75
 Nilai Index ke 2 adalah 80
 Nilai Index ke 3 adalah 90
 Nilai Index ke 4 adalah 90
+```
+### Input
+Sama seperti proses output, proses input juga dapat menggunakan perulangan untuk memasukkan nilai ke dalam array. Kita dapat menginisialisasi index dari array yang akan diisi dengan data untuk melakukan input elemen array.
+```C
+#include <stdio.h>
+
+int main()
+{
+   int nilai[5];
+
+   for (int i = 0; i < 5; i++){
+      printf("Masukkan nilai elemen array ke-%d : ", i);
+      scanf("%d", &nilai[i]);
+   }
+   printf("\n\n");
+
+   for (int i = 0; i < 5; i++){
+      printf("Nilai array ke-%d : %d\n", i, nilai[i]);
+   }
+}
+```
+Input
+```C
+Masukkan nilai elemen array ke-0 : 50
+Masukkan nilai elemen array ke-1 : 60
+Masukkan nilai elemen array ke-2 : 70
+Masukkan nilai elemen array ke-3 : 75
+Masukkan nilai elemen array ke-4 : 80
+```
+Output
+```C
+Nilai array ke-0 : 50
+Nilai array ke-1 : 60
+Nilai array ke-2 : 70
+Nilai array ke-3 : 75
+Nilai array ke-4 : 80
 ```
 # Array 2 Dimensi
 Sebuah array dikatakan multidimensional apabila tiap elemen array menampung array lainnya. Apabila array satu dimensi hanya memiliki sebuah index, array multidimensi memiliki dua atau lebih index untuk mengakses elemen dalam array tersebut.
