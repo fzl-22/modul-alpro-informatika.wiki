@@ -139,17 +139,20 @@ Sama seperti proses output, proses input juga dapat menggunakan perulangan untuk
 
 int main()
 {
-   int nilai[5];
+   int banyak_data = 5;
 
-   for (int i = 0; i < 5; i++){
+   int nilai[banyak_data];
+
+   for (int i = 0; i < banyak_data; i++){
       printf("Masukkan nilai elemen array ke-%d : ", i);
       scanf("%d", &nilai[i]);
    }
    printf("\n\n");
 
-   for (int i = 0; i < 5; i++){
+   for (int i = 0; i < banyak_data; i++){
       printf("Nilai array ke-%d : %d\n", i, nilai[i]);
    }
+   return 0;
 }
 ```
 Input
@@ -173,7 +176,7 @@ Sebuah array dikatakan multidimensional apabila tiap elemen array menampung arra
 
 Cara deklarasinya pun berbeda dari array satu dimensi. Kita memerlukan N buah kurung siku untuk membuat array dengan N-dimensi.
 
-Berikut adalah contoh program dengan array dua dimensi:
+Berikut adalah contoh kode program dengan array dua dimensi:
 ```C
 #include <stdio.h>
 
@@ -191,6 +194,51 @@ Apabila diilustrasikan, bentuk array dua dimensi layaknya baris dan kolom, seper
 
 Selain bentuk dua dimensi, kita dapat membuat array hingga N-dimensi, sesuai kebutuhan.
 
+Kita dapat melakukan proses input dan output pada array multidimensional array (2 dimensi atau lebih) dengan menggunakan nested loop.
+
+Berikut kode program untuk melakukan proses input dan output pada array 2 dimensi.
+```C
+#include <stdio.h>
+
+int main()
+{
+   int x = 2;
+   int y = 3;
+
+   int matrix [x][y];
+
+   for(int i = 0; i < x; i++){
+      for(int j = 0; j < y; j++){
+         printf("Masukkan nilai matrix pada index ke [%d][%d] : ", i, j);
+         scanf("%d", &matrix[i][j]);
+      }
+   }
+   printf("\n\n");
+   for(int i = 0; i < x; i++){
+      for(int j = 0; j < y; j++){
+         printf("Nilai matrix pada index ke [%d][%d] adalah %d\n", i, j, matrix[i][j]);
+      }
+   }
+}
+```
+Input
+```C
+50
+60
+70
+80
+90
+100
+```
+Output
+```C
+Nilai matrix pada index ke [0][0] adalah 50     
+Nilai matrix pada index ke [0][1] adalah 60     
+Nilai matrix pada index ke [0][2] adalah 70     
+Nilai matrix pada index ke [1][0] adalah 80     
+Nilai matrix pada index ke [1][1] adalah 90     
+Nilai matrix pada index ke [1][2] adalah 100
+```
 # String
 ## Pengenalan String
 ````
