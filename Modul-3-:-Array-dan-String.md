@@ -194,7 +194,7 @@ Apabila diilustrasikan, bentuk array dua dimensi layaknya baris dan kolom, seper
 
 Selain bentuk dua dimensi, kita dapat membuat array hingga N-dimensi, sesuai kebutuhan.
 
-Kita dapat melakukan proses input dan output pada array multidimensional array (2 dimensi atau lebih) dengan menggunakan nested loop.
+Kita dapat melakukan proses input dan output pada multidimensional array (2 dimensi atau lebih) dengan menggunakan nested loop.
 
 Berikut kode program untuk melakukan proses input dan output pada array 2 dimensi.
 ```C
