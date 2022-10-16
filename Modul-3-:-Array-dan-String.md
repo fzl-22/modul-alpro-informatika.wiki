@@ -219,6 +219,7 @@ int main()
          printf("Nilai matrix pada index ke [%d][%d] adalah %d\n", i, j, matrix[i][j]);
       }
    }
+   return 0;
 }
 ```
 Input
