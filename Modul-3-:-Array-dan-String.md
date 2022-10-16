@@ -191,7 +191,7 @@ int main ()
     return 0;
 }
 ```
-Kita dapat mengakses suatu index pada array dengan cara berikut.
+Kita dapat mengakses suatu index pada array dua dimensi dengan cara berikut.
 ```C
 #include <stdio.h>
 
