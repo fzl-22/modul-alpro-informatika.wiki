@@ -57,9 +57,9 @@ Array digunakan untuk memproses banyak algoritma seperti searching, sorting, max
 * **Berbasis Index:**
 Array menggunakan struktur data berbasis indeks yang membantu mengidentifikasi setiap elemen dalam array dengan mudah menggunakan indeks.
 ## Input dan Output Array 1 Dimensi
-Kita dapat melakukan proses input dan output array dengan menggunakan perulangan. Terdapat tiga macam perulangan yaitu for, while, dan do while. Kita dapat menggunakan ketiga jenis perulangan tersebut, namun pada kesempatan kali ini kita akan belajar dengan menggunakan perulangan for (materi perulangan akan dijelaskan lebih lanjut pada beberapa pertemuan selanjutnya).
+Kita dapat melakukan proses input dan output array dengan menggunakan perulangan. Terdapat tiga macam perulangan yaitu `for`, `while`, dan `do while`. Kita dapat menggunakan ketiga jenis perulangan tersebut, namun pada kesempatan kali ini kita akan belajar dengan menggunakan perulangan `for` (materi perulangan akan dijelaskan lebih lanjut pada beberapa pertemuan selanjutnya).
 
-Berikut merupakan syntax dari perulangan for:
+Berikut merupakan syntax dari perulangan `for`:
 ```C
 for (<initial_value>; <condition>; <increment_or_decrement>) 
 {
@@ -67,7 +67,7 @@ for (<initial_value>; <condition>; <increment_or_decrement>)
 }
 ```
 ### Output
-Berikut merupakan contoh untuk menampilkan keseluruhan value di dalam array.
+Berikut merupakan contoh untuk menampilkan value di dalam array.
 ```C
 #include <stdio.h>
 
@@ -75,6 +75,11 @@ int main()
 {
    int nilai[5] = {70, 65, 80, 95, 90};
    
+   // Menampilkan value pada index tertentu
+   printf("%d", nilai[3]);
+   printf("\n\n");
+
+   // Menampilkan seluruh value pada array
    for(int i = 0; i < 5; i++){
       printf("Nilai Index ke %d adalah %d\n", i, nilai[i]);
    }
