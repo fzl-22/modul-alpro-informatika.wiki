@@ -153,8 +153,7 @@ int main()
 }
 ```
 Input
-```C
-Masukkan nilai elemen array ke-0 : 50
+```C50
 Masukkan nilai elemen array ke-1 : 60
 Masukkan nilai elemen array ke-2 : 70
 Masukkan nilai elemen array ke-3 : 75
