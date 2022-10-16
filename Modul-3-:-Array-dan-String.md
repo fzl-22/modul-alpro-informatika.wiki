@@ -191,6 +191,19 @@ int main ()
     return 0;
 }
 ```
+Kita dapat mengakses suatu index pada array dengan cara berikut.
+```C
+#include <stdio.h>
+
+int main()
+{
+    int matrix[2][3] = {{1, 2, 3}, {3, 4, 5}};
+    printf("%d", matrix[0][1]);
+}
+```
+Output
+`2`
+
 Apabila diilustrasikan, bentuk array dua dimensi layaknya baris dan kolom, seperti gambar di bawah.
 
 <img src="https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/multidimensionalarray-1.jpg" width="800">
