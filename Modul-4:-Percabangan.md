@@ -126,6 +126,8 @@ Dari program di atas, dapat disimpulkan bahwa cara kerja percabangan 'If-Else If
 * Jika kondisi dalam `else if` bernilai `True`, maka perintah di dalamnya akan dieksekusi. Apabila bernilai `False`, maka _sequence_ selanjutnya akan dijalankan (apabila sequence selanjutnya adalah `else if` juga, maka ulangi langkah yang sama untuk `else if` tersebut).
 * Apabila statement `else` ditambahkan di akhir, maka perintah di dalamnya akan dieksekusi ketika semua kondisi di dalam `if` dan `else if` sudah diperiksa dan semuanya bernilai `False`.
 
+## Percabangan 'Switch-Case'
+
 ## Percabangan Bersarang (_Nested Conditional_)
 
 **Percabangan bersarang** (_nested conditional_) adalah kasus ketika ada percabangan di dalam suatu percabangan. Kasus ini akan terjadi apabila terdapat percabangan lain di dalam perintah dari suatu percabangan. Agar lebih jelas, perhatikan kode program di bawah ini:
