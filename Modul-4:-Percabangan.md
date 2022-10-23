@@ -124,7 +124,7 @@ printf("Program telah selesai dijalankan");
 `````````
 Dari program di atas, dapat disimpulkan bahwa cara kerja percabangan 'If-Else If-Else' adalah sebagai berikut:
 * Jika kondisi pada `if` bernilai `True`, maka **perintah di dalam `if` tersebut akan dieksekusi**.
-* Jika kondisi pada `if` bernilai `False`, maka **kondisi dalam `elif` akan diperiksa**.
+* Jika kondisi pada `if` bernilai `False`, maka **kondisi dalam `else if` akan diperiksa**.
 * Jika kondisi dalam `else if` bernilai `True`, maka perintah di dalamnya akan dieksekusi. Apabila bernilai `False`, maka _sequence_ selanjutnya akan dijalankan (apabila sequence selanjutnya adalah `else if` juga, maka ulangi langkah yang sama untuk `else if` tersebut).
 * Apabila statement `else` ditambahkan di akhir, maka perintah di dalamnya akan dieksekusi ketika semua kondisi di dalam `if` dan `else if` sudah diperiksa dan semuanya bernilai `False`.
 
