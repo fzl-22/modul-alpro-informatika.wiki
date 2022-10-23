@@ -174,7 +174,6 @@ switch(predikatMahasiswa){
         break;
     default:
         printf("Predikat Tidak Valid\n");
-        break;
 }
 ```````
 
