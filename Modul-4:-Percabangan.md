@@ -130,6 +130,21 @@ Dari program di atas, dapat disimpulkan bahwa cara kerja percabangan 'If-Else If
 
 ## Percabangan 'Switch-Case'
 
+Selain percabangan `if` dan kawan-kawannya, percabangan juga dapat dilakukan dengan `switch`. Perbedaannya, `switch` menguji apakah sebuah variabel tunggal (_ekspresi_) yang bertipe data `int` atau `char` memiliki kecocokan dengan kasus ekspresi-konstan di setiap blok `case`. Setelah itu, perintah akan dijalankan sesuai dengan blok `case` mana yang nilai ekspresi-konstannya cocok dengan nilai variabel tunggal (_ekspresi_). Untuk lebih jelasnya, berikut adalah format dari percabangan `switch-case`:
+
+```````c
+switch(ekspresi){
+    case ekspresi-konstan1:
+        statement1;
+        break;
+    case ekspresi-konstan2:
+        statement2;
+        break;
+    default:
+        statement;
+}
+```````
+
 ## Percabangan Bersarang (_Nested Conditional_)
 
 **Percabangan bersarang** (_nested conditional_) adalah kasus ketika ada percabangan di dalam suatu percabangan. Kasus ini akan terjadi apabila terdapat percabangan lain di dalam perintah dari suatu percabangan. Agar lebih jelas, perhatikan kode program di bawah ini:
