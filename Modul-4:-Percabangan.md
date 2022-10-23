@@ -100,7 +100,7 @@ Dari contoh di atas, maka kondisi di dalam `else` secara otomatis akan menjadi `
 
 ## Percabangan 'If-Else If-Else'
 
-**Percabangan 'If-Else If-Else'** merupakan _multiple alternative selection_, karena memiliki lebih dari dua pilihan keputusan. 
+**Percabangan 'else-if'** merupakan _multiple alternative selection_, karena memiliki lebih dari dua pilihan keputusan. 
 
 `````````C
 int nilai;
