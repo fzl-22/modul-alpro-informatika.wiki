@@ -145,6 +145,10 @@ switch(ekspresi){
 }
 ```````
 
+Pada format di atas, ada statement baru yang muncul, yaitu `break` dan `default`. Aturan penggunaan dari statement tersebut adalah sebagai berikut:
+1. Statement `break` harus ditambahkan di akhir setiap blok case untuk memberi tanda bahwa blok case tersebut sudah berakhir.
+2. Statement `default` bersifat opsional. Apabila `default` ada, maka perintah yang ada di dalamnya akan dijalankan apabila semua `case` di atasnya tidak cocok.
+
 ## Percabangan Bersarang (_Nested Conditional_)
 
 **Percabangan bersarang** (_nested conditional_) adalah kasus ketika ada percabangan di dalam suatu percabangan. Kasus ini akan terjadi apabila terdapat percabangan lain di dalam perintah dari suatu percabangan. Agar lebih jelas, perhatikan kode program di bawah ini:
