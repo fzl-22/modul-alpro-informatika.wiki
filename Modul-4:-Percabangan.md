@@ -149,6 +149,35 @@ Pada format di atas, ada statement baru yang muncul, yaitu `break` dan `default`
 1. Statement `break` harus ditambahkan di akhir setiap blok case untuk memberi tanda bahwa blok case tersebut sudah berakhir.
 2. Statement `default` bersifat opsional. Apabila `default` ada, maka perintah yang ada di dalamnya akan dijalankan apabila semua `case` di atasnya tidak cocok.
 
+Berikut adalah contoh penggunaan dari percabangan `switch-case`:
+
+```````c
+char predikatMahasiswa;
+printf("Masukkan predikat mahasiswa: ");
+scanf("%c", &predikatMahasiswa)
+
+switch(predikatMahasiswa){
+    case `A`:
+        printf("Sangat Baik\n");
+        break;
+    case `B`:
+        printf("Baik\n");
+        break;
+    case `C`:
+        printf("Cukup\n");
+        break;
+    case `D`:
+        printf("Kurang\n");
+        break;
+    case `E`:
+        printf("Sangat Kurang\n");
+        break;
+    default:
+        printf("Predikat Tidak Valid\n");
+        break;
+}
+```````
+
 ## Percabangan Bersarang (_Nested Conditional_)
 
 **Percabangan bersarang** (_nested conditional_) adalah kasus ketika ada percabangan di dalam suatu percabangan. Kasus ini akan terjadi apabila terdapat percabangan lain di dalam perintah dari suatu percabangan. Agar lebih jelas, perhatikan kode program di bawah ini:
