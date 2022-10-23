@@ -44,12 +44,15 @@ Penulisan format percabangan di atas memiliki syarat-syarat berikut:
 ## Percabangan 'If'
 **Percabangan 'If'** merupakan _single alternative selection_, karena hanya memiliki satu pilihan keputusan. Perhatikan contoh berikut:
 
-````````python
-nilai = int(input("Masukkan Nilai Mahasiswa: "))
+````````C
+int nilai;
+printf("Masukkan Nilai : ");
+scanf("%d",&nilai);
 
-if nilai > 80:
-    print("Predikat A")
-print("Program telah selesai dijalankan")
+if (nilai > 80){
+    printf("Predikat A");
+}
+printf("Program telah selesai dijalankan");
 ````````
 
 Perhatikan bahwa dari contoh di atas, maka dapat disimpulkan bahwa cara kerja dari percabangan `if` adalah sebagai berikut:
@@ -60,14 +63,17 @@ Perhatikan bahwa dari contoh di atas, maka dapat disimpulkan bahwa cara kerja da
 
 **Percabangan 'If-Else'** merupakan _dual alternative selection_, karena memiliki dua pilihan keputusan. Perhatikan contoh berikut:
 
-`````````python
-nilai = int(input("Masukkan Nilai Mahasiswa: "))
+`````````C
+int nilai;
+printf("Masukkan Nilai : ");
+scanf("%d",&nilai);
 
-if nilai > 80:
-    print("Predikat A")
-else:
-    print("Predikat Bukan A")
-print("Program telah selesai dijalankan")
+if (nilai > 80){
+    printf("Predikat A");
+else{
+    printf("Predikat Bukan A");
+}
+printf("Program telah selesai dijalankan");
 `````````
 
 Dari contoh di atas, bisa disimpulkan bahwa cara kerja dari percabangan 'If-Else' adalah sebagai berikut:
@@ -76,70 +82,80 @@ Dari contoh di atas, bisa disimpulkan bahwa cara kerja dari percabangan 'If-Else
 
 Dengan kata lain, kondisi `else` memeriksa kondisi selain dari kondisi `if`. Apabila kondisi di dalam `if` adalah `nilai > 80`, maka kondisi di dalam `else` secara otomatis akan menjadi `nilai <= 80`. Contoh lain untuk menggambarkan kondisi `else` adalah sebagai berikut:
 
-`````````python
-nilai = int(input("Masukkan Nilai Mahasiswa: "))
+`````````C
+int nilai;
+printf("Masukkan Nilai : ");
+scanf("%d",&nilai);
 
-if nilai > 80 and nilai <= 100:
-    print("Predikat A")
-else:
-    print("Predikat Bukan A")
-print("Program telah selesai dijalankan")
+if (nilai > 80 && nilai <= 100){
+    printf("Predikat A");
+}else{
+    printf("Predikat Bukan A");
+}
+printf("Program telah selesai dijalankan");
 `````````
-Dari contoh di atas, maka kondisi di dalam `else` secara otomatis akan menjadi `nilai <= 80 or nilai > 100`.
+Dari contoh di atas, maka kondisi di dalam `else` secara otomatis akan menjadi `nilai <= 80 || nilai > 100`.
 
-## Percabangan 'If-Elif-Else'
+## Percabangan 'If-Else If-Else'
 
-**Percabangan 'If-Elif-Else'** merupakan _multiple alternative selection_, karena memiliki lebih dari dua pilihan keputusan. Sebagai pengetahuan tambahan, kepanjangan dari `elif` adalah 'else if'. Untuk mengetahui cara kerjanya, perhatikan contoh berikut:
+**Percabangan 'If-Else If-Else'** merupakan _multiple alternative selection_, karena memiliki lebih dari dua pilihan keputusan. 
 
-`````````python
-nilai = int(input("Masukkan Nilai Mahasiswa: "))
+`````````C
+int nilai;
+printf("Masukkan Nilai : ");
+scanf("%d",&nilai);
 
-if nilai > (80 and nilai <= 100):
-    print("Predikat A")
-elif nilai > 70 and nilai <= 80:
-    print("Predikat B")
-elif nilai > 60 and nilai <= 70:
-    print("Predikat C")
-elif nilai > 50 and nilai <= 60:
-    print("Predikat D")
-elif nilai >= 0 and nilai <= 50:
-    print("Predikat E")
-else:
-    print("Nilai tidak valid")
-print("Program telah selesai dijalankan")
+if (nilai > 80 && nilai <= 100){
+    printf("Predikat A");
+}else if (nilai > 70 && nilai <= 80){
+    printf("Predikat B");
+}else if (nilai > 60 && nilai <= 7){
+    printf("Predikat C");
+}else if (nilai > 50 && nilai <= 60){
+    printf("Predikat D");
+}else if (nilai >= 0 and nilai <= 50){
+    printf("Predikat E");
+}else{
+    printf("Nilai tidak valid");
+}
+printf("Program telah selesai dijalankan");
 `````````
-Dari program di atas, dapat disimpulkan bahwa cara kerja percabangan 'If-Elif-Else' adalah sebagai berikut:
+Dari program di atas, dapat disimpulkan bahwa cara kerja percabangan 'If-Else If-Else' adalah sebagai berikut:
 * Jika kondisi pada `if` bernilai `True`, maka **perintah di dalam `if` tersebut akan dieksekusi**.
 * Jika kondisi pada `if` bernilai `False`, maka **kondisi dalam `elif` akan diperiksa**.
-* Jika kondisi dalam `elif` bernilai `True`, maka perintah di dalamnya akan dieksekusi. Apabila bernilai `False`, maka _sequence_ selanjutnya akan dijalankan (apabila sequence selanjutnya adalah `elif` juga, maka ulangi langkah yang sama untuk `elif` tersebut).
-* Apabila statement `else` ditambahkan di akhir, maka perintah di dalamnya akan dieksekusi ketika semua kondisi di dalam `if` dan `elif` sudah diperiksa dan semuanya bernilai `False`.
+* Jika kondisi dalam `else if` bernilai `True`, maka perintah di dalamnya akan dieksekusi. Apabila bernilai `False`, maka _sequence_ selanjutnya akan dijalankan (apabila sequence selanjutnya adalah `else if` juga, maka ulangi langkah yang sama untuk `else if` tersebut).
+* Apabila statement `else` ditambahkan di akhir, maka perintah di dalamnya akan dieksekusi ketika semua kondisi di dalam `if` dan `else if` sudah diperiksa dan semuanya bernilai `False`.
 
 ## Percabangan Bersarang (_Nested Conditional_)
 
 **Percabangan bersarang** (_nested conditional_) adalah kasus ketika ada percabangan di dalam suatu percabangan. Kasus ini akan terjadi apabila terdapat percabangan lain di dalam perintah dari suatu percabangan. Agar lebih jelas, perhatikan kode program di bawah ini:
 
-````````python
-nilai = int(input("Masukkan Nilai Mahasiswa: "))
+````````C
+int nilai;
+printf("Masukkan Nilai : ");
+scanf("%d",&nilai);
 
-if nilai > 80 and nilai <= 100:
-    print("Predikat A")
-    if nilai == 100:
-        print("Selamat! Mahasiswa mendapatkan nilai sempurna!")
-    elif nilai == 99:
-        print("Selamat! Nilai mahasiswa nyaris sempurna!")
-    else:
-        print("Selamat!")
-elif nilai > 70 and nilai <= 80:
-    print("Predikat B")
-elif nilai > 60 and nilai <= 70:
-    print("Predikat C")
-elif nilai > 50 and nilai <= 60:
-    print("Predikat D")
-elif nilai >= 0 and nilai <= 50:
-    print("Predikat E")
-else:
-    print("Nilai tidak valid")
-print("Program telah selesai dijalankan")
+if (nilai > 80 && nilai <= 100){
+    printf("Predikat A");
+    if (nilai == 100){
+        printf("Selamat! Mahasiswa mendapatkan nilai sempurna!");
+    }else if (nilai == 99){
+        printf("Selamat! Nilai mahasiswa nyaris sempurna!");
+    }else{
+        printf("Selamat!");
+    }
+else if (nilai > 70 && nilai <= 80){
+    printf("Predikat B");
+}else if (nilai > 60 && nilai <= 70){
+    printf("Predikat C");
+}else if (nilai > 50 && nilai <= 60){
+    printf("Predikat D");
+elif (nilai >= 0 && nilai <= 50){
+    printf("Predikat E");
+else{
+    printf("Nilai tidak valid");
+}
+printf("Program telah selesai dijalankan");
 ````````
 
 Cara kerja percabangan bersarang (_nested conditional_) tetap sama dengan semua jenis percabangan yang telah dijelaskan sebelumnya. Perbedaannya hanya terletak pada tempatnya yang berada di dalam percabangan lain.
