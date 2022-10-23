@@ -91,7 +91,7 @@ Dari contoh di atas, maka kondisi di dalam `else` secara otomatis akan menjadi `
 `````````python
 nilai = int(input("Masukkan Nilai Mahasiswa: "))
 
-if nilai > 80 and nilai <= 100:
+if nilai > (80 and nilai <= 100):
     print("Predikat A")
 elif nilai > 70 and nilai <= 80:
     print("Predikat B")
