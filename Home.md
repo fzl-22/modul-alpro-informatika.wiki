@@ -16,13 +16,13 @@ Repository ini berisi modul-modul praktikum mata kuliah Algoritma dan Pemrograma
 * Array 1 Dimensi
 * Array 2 Dimensi
 * String
-<!---
 ###  Modul 4: Percabangan
 * if
 * if else
 * if, else-if
 * switch case
 * Nested if else
+<!---
 ### Modul 5: Perulangan 
 * for
 * while
