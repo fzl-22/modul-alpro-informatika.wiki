@@ -154,22 +154,22 @@ Berikut adalah contoh penggunaan dari percabangan `switch-case`:
 ```````c
 char predikatMahasiswa;
 printf("Masukkan predikat mahasiswa: ");
-scanf("%c", &predikatMahasiswa)
+scanf("%c", &predikatMahasiswa);
 
 switch(predikatMahasiswa){
-    case `A`:
+    case 'A':
         printf("Sangat Baik\n");
         break;
-    case `B`:
+    case 'B':
         printf("Baik\n");
         break;
-    case `C`:
+    case 'C':
         printf("Cukup\n");
         break;
-    case `D`:
+    case 'D':
         printf("Kurang\n");
         break;
-    case `E`:
+    case 'E':
         printf("Sangat Kurang\n");
         break;
     default:
@@ -177,6 +177,8 @@ switch(predikatMahasiswa){
         break;
 }
 ```````
+
+Pada contoh di atas, ekspresi yang digunakan adalah `predikatMahasiswa` dengan case-casenya adalah character `A`, `B`, `C`, `D`, dan `E`. Apabila tidak ada case yang cocok, maka perintah dalam blok `default` akan dijalankan.
 
 ## Percabangan Bersarang (_Nested Conditional_)
 
