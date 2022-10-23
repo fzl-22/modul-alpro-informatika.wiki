@@ -22,7 +22,7 @@ Kata-kata di dalam tanda kurung (...) menandakan kondisi yang harus dipenuhi aga
 
 # Percabangan dalam Bahasa C
 
-Dalam bahasa C, percabangan dapat dituliskan menggunakan syntax utama `if`, `else-if`, `else`, dan `switch-case`. Untuk ketiga opsi pertama, formatnya adalah sebagai berikut:
+Dalam bahasa C, percabangan dapat dituliskan menggunakan syntax utama `if`, `If-Else If-Else`, `else`, dan `switch-case`. Untuk ketiga opsi pertama, formatnya adalah sebagai berikut:
 
 ```````c
 if(condition1){
@@ -100,7 +100,7 @@ Dari contoh di atas, maka kondisi di dalam `else` secara otomatis akan menjadi `
 
 ## Percabangan 'If-Else If-Else'
 
-**Percabangan 'else-if'** merupakan _multiple alternative selection_, karena memiliki lebih dari dua pilihan keputusan. 
+**Percabangan 'If-Else If-Else'** merupakan _multiple alternative selection_, karena memiliki lebih dari dua pilihan keputusan. 
 
 `````````C
 int nilai;
