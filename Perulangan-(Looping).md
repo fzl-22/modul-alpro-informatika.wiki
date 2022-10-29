@@ -18,13 +18,13 @@ Perulangan `for` merupakan perulangan yang mengharuskan developer untuk mendekla
 for(int a = 0; a < 10; a++){}
 ```````
 
-- `int a = 0` merupakan parameter pertama yang menunjukkan awal/_start_ dari perulangan.
-- `a < 10` merupakan parameter kondisi yang harus dipenuhi dengan menghasilkan nilai true sebagai syarat berlangsungnya perulangan tersebut.
-- `a++` merupakan parameter yang akan melakukan perubahan nilai terhadap variabel a. Perubahan dapat dilakukan menggunakan operasi `assigment` seperti `increment` atau `decrement`.
+- `int a = 0` merupakan `initial condition` yang menunjukkan awal/_start_ dari perulangan.
+- `a < 10` merupakan `looping condition` yang harus dipenuhi dengan menghasilkan nilai true sebagai syarat berlangsungnya perulangan tersebut.
+- `a++` merupakan `step` yang akan melakukan perubahan nilai terhadap variabel a. Perubahan dapat dilakukan menggunakan operasi `assigment` seperti `increment` atau `decrement`.
 
 Adapun sytax keseluruhan untuk perulangan for adalah sebagai berikut
 ```````c
-for(parameter1; parameter2; parameter3){
+for(initial condition; looping condition; step){
    statment;
 }
 ```````
