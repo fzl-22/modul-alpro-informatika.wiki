@@ -77,4 +77,14 @@ do{
   printf("ini adalah angka : %d",a);
 }while(a < 10);
 `````` 
-# Perulangan Nested Loop
+# Perulangan Bersarang/Nested Loop
+Perulangan bersarang atau _nested loop_ merupakan kondisi dimana sebuah perulangan memiliki perulangan lain sebeagai statementnya atau sebuah perulangan menjadi statement dari sebuah perulangan lain. Contoh penulisan dari nested loop adalah sebagai berikut : 
+``````c
+for(int a = 0; a < 10; a++){
+   for(int b = 0; b < 10; b++){
+      printf("ini adalah angka : %d\n",b)'
+   }
+   printf("ini adalah angka : %d\n",a);
+}
+``````
+Pada perulangan bersarang, perulangan yang dijalankan terlebih dahulu adalah perulangan yang terdapat di dalam perulangan lain. Contoh pada kode program di atas, perulangan dengan variabel parameter b dijalankan hingga selesai terlebih dahulu dan kemudian dilanjutkan dengan perulangan terluar. Perulangan b juga dilakukan sebanyak perulangan a. Contoh pada program di atas, perulangan b akan dilakukan sebanyak 10 kali dengan perulangan b melakukan perulangan sebanyak 10 kali juga. Sehingga, perulangan b melakukan 100 kali perulangan. 
