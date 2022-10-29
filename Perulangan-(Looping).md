@@ -15,8 +15,6 @@ Dalam bahasa C, terdapat beberapa jenis perulangan. Namun, pada modul ini akan d
 # Perulangan For
 ```````c
 for(int a = 0; a < 10; a++){
-    printf("ini angak : %d",a);
+    printf("ini angka : %d",a);
     puts();
 }
-
-
