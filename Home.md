@@ -22,6 +22,13 @@ Repository ini berisi modul-modul praktikum mata kuliah Algoritma dan Pemrograma
 * if, else-if
 * switch case
 * Nested if else
+### Modul 5: Perulangan
+* Definisi Perulangan (Looping)
+* Perulangan dalam Bahasa C
+  - Perulangan 'For'
+  - Perulangan 'While'
+  - Perulangan 'Do-While'
+  - Perulangan Bersarang 'Nested Loop'
 <!---
 ### Modul 5: Perulangan 
 * for
