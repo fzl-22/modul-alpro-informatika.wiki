@@ -32,7 +32,7 @@ Berikut merupakan contoh dari program perulangan for :
 ```````c
 for(int a = 0; a < 10; a++){
     printf("ini angka : %d",a);
-    puts();
+    puts("");
 }
 ```````
 Jika kita uraikan program di atas, maka deskripsi dari program di atas adalah sebagai berikut : 
