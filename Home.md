@@ -29,15 +29,10 @@ Repository ini berisi modul-modul praktikum mata kuliah Algoritma dan Pemrograma
   - Perulangan 'While'
   - Perulangan 'Do-While'
   - Perulangan Bersarang 'Nested Loop'
-<!---
-### Modul 5: Perulangan 
-* for
-* while
-* do-while
-* nested loop
 ### Modul 6: Fungsi dan Prosedur
 * Fungsi 
 * Prosedur
+<!---
 ### Modul 7: Pointer
 
 * Pengertian Pointer
