@@ -14,6 +14,8 @@ Fungsi dan prosedur merupakan suatu bagian dari program (sub-program). Fungsi da
 
 ![image](https://user-images.githubusercontent.com/90125356/200101474-1464d2fa-014d-41a0-916b-c7a0d86d56ad.png)
 
+Parameter adalah sebutan untuk nilai inputan fungsi pada saat fungsi itu didefinisikan, sedangkan argumen adalah sebutan untuk nilai inputan fungsi pada saat fungsi itu dipanggil.
+
 Fungsi terdiri dari 3 bagian seperti pada Gambar diatas yaitu bagian header, bagian deklarasi dan badan fungsi. Penjelasan masing-masing bagian tersebut adalah sebagai berikut :
 1. Header : Tipe data nilai kembalian fungsi, nama fungsi, tipe data argumen, variabel argumen
 1. Deklarasi : Deklarasi variabel lokal
@@ -59,7 +61,6 @@ void NamaProsedur (DaftarParameter){
 //contoh pemanggilan prosedur
 NamaProsedur(DaftarArgumen);
 ````
-Parameter adalah sebutan untuk nilai inputan fungsi pada saat fungsi itu didefinisikan, sedangkan argumen adalah sebutan untuk nilai inputan fungsi pada saat fungsi itu dipanggil.
 
 ````C
 void arithmetic(int a, int b){
