@@ -16,7 +16,7 @@ Fungsi dan prosedur merupakan suatu bagian dari program (sub-program). Fungsi da
 <return_type> <function_name>(<data_type> <parameter1>, <data_type> <parameter2>){
     // deklarasi variabel lokal (jika ada)
     // algoritma / function_body
-    return <return_value> 
+    return <return_value>; 
 }
 ```````
 
