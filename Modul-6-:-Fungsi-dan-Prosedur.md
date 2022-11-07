@@ -12,7 +12,13 @@ Fungsi dan prosedur merupakan suatu bagian dari program (sub-program). Fungsi da
 
 # Fungsi dalam Bahasa C
 
-![image](https://user-images.githubusercontent.com/90125356/200101474-1464d2fa-014d-41a0-916b-c7a0d86d56ad.png)
+```````
+<return_type> <function_name>(<data_type> <parameter1>, <data_type> <parameter2>){
+    // deklarasi variabel lokal (jika ada)
+    // algoritma / function_body
+    return <return_value> 
+}
+```````
 
 Parameter adalah sebutan untuk nilai inputan fungsi pada saat fungsi itu didefinisikan, sedangkan argumen adalah sebutan untuk nilai inputan fungsi pada saat fungsi itu dipanggil.
 
