@@ -13,29 +13,54 @@ Setiap variabel pada program yang kita buat pasti memiliki alamat memori. Alamat
 ![](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/PENGENALAN%20POINTER.PNG)
 
 # Alamat dan Nilai Variabel
-Alamat memori pointer adalah alamat memori yang digunakan untuk menyimpan pointer. Sedangkan alamat referensi adalah alamat yang akan menjadi referensi dari pointer.
+Alamat memori pointer adalah alamat memori yang digunakan untuk menyimpan pointer. 
 
 Coba Program Berikut :
 ````C
-    int *px, x;
+{
+    int x = 2038;
+    int *px = &x;
 
-    x = 2038;
     printf("Alamat memori x: %p\n", &x);
-    printf("Nilai x: %d\n\n", x); // 2038
+    printf("Nilai x: %d\n\n", x);
 
-    px = &x;
     printf("Alamat memori pointer px: %p\n", px);
-    printf("Isi pointer px: %d\n\n", *px); // 2038
+    printf("Isi pointer px: %d\n\n", *px);
 
     x = 1991;
     printf("Alamat memori pointer px: %p\n", px);
-    printf("Isi pointer px: %d\n\n", *px); // 1991
+    printf("Isi pointer px: %d\n\n", *px);
 
     *px = 2022;
     printf("Alamat memori x: %p\n", &x);
-    printf("Nilai x: %d\n\n", x); // 2022
+    printf("Nilai x: %d\n\n", x);
     return 0;
+}
 ````
+Contoh Output:
+````
+Alamat memori x: 0x7ffee0b80efc
+Nilai x: 2038
+
+Alamat memori pointer px: 0x7ffee0b80efc
+Isi pointer px: 2038
+
+Alamat memori pointer px: 0x7ffee0b80efc
+Isi pointer px: 1991
+
+Alamat memori x: 0x7ffee0b80efc
+Nilai x: 2022
+````
+Pointer `*px` akan berisi alamat memori dari variabel `x`, karena kita minegisinya dengan `&hp`.
+
+Dengan begini,
+Pointer *px akan bisa mengakses nilai alamat memori `0x7ffee4b36ee8` yang merupakan alamat memori dari variabel `x`.
+
+Jika kita ingin mengubah nilai pada alamat memori tersebut maka kita bisa gunakan pointer *px seperti contoh:
+````C
+    *px = 2022;
+````
+Maka, alamat memori `0x7ffee4b36ee8` akan bernilai 2022 begitu juga dengan variabel x.
 
 # Deklarasi Pointer
 
