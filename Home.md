@@ -32,14 +32,13 @@ Repository ini berisi modul-modul praktikum mata kuliah Algoritma dan Pemrograma
 ### Modul 6: Fungsi dan Prosedur
 * Fungsi 
 * Prosedur
-<!---
 ### Modul 7: Pointer
 
 * Pengertian Pointer
 * Address dan Nilai Variabel
 * Deklarasi Pointer
 * Penggunaan Pointer dalam array
-
+<!---
 ### Modul 8: Operasi file
 * Read
 * Write
