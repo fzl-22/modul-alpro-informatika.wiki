@@ -6,8 +6,7 @@
 # Pengertian Pointer
 ````
 Pointer adalah sebuah variabel yang berisikan alamat memori dari variabel tertentu. 
-Pointer dapat digunakan sebagai penunjuk alamat memori dari variabel tertentu ataupun
-mengganti nilai dari variabel yang direferensikan.
+Pointer nantinya dapat mengakses data dari variabel yang direferensikan.
 ````
 Setiap variabel pada program yang kita buat pasti memiliki alamat memori. Alamat memori berfungsi untuk menentukan lokasi penyimpanan data suatu variabel pada memori (RAM).
 # Alamat dan Nilai Variabel
