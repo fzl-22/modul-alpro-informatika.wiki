@@ -111,6 +111,19 @@ int main (){
 }
 ````
 ## Double Pointer
+````C
+int jumlah = 13;
+
+int *ptr_1;
+int **ptr_2;
+
+ptr_1 = &jumlah;
+ptr_2 = &ptr_1;
+
+printf("A = %d\n", jumlah);
+printf("B = %d\n", **ptr_2);
+printf("C = %d\n", *ptr_1);
+````
 
 # Penggunaan Pointer dalam Array
 ````C
