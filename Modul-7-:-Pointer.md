@@ -136,7 +136,14 @@ printf("Value jumlah menggunakan double pointer = %d\n", **ptr_2);
 # Penggunaan Pointer dalam Array
 ## Array 1 Dimensi
 ````C
+int my_arr[5] = {1, 2, 3, 4, 5}, i;
+int *p;
+p = my_arr;
+// dapat juga dituliskan // p = &my_arr[0]
 
+for(i = 0; i < 5; i++){
+    printf("Isi dari *p[%d] = %d\n", i, *(p + i) );
+}
 ````
 ## Array 2 Dimensi
 ````C
@@ -153,9 +160,9 @@ int main()
 
     /* Menginisialisasi setiap elemen dari pointer array
     arr2 dengan alamat memori array arr1 */
-	for (int i = 0; i < 5; i++) {
-		for (int j = 0; j < 5; j++) {
-			arr2[i][j] = &arr1[i][j];
+    for (int i = 0; i < 5; i++) {
+	for (int j = 0; j < 5; j++) {
+		arr2[i][j] = &arr1[i][j];
 	 }
     }
 
