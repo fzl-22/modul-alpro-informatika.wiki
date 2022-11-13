@@ -97,8 +97,18 @@ printf("Value waktu setelah diubah = %d\n", waktu);
 return 0;
 }
 ````
-## Pointer Pass by Value
-## Pointer Pass by Reference
+## Pass by Reference
+````C
+void tambah_5 (int *angka){
+    *angka = *angka + 5;
+}
+
+int main (){
+    int nilai = 90;
+    tambah_5(&nilai);
+    printf("\nNilai yang diperoleh mahasiswa adalah %d",nilai);
+}
+````
 ## Double Pointer
 
 # Penggunaan Pointer dalam Array
