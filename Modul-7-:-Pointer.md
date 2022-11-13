@@ -105,9 +105,11 @@ void tambah_5 (int *angka){
 int main (){
     int nilai = 90;
 
-// memanggil prosedur tambah_5 dengan parameter yang disertai simbol ampersand &
+    printf("Nilai awal adalah %d", nilai);
+
+    // memanggil prosedur tambah_5 dengan parameter yang disertai simbol ampersand &
     tambah_5(&nilai);
-    printf("\nNilai yang diperoleh mahasiswa adalah %d",nilai);
+    printf("\nNilai setelah ditambah adalah %d",nilai);
 }
 ````
 ## Double Pointer
