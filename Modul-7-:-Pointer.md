@@ -66,7 +66,7 @@ Isi pointer px: 1991
 Alamat memori x: 0x7ffee0b80efc
 Nilai x: 2022
 ````
-Pointer `*px` akan berisi alamat memori dari variabel `x`, karena kita minegisinya dengan `&hp`.
+Pointer `*px` akan berisi alamat memori dari variabel `x`, karena kita mengisinya dengan `&hp`.
 
 Dengan begini,
 Pointer *px akan bisa mengakses nilai alamat memori `0x7ffee4b36ee8` yang merupakan alamat memori dari variabel `x`.
