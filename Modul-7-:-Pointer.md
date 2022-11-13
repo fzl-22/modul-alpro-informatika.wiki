@@ -78,7 +78,24 @@ atau
 int* px = &x; 
 ````
 ## Mengakses Data dengan Pointer
+int main(){
+````C
+int waktu = 0;
+// membuat pointer yang mereferensikan alamat dari variabel score
+int *p_waktu = &waktu;
 
+// mengakses variabel time melalui pointer
+printf("Value *p_waktu = %d\n", *p_waktu);
+printf("Value waktu awal = %d\n", waktu);
+
+// mengubah data variabel time melalui pointer
+*p_waktu = 5;
+
+// melihat value dari variabel waktu
+printf("Value waktu setelah diubah = %d\n", waktu);
+return 0;
+}
+````
 ## Pointer Pass by Value
 ## Pointer Pass by Reference
 ## Double Pointer
