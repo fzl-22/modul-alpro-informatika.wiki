@@ -13,7 +13,7 @@ Setiap variabel pada program yang kita buat pasti memiliki alamat memori. Alamat
 ![](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/PENGENALAN%20POINTER.PNG)
 - Pada gambar di atas dimisalkan jika variabel `x` memiliki alamat memori 1000 dan pointer `ptr` memiliki alamat memori 2000.
 - `int x = 5` berguna untuk menyimpan value 5 ke dalam variabel `x`.
-- Simbol ampersand `&` berguna untuk mengembalikan alamat variabel tertentu, maka `int *ptr = &x` berguna untuk menyimpan value berupa alamat memori dari variabel `x` ke dalam pointer `ptr`.
+- Simbol ampersand `&` berguna untuk mendapatkan alamat memori dari variabel tertentu, maka `int *ptr = &x` berguna untuk menyimpan value berupa alamat memori dari variabel `x` ke dalam pointer `ptr`.
 - Maka didapati bahwa variabel `x` memiliki value 5 serta memiliki alamat memori 1000 dan pointer `ptr` memiliki value 1000(alamat memori dari variabel `x`) serta memiliki alamat memori 2000.
 
 # Alamat dan Nilai Variabel
