@@ -69,3 +69,27 @@ Maka, alamat memori `0x7ffee4b36ee8` akan bernilai 2022 begitu juga dengan varia
 # Deklarasi Pointer
 
 # Penggunaan Pointer dalam Array
+````C
+#include <stdio.h>
+#include <string.h>
+#include <stdlib.h>
+
+#define ROW 5
+#define COL 10
+
+int main()
+{
+    char nama[ROW][COL] = {"Sana", "Jihyo", "Mina", "Momo", "Tzuyu"};
+
+    // menggunakan pointer
+    char (*ptr)[COL] = nama;
+
+    printf("Nama\n");
+    for (int i = 0; i < 5; i++)
+    {
+        printf("%i. %s\n", i+1, *ptr++);
+    }
+
+    return 0;
+}
+````
