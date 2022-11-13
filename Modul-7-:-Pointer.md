@@ -12,8 +12,8 @@ Setiap variabel pada program yang kita buat pasti memiliki alamat memori. Alamat
 
 ![](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/PENGENALAN%20POINTER.PNG)
 - Pada gambar di atas dimisalkan jika variabel `x` memiliki alamat memori 1000 dan pointer `ptr` memiliki alamat memori 2000.
-- `int x = 5` berguna untuk memasukkan value 5 ke dalam variabel x.
-- `int *ptr = &x` berguna untuk memasukkan value berupa alamat memori dari variabel x ke dalam pointer ptr.
+- `int x = 5` berguna untuk memasukkan value 5 ke dalam variabel `x`.
+- `int *ptr = &x` berguna untuk memasukkan value berupa alamat memori dari variabel `x` ke dalam pointer `ptr`.
 - Dapat disimpulkan bahwa variabel `x` memiliki value 5 serta memiliki alamat memori 1000 dan pointer `ptr` memiliki value 1000(alamat memori `x`) serta memiliki alamat memori 2000.
 
 # Alamat dan Nilai Variabel
