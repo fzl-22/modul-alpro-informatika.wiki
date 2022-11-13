@@ -16,6 +16,19 @@ Setiap variabel pada program yang kita buat pasti memiliki alamat memori. Alamat
 - Simbol ampersand `&` berguna untuk mendapatkan alamat memori dari variabel tertentu, maka `int *ptr = &x` berguna untuk menyimpan value berupa alamat memori dari variabel `x` ke dalam pointer `ptr`.
 - Maka didapati bahwa variabel `x` memiliki value 5 serta memiliki alamat memori 1000 dan pointer `ptr` memiliki value 1000(alamat memori dari variabel `x`) serta memiliki alamat memori 2000.
 
+
+# Deklarasi Pointer
+Pointer dideklarasikan dengan menggunakan simbol asterik `*` untuk mendeklarasikan nama pointer dan apabila diperlukan, pointer dapat menggunakan simbol ampersand `&` untuk mendapatkan alamat memori variabel tertentu yang akan dimasukkan sebagai value untuk pointer tersebut. Adapun syntax dari pointer adalah sebagai berikut.
+````
+<tipe_data> *<nama_pointer> = &<alamat_memori_variabel_yang_diakses>;
+atau
+<tipe_data>* <nama_pointer> = &<alamat_memori_variabel_yang_diakses>;
+
+int *px = &x;
+atau
+int* px = &x; 
+````
+
 # Alamat dan Nilai Variabel
 Alamat memori pointer adalah alamat memori yang digunakan untuk menyimpan pointer. 
 
@@ -64,17 +77,6 @@ Jika kita ingin mengubah nilai pada alamat memori tersebut maka kita bisa gunaka
 ````
 Maka, alamat memori `0x7ffee4b36ee8` akan bernilai 2022 begitu juga dengan variabel x.
 
-# Deklarasi Pointer
-Pointer dideklarasikan dengan menggunakan simbol asterik `*` untuk mendeklarasikan nama pointer dan apabila diperlukan, pointer dapat menggunakan simbol ampersand `&` untuk mendapatkan alamat memori variabel tertentu yang akan dimasukkan sebagai value untuk pointer tersebut. Adapun syntax dari pointer adalah sebagai berikut.
-````
-<tipe_data> *<nama_pointer> = &<alamat_memori_variabel_yang_diakses>;
-atau
-<tipe_data>* <nama_pointer> = &<alamat_memori_variabel_yang_diakses>;
-
-int *px = &x;
-atau
-int* px = &x; 
-````
 ## Mengakses Data dengan Pointer
 ````C
 int waktu = 0;
