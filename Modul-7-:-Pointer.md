@@ -99,12 +99,15 @@ return 0;
 ````
 ## Pass by Reference
 ````C
+// membuat prosesur dengan parameter berupa pointer
 void tambah_5 (int *angka){
     *angka = *angka + 5;
 }
 
 int main (){
     int nilai = 90;
+
+// memanggil prosedur tambah_5 dengan parameter yang disertai simbol ampersand &
     tambah_5(&nilai);
     printf("\nNilai yang diperoleh mahasiswa adalah %d",nilai);
 }
