@@ -78,9 +78,10 @@ atau
 int* px = &x; 
 ````
 ## Mengakses Data dengan Pointer
-int main(){
 ````C
+int main(){
 int waktu = 0;
+
 // membuat pointer yang mereferensikan alamat dari variabel score
 int *p_waktu = &waktu;
 
