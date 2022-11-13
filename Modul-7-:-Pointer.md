@@ -96,6 +96,7 @@ printf("Value waktu setelah diubah = %d\n", waktu);
 return 0;
 ````
 ## Pass by Reference
+Pemanggilan dengan referensi (Pass By Reference) merupakan upaya untuk meneruskan alamat dari suatu variabel ke dalam fungsi. Cara ini dapat dipakai untuk mengubah isi suatu variabel di luar fungsi.
 ````C
 // membuat prosedur dengan parameter berupa pointer
 void tambah_5 (int *angka){
@@ -107,7 +108,8 @@ int main (){
 
     printf("Nilai awal adalah %d", nilai);
 
-    // memanggil prosedur tambah_5 dengan parameter yang disertai simbol ampersand &
+    /* memanggil prosedur tambah_5 dengan parameter yang disertai simbol ampersand `&` yang
+    digunakan untuk meneruskan alamat variabel nilai ke dalam prosedur tambah_5 */
     tambah_5(&nilai);
     printf("\nNilai setelah ditambah adalah %d",nilai);
 }
