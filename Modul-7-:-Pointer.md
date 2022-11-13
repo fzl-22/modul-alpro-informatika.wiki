@@ -67,7 +67,7 @@ Jika kita ingin mengubah nilai pada alamat memori tersebut maka kita bisa gunaka
 Maka, alamat memori `0x7ffee4b36ee8` akan bernilai 2022 begitu juga dengan variabel x.
 
 # Deklarasi Pointer
-Pointer dideklarasikan dengan menggunakan dua simbol yaitu simbol asterik `*` untuk mendeklarasikan nama pointer dan simbol ampersand `&` untuk mendapatkan alamat memori variabel tertentu yang akan dimasukkan sebagai value untuk pointer tersebut. Adapun syntax dari pointer adalah sebagai berikut.
+Pointer dideklarasikan dengan menggunakan simbol asterik `*` untuk mendeklarasikan nama pointer dan apabila diperlukan, pointer dapat menggunakan simbol ampersand `&` untuk mendapatkan alamat memori variabel tertentu yang akan dimasukkan sebagai value untuk pointer tersebut. Adapun syntax dari pointer adalah sebagai berikut.
 ````
 <tipe_data> *<nama_pointer> = &<alamat_memori_variabel_yang_diakses>;
 atau
@@ -76,6 +76,10 @@ atau
 int *px = &x;
 atau
 int* px = &x; 
+````
+Selain itu, pointer juga dapat melakukan operasi dengan sesama pointer seperti pada contoh di bawah ini.
+````C
+int *px = *px + 5;
 ````
 ## Mengakses Data dengan Pointer
 ````C
