@@ -21,25 +21,23 @@ Alamat memori pointer adalah alamat memori yang digunakan untuk menyimpan pointe
 
 Coba Program Berikut :
 ````C
-{
-    int x = 2038;
-    int *px = &x;
+int x = 2038;
+int *px = &x;
 
-    printf("Alamat memori x: %p\n", &x);
-    printf("Nilai x: %d\n\n", x);
+printf("Alamat memori x: %p\n", &x);
+printf("Nilai x: %d\n\n", x);
 
-    printf("Alamat memori pointer px: %p\n", px);
-    printf("Isi pointer px: %d\n\n", *px);
+printf("Alamat memori pointer px: %p\n", px);
+printf("Isi pointer px: %d\n\n", *px);
 
-    x = 1991;
-    printf("Alamat memori pointer px: %p\n", px);
-    printf("Isi pointer px: %d\n\n", *px);
+x = 1991;
+printf("Alamat memori pointer px: %p\n", px);
+printf("Isi pointer px: %d\n\n", *px);
 
-    *px = 2022;
-    printf("Alamat memori x: %p\n", &x);
-    printf("Nilai x: %d\n\n", x);
-    return 0;
-}
+*px = 2022;
+printf("Alamat memori x: %p\n", &x);
+printf("Nilai x: %d\n\n", x);
+return 0;
 ````
 Contoh Output:
 ````
@@ -79,7 +77,6 @@ int* px = &x;
 ````
 ## Mengakses Data dengan Pointer
 ````C
-int main(){
 int waktu = 0;
 
 // membuat pointer yang mereferensikan alamat dari variabel score
@@ -95,7 +92,6 @@ printf("Value waktu awal = %d\n", waktu);
 // melihat value dari variabel waktu
 printf("Value waktu setelah diubah = %d\n", waktu);
 return 0;
-}
 ````
 ## Pass by Reference
 ````C
