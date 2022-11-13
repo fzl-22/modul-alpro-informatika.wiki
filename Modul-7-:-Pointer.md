@@ -77,10 +77,6 @@ int *px = &x;
 atau
 int* px = &x; 
 ````
-Selain itu, pointer juga dapat melakukan operasi dengan sesama pointer seperti pada contoh di bawah ini.
-````C
-int *px = *px + 5;
-````
 ## Mengakses Data dengan Pointer
 ````C
 int main(){
