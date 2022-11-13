@@ -97,7 +97,7 @@ return 0;
 ````
 ## Pass by Reference
 ````C
-// membuat prosesur dengan parameter berupa pointer
+// membuat prosedur dengan parameter berupa pointer
 void tambah_5 (int *angka){
     *angka = *angka + 5;
 }
