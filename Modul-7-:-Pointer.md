@@ -81,7 +81,7 @@ Maka, alamat memori `0x7ffee4b36ee8` akan bernilai 2022 begitu juga dengan varia
 ````C
 int waktu = 0;
 
-// membuat pointer yang mereferensikan alamat dari variabel score
+// membuat pointer yang mereferensikan alamat dari variabel waktu
 int *p_waktu = &waktu;
 
 // mengakses variabel time melalui pointer
