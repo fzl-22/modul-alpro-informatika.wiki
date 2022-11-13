@@ -108,7 +108,7 @@ int main (){
 
     printf("Nilai awal adalah %d", nilai);
 
-    /* memanggil prosedur tambah_5 dengan parameter yang disertai simbol ampersand `&` yang
+    /* memanggil prosedur tambah_5 dengan argumen disertai simbol ampersand `&` yang
     digunakan untuk meneruskan alamat variabel nilai ke dalam prosedur tambah_5 */
     tambah_5(&nilai);
     printf("\nNilai setelah ditambah adalah %d",nilai);
