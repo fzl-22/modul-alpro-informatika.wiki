@@ -46,7 +46,7 @@ int main(){
 
 Jika program di atas selesai dijalankan, maka nilai dari variabel **str** akan disimpan dalam file baru yang bernama **output.txt**. Nilai dari **output.txt** dapat dilihat dan dipakai kembali walaupun program sudah selesai dijalankan.
 
-/home/ahmadfaisal/Pictures/Screenshot from 2022-12-02 12-14-40.png
+/home/ahmadfaisal/Pictures/Screenshot from 2022-12-02 12-14-40.png (isinya gambar)
 
 Dapat dilihat di atas bahwa terdapat file baru di dalam folder 'File Handling' setelah program selesai dijalankan. Hal ini menandakan bahwa nilai dari variabel **str** sudah tersimpan sebagai file di penyimpanan eksternal, tidak hanya berada di memory.
 
