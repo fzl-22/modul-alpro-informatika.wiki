@@ -108,3 +108,18 @@ fprint(FileBaru,"%s","Hello World"); // Struktur : fprint(VariabelFile, "format 
 fclose(FileBaru);
 ``````
 # Membaca File
+``````C
+#include <stdio.h>
+
+int main()
+{
+    FILE *FileBaru;
+    char IsiFile[1000];
+    FileBaru = fopen("output.txt", "r");
+    while (fgets(IsiFile, sizeof(IsiFile), FileBaru))
+    {
+        printf("%s", IsiFile);
+    }
+    fclose(FileBaru);
+}
+``````
