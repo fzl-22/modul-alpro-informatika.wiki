@@ -1,15 +1,3 @@
-# Daftar Isi
-1. Pengenalan File Handling
-2. Alur File Handling
-
-   2.1 Membuka File
-
-   2.2 Menulis File
-
-   2.3 Membaca File
-
-   2.4 Menutup File
-
 # 1. Pengenalan File Handling
 Dalam pemrograman, *file handling* digunakan untuk melakukan operasi file pada penyimpanan eksternal. Operasi-operasi yang dimaksud adalah membuat (*create*), membaca (*read*), memperbarui (*update*), dan menghapus (*delete*) file. Penggunaan *file handling* memungkinkan nilai input/output atau nilai variabel dapat disimpan dan digunakan kembali walaupun program sudah selesai berjalan. Sebagai perbandingan, perhatikan contoh berikut:
 
