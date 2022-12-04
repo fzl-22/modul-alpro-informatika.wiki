@@ -38,10 +38,10 @@ Repository ini berisi modul-modul praktikum mata kuliah Algoritma dan Pemrograma
 * Address dan Nilai Variabel
 * Deklarasi Pointer
 * Penggunaan Pointer dalam array
-<!---
 ### Modul 8: File Handling
 * Pengenalan File Handling
 * Alur File Handling
+<!---
 ### Modul 9: Search Algorithm
 * Binary
 * Sequential
