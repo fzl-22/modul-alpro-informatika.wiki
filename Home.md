@@ -40,9 +40,8 @@ Repository ini berisi modul-modul praktikum mata kuliah Algoritma dan Pemrograma
 * Penggunaan Pointer dalam array
 <!---
 ### Modul 8: File Handling
-* Read
-* Write
-* Append
+* Pengenalan File Handling
+* Alur File Handling
 ### Modul 9: Search Algorithm
 * Binary
 * Sequential
