@@ -54,7 +54,6 @@ Jika program di atas selesai dijalankan, maka nilai dari variabel **str** akan d
 
 ![WhatsApp Image 2022-12-04 at 20 36 42](https://user-images.githubusercontent.com/94579033/205493631-39f7bf00-5a90-4d26-bbbf-371e369b33ec.jpeg)
 
-
 Dapat dilihat di atas bahwa terdapat file baru di dalam folder 'File Handling' setelah program selesai dijalankan. Hal ini menandakan bahwa nilai dari variabel **str** sudah tersimpan sebagai file di penyimpanan eksternal, tidak hanya berada di memory.
 
 # 2. Alur File Handling
@@ -63,6 +62,17 @@ Dalam melakukan *file handling*, alur utamanya adalah sebagai berikut:
 2. Membaca file (*scan*).
 3. Menulis isi file (*write*).
 4. Menutup file (*close*).
+
+
+| Description of Function | Function in Use |
+| -- | -- |
+| Membuka file yang sudah ada atau file baru (jika file belum ada) | fopen()
+| Menuliskan data di file yang sudah ada | fprintf()
+| Membaca data yang ada pada suatu file | fscanf()
+writing any character into the program file | fputc()
+reading the character from an available file | fgetc()
+membaca string dari sebuah file | fgets() |
+used to close the program file | fclose()
 
 Pemograman di dalam bahasa C untuk melakukan operasi file yang terdiri dari membaca dan menulis sebuah file.
 |operator|deskripsi|
