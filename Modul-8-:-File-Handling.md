@@ -1,9 +1,13 @@
 # Daftar Isi
 1. Pengenalan File Handling
 2. Alur File Handling
+
    2.1 Membuka File
+
    2.2 Menulis File
+
    2.3 Membaca File
+
    2.4 Menutup File
 
 # 1. Pengenalan File Handling
