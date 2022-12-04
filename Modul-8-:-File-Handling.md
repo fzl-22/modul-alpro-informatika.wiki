@@ -63,8 +63,8 @@ Dalam melakukan *file handling*, alur utamanya adalah sebagai berikut:
 3. Menulis isi file (*write*).
 4. Menutup file (*close*).
 
-
-| Description of Function | Function in Use |
+Untuk mendukung operasi-operasi yang disebutkan di atas, tabel di bawah adalah fungsi bawaan dari header **stdio.h** yang sering digunakan:
+| Deskripsi | Fungsi yang digunakan |
 | -- | -- |
 | Membuka file yang sudah ada atau file baru (jika file belum ada) | fopen()
 | Menuliskan data di file yang sudah ada | fprintf()
