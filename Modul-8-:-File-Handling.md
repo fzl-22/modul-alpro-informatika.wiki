@@ -27,7 +27,11 @@ int main(){
 
 	// Tuliskan PATH yang sesuai dengan sistem operasi kalian (Windows atau MacOS)
 	// Format: <PATH_ke_folder_workspace>/<nama_file>.txt
+        // atau tuliskan PATH berdasarkan top level directory (folder dimana kamu mengerjakan kodingan)
+        // Misalkan kamu bekerja di folder 'Tugas', dan di dalam folder 'Tugas' ada folder 'texts', maka PATH-nya adalah:
+        // texts/<nama_file>.txt
 	fptr = fopen("/home/ahmadfaisal/Documents/ALPRO-Informatika-ITTelkomSurabaya/File Handling/output.txt", "w");
+        // Alternatif: fptr = fopen("texts/<nama_file>.txt", "w");
 
 	if(fptr == NULL){
 		printf("Error");
