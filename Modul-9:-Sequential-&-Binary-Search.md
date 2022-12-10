@@ -1,22 +1,6 @@
-# Sequential Search
-
-
-# Binary Search
-Binary Search merupakan sebuah algoritma **pencarian** untuk mencari nilai tertentu dalam sebuah **array linear**, dengan cara menghilangkan setengah porsi array pada setiap pengulangannya.
-
-### Cara Kerja Binary Search : 
-1. Dimulai dari index tengah dari sebuah array sebagai _**Search Key**_.
-![gambar 1](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Binary%20search/bs1.jpg)
-2. Jika nilai dari _**Search Key**_ sama dengan nilai yang dicari, maka 
-   kembalikan nilai _**Search Key**_.
-3. Atau jika nilai yang dicari **lebih kecil** dari _**Search Key**_, maka persempit area pencarian ke bagian bawah.
-![gambar 1](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Binary%20search/bs2.jpg)
-4. Sebaliknya jika nilai yang dicari **lebih besar** dari _**Search Key**_, maka persempit area pencarian ke bagian atas.
-![gambar 1](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Binary%20search/bs3.jpg)
-5. Periksa berulang kali dari poin nomor dua hingga nilainya ditemukan atau intervalnya kosong.
-
 # Searching Algorithm
 Searching algorithm atau algoritma pencarian merupakan algoritma yang digunakan untuk mencari sebuah item dalam sebuah kumpulan data. Terdapat banyak jenis algoritma pencarian seperti sequential searching, binary searching, jump searching, interpolation searching, dan banyak lagi. 
+
 # Sequential Searching
 Sequential searching atau biasa disebut linear searching merupakan algoritma pencarian dasar yang melakuan pencarian item di dalam data dengan bentuj baris atau list. Pencarian menggunakan sequential searching sangat mudah yaitu dilakukan dengan memeriksa satu per satu data secara berurutan untuk memastikan kecocokan antara tiap-tiap data dengan data yang dicari. Data-data yang dicari dapat beraneka ragam, menyesuaikan dari kebutuhan program.
 
@@ -52,6 +36,20 @@ int main()
     }
 }
 ``````
+
+# Binary Search
+Binary Search merupakan sebuah algoritma **pencarian** untuk mencari nilai tertentu dalam sebuah **array linear**, dengan cara menghilangkan setengah porsi array pada setiap pengulangannya.
+
+### Cara Kerja Binary Search : 
+1. Dimulai dari index tengah dari sebuah array sebagai _**Search Key**_.
+![gambar 1](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Binary%20search/bs1.jpg)
+2. Jika nilai dari _**Search Key**_ sama dengan nilai yang dicari, maka 
+   kembalikan nilai _**Search Key**_.
+3. Atau jika nilai yang dicari **lebih kecil** dari _**Search Key**_, maka persempit area pencarian ke bagian bawah.
+![gambar 1](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Binary%20search/bs2.jpg)
+4. Sebaliknya jika nilai yang dicari **lebih besar** dari _**Search Key**_, maka persempit area pencarian ke bagian atas.
+![gambar 1](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Binary%20search/bs3.jpg)
+5. Periksa berulang kali dari poin nomor dua hingga nilainya ditemukan atau intervalnya kosong.
 
 # Soal Latihan
 1. Buatlah array 2 dimensi dengan ukuran 3x3 dan lakukan pencarian terhadap suatu angka di dalam array 2 dimensi tersebut. Jika angka ditemukan, outputkan baris dan kolom dari angka tersebut dan jika tidak, maka outputkan angka tidak ditemukan.
