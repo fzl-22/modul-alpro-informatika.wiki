@@ -41,13 +41,13 @@ int main()
 Binary Search merupakan sebuah algoritma **pencarian** untuk mencari nilai tertentu dalam sebuah **array linear**, dengan cara menghilangkan setengah porsi array pada setiap pengulangannya.
 
 ### Cara Kerja Binary Search : 
-1. Dimulai dari index tengah dari sebuah array sebagai _**Search Key**_, low sebagai batas kiri, dan high sebagai batas kanan.
+1. Dimulai dari index tengah dari sebuah array sebagai _**Search Key**_, _**low **_sebagai batas kiri, dan _**high **_sebagai batas kanan.
 ![gambar 1](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Binary%20search/bs1.jpg)
 2. Jika nilai dari _**Search Key**_ sama dengan nilai yang dicari, maka 
    kembalikan nilai _**Search Key**_.
-3. Atau jika nilai yang dicari **lebih kecil** dari _**Search Key**_, maka persempit area pencarian ke bagian bawah dengan memindahkan high kesisi kiri _**Search Key**_.
+3. Atau jika nilai yang dicari **lebih kecil** dari _**Search Key**_, maka persempit area pencarian ke bagian bawah dengan memindahkan _**high **_kesisi kiri _**Search Key**_.
 ![gambar 1](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Binary%20search/bs2.jpg)
-4. Sebaliknya jika nilai yang dicari **lebih besar** dari _**Search Key**_, maka persempit area pencarian ke bagian atas dengan memindahkan low kesisi kanan _**Search Key**_.
+4. Sebaliknya jika nilai yang dicari **lebih besar** dari _**Search Key**_, maka persempit area pencarian ke bagian atas dengan memindahkan _**low **_kesisi kanan _**Search Key**_.
 ![gambar 1](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Binary%20search/bs3.jpg)
 5. Periksa berulang kali dari poin nomor dua hingga nilainya ditemukan atau intervalnya kosong.
 
