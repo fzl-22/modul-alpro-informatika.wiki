@@ -93,7 +93,7 @@ int main()
 ``````
 
 # Sequential Search vs Binary Search
-![](https://media.tenor.com/Jl0YrqxnHmAAAAAd/binary-search-sequence-search.gif)
+![](https://blog.penjee.com/wp-content/uploads/2015/04/binary-and-linear-search-animations.gif)
 
 # Soal Latihan
 1. Buatlah array 2 dimensi dengan ukuran 3x3 dan lakukan pencarian terhadap suatu angka di dalam array 2 dimensi tersebut. Jika angka ditemukan, outputkan baris dan kolom dari angka tersebut dan jika tidak, maka outputkan angka tidak ditemukan.
