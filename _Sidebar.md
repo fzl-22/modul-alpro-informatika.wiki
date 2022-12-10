@@ -8,4 +8,4 @@
 * [Modul 6 : Fungsi dan Prosedur](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/wiki/Modul-6-:-Fungsi-dan-Prosedur)
 * [Modul 7 : Pointer](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/wiki/Modul-7-:-Pointer)
 * [Modul 8 : File Handling](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/wiki/Modul-8-:-File-Handling)
-* [Modul 9 : Sequential & Binary Search](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/wiki/Modul-9:-Sequential-&-Binary Search)
+* [Modul 9 : Sequential & Binary Search](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/wiki/Modul-9:-Sequential-&-Binary-Search)
