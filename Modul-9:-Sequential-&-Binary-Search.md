@@ -74,10 +74,10 @@ int main()
     
     while(1){
         int key = (low + high)/2;
-        if(data[key] == search){
+        if(data[key] == search){   // nilai key sama dengan search
             printf("Data %d berada di index %d",data[key], key);
             break;
-        }else if(low > high){
+        }else if(low > high){   // nilai yang dicari tidak ada dalam array
             printf("Data tidak ditemukan");
             break;
         }
