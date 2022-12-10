@@ -51,6 +51,9 @@ Binary Search merupakan sebuah algoritma **pencarian** untuk mencari nilai terte
 ![gambar 1](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/blob/master/image/Binary%20search/bs3.jpg)
 5. Periksa berulang kali dari poin nomor dua hingga nilainya ditemukan atau intervalnya kosong.
 
+# Sequential Search vs Binary Search
+![](https://media.tenor.com/Jl0YrqxnHmAAAAAd/binary-search-sequence-search.gif)
+
 # Soal Latihan
 1. Buatlah array 2 dimensi dengan ukuran 3x3 dan lakukan pencarian terhadap suatu angka di dalam array 2 dimensi tersebut. Jika angka ditemukan, outputkan baris dan kolom dari angka tersebut dan jika tidak, maka outputkan angka tidak ditemukan.
    
