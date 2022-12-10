@@ -61,7 +61,7 @@ int main()
     
     int data[7] = {1,3,6,8,11,15,20};
     
-    int search = 2; //data yang ingin dicari
+    int search = 15; //data yang ingin dicari
     
     /*deklarasi key, low, dan high
     - key  -> index tengah yang digunakan untuk mencari nilai
