@@ -77,7 +77,7 @@ int main()
         if(data[key] == search){   // nilai index key sama dengan nilai yang dicari
             printf("Data %d berada di index %d",data[key], key);
             break;
-        }else if(low > high){   // nilai yang dicari tidak ada dalam array
+        }else if(low == high){   // nilai yang dicari tidak ada dalam array
             printf("Data tidak ditemukan");
             break;
         }
