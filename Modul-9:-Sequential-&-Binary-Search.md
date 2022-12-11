@@ -104,7 +104,7 @@ int main()
    ``````
    Output :
    ``````
-   Angka 5 berada pada baris ke 5 kolom ke 2.
+   Angka 5 berada pada baris ke 0 kolom ke 2.
    ``````
 2. Buatlah program untuk menghitung jumlah setiap huruf dari sebuah kalimat
 
