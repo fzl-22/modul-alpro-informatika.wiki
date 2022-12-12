@@ -19,8 +19,8 @@ int sequentialSearch(int cari, int *arr){
     int arrLength = sizeof(arr);
     
     int i = 0;
-    while(i <= arrLength){
-        if(cari == arr[i] && i < arrLength) return i;
+    while(i < arrLength){
+        if(cari == arr[i]) return i;
         i++;
     }
     return -1;
