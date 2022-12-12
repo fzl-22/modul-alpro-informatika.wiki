@@ -15,25 +15,31 @@ Berikut merupakan contoh kode program `Sequential Search` :
 ``````C
 #include <stdio.h>
 
+int sequentialSearch(int cari, int *arr){
+    int arrLength = sizeof(arr);
+    
+    int i = 0;
+    while(i <= arrLength){
+        if(cari == arr[i] && i < arrLength) return i;
+        i++;
+    }
+    return -1;
+}    
+
 int main()
 {
 
-    int BarisAngka[] = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10};
+    int barisAngka[] = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10};
     int cari;
-    printf("Masukkan angka yang dicari : ");
+
+    printf("Masukkan angka yang dicari: ");
     scanf("%d", &cari);
-    for (int a = 0; a < sizeof(BarisAngka); a++)
-    {
-        if (BarisAngka[a] == cari)
-        {
-            printf("Angka %d ditemukan pada urutan ke %d\n", cari, a + 1);
-            break;
-        }
-        else if (a == sizeof(BarisAngka) - 1 && BarisAngka[a] != cari)
-        {
-            printf("Angka tidak ditemukan\n");
-        }
-    }
+
+    int resultIndex = sequentialSearch(cari, barisAngka);
+    if(resultIndex == -1) printf("Angka tidak ditemukan\n");
+    else printf("Angka %d ada di index %d\n", cari, resultIndex);
+
+    return 0;
 }
 ``````
 
