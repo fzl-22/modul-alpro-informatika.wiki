@@ -92,6 +92,7 @@ int main()
    return (0);
 }
 ```
+<!--
 ## Latihan Soal
 1. Buatlah Program Sorting Ascending dan Descending Berdasarkan angka yang diinputkan oleh user! <br>
    Input : 
@@ -143,3 +144,4 @@ int main()
    Sorting Data Koprasi : <br>
    
    ![image](https://user-images.githubusercontent.com/90125356/208222110-40eb8e15-3808-4710-b670-8217f89fe117.png) <br>
+-->
