@@ -93,6 +93,45 @@ int main()
 }
 ```
 <!--
+## Contoh Bubble Sort (String)
+```C
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+
+typedef struct
+{
+	char nama[100];
+}blackpink;
+
+int main()
+{
+   blackpink member[4] = {"Jennie", "Rose", "Lisa", "Jisoo"};
+   blackpink temp;
+   for(int i = 0; i < 4; i++){
+	printf("%s ", member[i].nama);
+   }
+   printf("\n\n");
+   for(int i = 0; i < 4 - 1; i++){
+      for (int j = 0; j < 4 - i; j++){
+	if(strcmp(member[j-1].nama,member[j].nama)>0){
+            strcpy(temp.nama, member[j-1].nama);
+            strcpy(member[j-1].nama, member[j].nama);
+            strcpy(member[j].nama, temp.nama);
+        }
+      }
+   }
+
+   for(int i = 0; i < 4; i++){
+      printf("%s ", member[i].nama);
+   }
+	
+   return (0);
+}
+```
+-->
+
+<!--
 ## Latihan Soal
 1. Buatlah Program Sorting Ascending dan Descending Berdasarkan angka yang diinputkan oleh user! <br>
    Input : 
