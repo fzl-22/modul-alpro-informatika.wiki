@@ -178,7 +178,8 @@ int main()
    <br>
    Searching Data Koperasi : <br>
    
-   ![image](https://user-images.githubusercontent.com/90125356/208222036-4f187aaa-4c9a-4b39-af1f-f021fccf1463.png) <br>
+   ![image](https://user-images.githubusercontent.com/90125356/208330232-f60629ff-adce-4612-ad28-4c7e40268c67.png) <br>
+
    
    Sorting Data Koprasi : <br>
    
