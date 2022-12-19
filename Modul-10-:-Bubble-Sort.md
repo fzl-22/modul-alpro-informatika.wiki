@@ -65,7 +65,7 @@ Setelah melihat Ilustrasi di atas dapat disimpulkan bahwa algoritma Bubble Sort 
 void bubbleSort(int *arr){
    for(int i = 0; i < size - 1; i++){
       int temp;
-      for (int j = 0; j < size - i; j++){
+      for (int j = 0; j < size - 1 - i; j++){
 	 if(arr[j] > arr[j+1]){
 	    temp = arr[j];
 	    arr[j] = arr[j+1];
@@ -92,7 +92,7 @@ int main()
    return (0);
 }
 ```
-<!--
+
 ## Contoh Bubble Sort (String)
 ```C
 #include <stdio.h>
@@ -106,30 +106,34 @@ typedef struct
 
 int main()
 {
-   blackpink member[4] = {"Jennie", "Rose", "Lisa", "Jisoo"};
-   blackpink temp;
-   for(int i = 0; i < 4; i++){
-	printf("%s ", member[i].nama);
-   }
-   printf("\n\n");
-   for(int i = 0; i < 4 - 1; i++){
-      for (int j = 0; j < 4 - i; j++){
-	if(strcmp(member[j-1].nama,member[j].nama)>0){
-            strcpy(temp.nama, member[j-1].nama);
-            strcpy(member[j-1].nama, member[j].nama);
-            strcpy(member[j].nama, temp.nama);
-        }
-      }
-   }
+	blackpink member[4] = {"Jennie", "Rose", "Lisa", "Jisoo"};
+	blackpink temp;
+	for(int i = 0; i < 4; i++){
+		printf("%s ", member[i].nama);
+	}
 
-   for(int i = 0; i < 4; i++){
-      printf("%s ", member[i].nama);
-   }
+	printf("\n\n");
+	for(int i = 0; i < 4 - 1; i++){
+		for (int j = 0; j < 4 - i - 1; j++){
+			if(strcmp(member[j].nama,member[j+1].nama)>0){
+				temp = member[j];
+				member[j] = member[j+1];
+				member[j+1] = temp;
+            }
+		}
+	}
+
+	for(int i = 0; i < 4; i++){
+		printf("%s ", member[i].nama);
+	}
 	
-   return (0);
+	return 0;
 }
 ```
--->
+Keterangan : 
+* `<string.h>` merupakan library yang menyimpan fungsi-fungsi yang digunakan untuk menangani string ataupun substring.
+* tipe data `Struct` dapat dipelajari pada [link ini](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/wiki/Modul-2.1:-Tipe-Data-Struct).
+* `strcmp` merupakan fungsi yang ada pada `string.h`.
 
 <!--
 ## Latihan Soal
@@ -151,7 +155,7 @@ int main()
    Descending       =  85  56  32  8  1
    ```
 
-2. Buatlah program menu koperasi yang dapat menginputkan nama produk dan harga produk, kemudian dapat menampilkan data tersebut, dan terdapat menu searching untuk mencari satu data serta dapat menampilkan hasil sorting dengan menggunakan metode Ascending maupun descending!!
+2. Buatlah program menu koperasi yang dapat menginputkan nama produk dan harga produk, kemudian dapat menampilkan data tersebut, dan terdapat menu searching untuk mencari data tertentu serta dapat menampilkan hasil sorting dengan menggunakan metode Ascending maupun descending!!
    <br>
    Note :
    * Anda dapat menggunakan tipe data bentukan ([Struct](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/wiki/Modul-2.1:-Tipe-Data-Struct)) yang isinya barang dan harga
