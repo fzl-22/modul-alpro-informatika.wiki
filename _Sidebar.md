@@ -9,4 +9,4 @@
 * [Modul 7 : Pointer](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/wiki/Modul-7-:-Pointer)
 * [Modul 8 : File Handling](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/wiki/Modul-8-:-File-Handling)
 * [Modul 9 : Sequential & Binary Search](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/wiki/Modul-9:-Sequential-&-Binary-Search)
-* [Modul 10 : Bubble Sort(https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/wiki/Modul-10-:-Bubble-Sort)
+* [Modul 10 : Bubble sort](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/wiki/Modul-10-:-Bubble-Sort)
