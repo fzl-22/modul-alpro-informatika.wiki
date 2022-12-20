@@ -138,7 +138,6 @@ Keterangan :
 * tipe data `Struct` dapat dipelajari pada [link ini](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/wiki/Modul-2.1:-Tipe-Data-Struct).
 * `strcmp` merupakan fungsi yang ada pada `string.h`.
 
-<!--
 ## Latihan Soal
 1. Buatlah Program Sorting Ascending dan Descending Berdasarkan angka yang diinputkan oleh user! <br>
    Input : 
@@ -191,4 +190,3 @@ Keterangan :
    Sorting Data Koprasi : <br>
    
    ![image](https://user-images.githubusercontent.com/90125356/208222110-40eb8e15-3808-4710-b670-8217f89fe117.png) <br>
--->
