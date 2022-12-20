@@ -93,6 +93,9 @@ int main()
 }
 ```
 
+# Buble Sort VS Quick Sort
+![](https://i.pinimg.com/originals/96/95/c6/9695c6e6e52483aa45102a3d5ae56461.gif)
+
 ## Contoh Bubble Sort (String)
 ```C
 #include <stdio.h>
