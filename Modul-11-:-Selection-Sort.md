@@ -98,7 +98,7 @@ Iterasi 10 : <br>
 (0, 1, 2, 3, 4, 5, 6, 7, 8, 9) → Tidak terjadi swap (Hasil Akhir)
 <br><br>
 
-##Contoh Selection Sort
+## Contoh Selection Sort
 ```C
 
 ```
