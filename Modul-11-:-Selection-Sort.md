@@ -5,4 +5,4 @@ Algoritma Selection Sort merupakan salah satu algoritma pengurutan data yang ber
 Salah satu alasan mengapa selection sort tidak efisien adalah karena ia memerlukan banyak operasi pertukaran untuk mengurutkan elemen-elemen data. Algoritma ini mencari elemen terkecil pada setiap iterasi dan menukarkannya dengan elemen pada indeks yang sesuai, yang berarti ia harus melakukan banyak pertukaran elemen untuk mengurutkan seluruh data. Selain itu, algoritma ini juga memerlukan banyak operasi perbandingan untuk mencari elemen terkecil pada setiap iterasi, yang dapat memperlambat proses pengurutan.
 
 ## Ilustrasi Selection Sort
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fs-satsangi.medium.com%2Finsertion-sort-selection-sort-and-bubble-sort-5eb16d55a4de&psig=AOvVaw0ZSo2aN8Vr5oDv8isNsYZh&ust=1672641179022000&source=images&cd=vfe&ved=0CBAQjRxqFwoTCMDfsJDgpfwCFQAAAAAdAAAAABAE)
+![](https://miro.medium.com/max/828/1*5WXRN62ddiM_Gcf4GDdCZg.gif)
