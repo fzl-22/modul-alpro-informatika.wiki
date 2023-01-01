@@ -108,7 +108,7 @@ int main(){
 	for(int i=0; i<10; i++){
 		//Anggap index ke i adalah angka terkecil
 		int indexNilaiMinimal=i;
-		//Looping untuk mencari angka yang terkecil dengan membandingkan angka satu per satu
+		//Looping untuk mencari angka yang terkecil dengan membandingkan setiap angka
 		for(int j=i; j<10; j++){
 			//Jika ada yang lebih kecil dari angka index ke indexNilaiMinimal
 			if(angka[j]<angka[indexNilaiMinimal]){
