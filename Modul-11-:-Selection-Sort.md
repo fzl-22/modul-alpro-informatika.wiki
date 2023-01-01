@@ -8,6 +8,6 @@ Salah satu alasan mengapa selection sort tidak efisien adalah karena ia memerluk
 
 ## Ilustrasi Selection Sort
 ![](https://codingconnect.net/wp-content/uploads/2016/09/Selection-Sort.gif)<br>
-Warna **merah** merupakan nilai paling kecil yang ditemukan saat ini, nilai ini dapat berubah apabila ditemukan nilai lain yang lebih kecil dalam satu iterasi, warna **biru** merupakan proses pencarian nilai terkecil pada list, dan warna **kuning** merupakan list yang telah diurutkan.
+Warna **merah** merupakan nilai paling kecil yang ditemukan saat ini, nilai ini dapat berubah apabila ditemukan nilai lain yang lebih kecil dalam satu iterasi, warna **biru** merupakan proses pencarian nilai terkecil pada list, dan warna **kuning** merupakan list yang telah diurutkan.<br>
 Untuk dapat lebih memahami ilustrasi di atas, mari kita pahami proses berjalannya ilustrasi tersebut dengan membedah proses dari tiap iterasinya.<br>
-Kita memiliki data [8, 5, 2, 6, 9, 3, 1, 4, 0, 7] dan kita mengurutkannya dengan metode ascending
+Kita memiliki data [8, 5, 2, 6, 9, 3, 1, 4, 0, 7] dan kita mengurutkannya dengan metode ascending.
