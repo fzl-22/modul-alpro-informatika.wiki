@@ -13,7 +13,17 @@ Untuk dapat lebih memahami ilustrasi di atas, mari kita pahami proses berjalanny
 Kita memiliki data [8, 5, 2, 6, 9, 3, 1, 4, 0, 7] dan kita mengurutkannya dengan metode ascending.<br><br>
 Angka di dalam kurung merupakan angka yang telah terurut.<br>
 Iterasi 1: <br>
-
+**8**, 5, 2, 6, 9, 3, 1, 4, 0, 7 → Min 8
+8, 5, 2, 6, 9, 3, 1, 4, 0, 7 → Min 5
+8, 5, 2, 6, 9, 3, 1, 4, 0, 7 → Min 2
+8, 5, 2, 6, 9, 3, 1, 4, 0, 7 → Min 2
+8, 5, 2, 6, 9, 3, 1, 4, 0, 7 → Min 2
+8, 5, 2, 6, 9, 3, 1, 4, 0, 7 → Min 2
+8, 5, 2, 6, 9, 3, 1, 4, 0, 7 → Min 1
+8, 5, 2, 6, 9, 3, 1, 4, 0, 7 → Min 1
+8, 5, 2, 6, 9, 3, 1, 4, 0, 7 → Min 0
+8, 5, 2, 6, 9, 3, 1, 4, 0, 7 → Min 0
+0, 5, 2, 6, 9, 3, 1, 4, 8, 7 → Swap 8 dan 0
 <br><br>
 Iterasi 2: <br>
 
