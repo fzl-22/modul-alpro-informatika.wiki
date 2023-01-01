@@ -127,3 +127,20 @@ int main(){
 	}
 }
 ```
+
+## Latihan Soal
+Buatlah program yang menerima input dari user berupa jumlah tim dan skor dari tim (3 skor). Jumlahkan skor dari tiap tim dan urutkan peringkat tim berdasarkan tim yang memiliki skor terbesar menggunakan selection sort. <br><br>
+Input :
+```C
+Jumlah Tim : 3
+Skor tim 1 : 30 40 20
+Skor tim 2 : 10 30 20
+Skor tim 3 : 80 50 40
+```
+
+Output :
+```C
+tim 3
+tim 1
+tim 2
+```
