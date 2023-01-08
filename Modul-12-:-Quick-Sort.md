@@ -52,7 +52,7 @@ Jika dilihat pada visualisasi di atas dapat diperhatikan bahwa bahwa algoritma q
 6. Membagi baris tersebut menajadi 2 partisi dengan pembagian index pivot - 1 dan index pivot + 1
 7. Kembali ke nomor 1 dan berhenti ketika semua data telah tersorting
 
-WARNING!!!! algoritma di atas hanya berlaku ketika kita memilih pivot pada index awal dan index akhir
+**WARNING!!!! algoritma di atas hanya berlaku ketika kita memilih pivot pada index awal dan index akhir**
 
 Berikut merupakan kode program quick sort dengan pivot pada index akhir : 
 ``````C
