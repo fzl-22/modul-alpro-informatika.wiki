@@ -70,22 +70,24 @@ int quicksort(int x, int y, int z[])
     {
         while (start < finish)
         {
-            while (z[start] <= z[pivot])
+            while (z[start] <= z[pivot]) // --> Mencari nilai yang lebih besar dari pivot
             {
                 start++;
             }
-            while (z[finish] > z[pivot])
+            while (z[finish] > z[pivot]) // --> Mencari nilai yang lebih kecil dari pivot
             {
                 finish--;
             }
-            if (start < finish)
+            if (start < finish) // --> Memastikan bahwa pencarian nilai lebih besar dan lebih kecil belum saling bertemu
             {
+                // Menukar nilai yang lebih besar dengan pivot dengan nilai yang lebih kecil dari pivot
                 temp = z[finish];
                 z[finish] = z[start];
                 z[start] = temp;
             }
         }
-        temp = z[pivot];
+        // Menukar nilai pivot dengan nilai pencarian nilai lebih kecil
+        temp = z[pivot]; 
         z[pivot] = z[finish];
         z[finish] = temp;
 
