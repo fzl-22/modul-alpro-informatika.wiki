@@ -134,7 +134,7 @@ ARRAY SESUDAH SORTING : 1 2 3 4 5 6 7 8 9 10
 
 Buatlah algoritma untuk mencari nilai tertinggi dari suatu array berukuran $N$ dengan memanfaatkan algoritma *quick sort*. Setelah itu, buatlah juga algoritma yang memanfaatkan algoritma *linear search* (*binary search* jika memungkinkan) untuk menyelesaikan persoalan yang sama. Kedua algoritma tersebut wajib dibuat dalam dua fungsi/prosedur yang berbeda. Selain itu, dilarang mengakali algoritma dengan memodifikasi fungsi `main` (kecuali input dan output). Terakhir, presentasikan program dan tentukan algoritma mana yang lebih efisien serta mengapa algoritma yang satu lebih efisien daripada algoritma lainnya dengan argumenmu sendiri.
 
-Note: algoritma yang ditulis tidak boleh mengubah nilai dan urutan dari array yang berada di fungsi `main`.
+Note: algoritma yang ditulis dalam fungsi/prosedur tidak boleh mengubah nilai dan urutan dari array yang berada di fungsi `main`.
 
 ### Input Format
 
