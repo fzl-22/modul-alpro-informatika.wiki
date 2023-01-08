@@ -41,4 +41,89 @@ Selain itu telah dijelaskan di awal bahwa Quick Sort merupakan devide & conquare
 
 Visualisasi dari berjalannya algoritma quick sort dapat dilihat pada gambar di bawah ini : 
 
-![image](https://user-images.githubusercontent.com/94579033/211185024-067b06eb-30b6-4455-b065-6128e33e57b8.png)
+![](https://www.tutorialspoint.com/data_structures_algorithms/images/quick_sort_partition_animation.gif)
+
+Jika dilihat pada visualisasi di atas dapat diperhatikan bahwa bahwa algoritma quick sort melakukan pengurutan sebagai berikut :
+1. Menentukkan nilai pivot
+2. Mencari nilai yang lebih besar dari pivot dari baris awal - akhir
+3. Mencari nilai yang lebih kecil dari pivot dari baris akhir - awal
+4. Melakukan penukaran nilai yang lebih besar dengan nilai yang lebih kecil dari pivot
+5. Jika pencarian nilai lebih kecil dan nilai yang lebih besar bertemu maka yang dilakukan adalah menukar lokasi terakhir pencarian nilai yang lebih kecil dengan nilai pivot
+6. Membagi baris tersebut menajadi 2 partisi dengan pembagian index pivot - 1 dan index pivot + 1
+7. Kembali ke nomor 1 dan berhenti ketika semua data telah tersorting
+
+WARNING!!!! algoritma di atas hanya berlaku ketika kita memilih pivot pada index awal dan index akhir
+
+Berikut merupakan kode program quick sort dengan pivot pada index akhir : 
+``````C
+#include <stdio.h>
+
+int quicksort(int x, int y, int z[])
+{
+
+    int start, finish, pivot, temp, cek;
+    start = x;
+    finish = y;
+    pivot = y;
+
+    if (start <= finish)
+    {
+        while (start < finish)
+        {
+            while (z[start] <= z[pivot])
+            {
+                start++;
+            }
+            while (z[finish] > z[pivot])
+            {
+                finish--;
+            }
+            if (start < finish)
+            {
+                temp = z[finish];
+                z[finish] = z[start];
+                z[start] = temp;
+            }
+        }
+        temp = z[pivot];
+        z[pivot] = z[finish];
+        z[finish] = temp;
+
+        quicksort(x, finish - 1, z);
+        quicksort(finish + 1, y, z);
+    }
+    else
+    {
+        return;
+    }
+}
+
+void tampil(int x[], int y)
+{
+    for (int a = 0; a < y; a++)
+    {
+        printf("%d ", x[a]);
+    }
+    puts(" ");
+}
+
+int main()
+{
+
+    int angka[] = {3, 5, 1, 4, 2, 6, 10, 7, 9, 8};
+    int jumlah = sizeof(angka) / sizeof(angka[0]);
+
+    printf("ARRAY SEBELUM SORTING : ");
+    tampil(angka, jumlah);
+
+    quicksort(0, jumlah - 1, &angka);
+
+    printf("ARRAY SESUDAH SORTING : ");
+    tampil(angka, jumlah);
+}
+``````
+Output : 
+``````
+ARRAY SEBELUM SORTING : 3 5 1 4 2 6 10 7 9 8  
+ARRAY SESUDAH SORTING : 1 2 3 4 5 6 7 8 9 10 
+``````
