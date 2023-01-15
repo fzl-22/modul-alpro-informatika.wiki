@@ -7,7 +7,7 @@ Cara kerja algoritma `Insertion Sort` dapat dilihat pada gambar di bawah ini :
 
 ![](https://upload.wikimedia.org/wikipedia/commons/9/9c/Insertion-sort-example.gif)
 
-![](https://media.geeksforgeeks.org/wp-content/uploads/insertion_sort-recursion.png)
+![](https://miro.medium.com/max/765/0*1zi2XtjiLXa3LYZh.PNG)
 
 Berikut merupakan kode program dari selection sort : 
 ``````C
