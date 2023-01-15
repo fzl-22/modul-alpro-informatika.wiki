@@ -4,6 +4,7 @@ Insertion sort merupakan salah satu jenis dari algoritma sorting yang masuk ke d
 Cara  kerja Insertion Sort sangatlah sederhana yaitu membandingkan sebuah elemen dengan elemen sebelumnya. Untuk ascending maka sebuah elemen akan dibandingkan apakah elemen tersebut lebih kecil dari elemen sebelumnya, jika iya maka penukaran element terjadi. 
 
 Cara kerja algoritma `Insertion Sort` dapat dilihat pada gambar di bawah ini : 
+
 ![](https://upload.wikimedia.org/wikipedia/commons/9/9c/Insertion-sort-example.gif)
 
 Berikut merupakan kode program dari selection sort : 
