@@ -12,3 +12,4 @@
 * [Modul 10 : Bubble Sort](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/wiki/Modul-10-:-Bubble-Sort)
 * [Modul 11 : Selection Sort](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/wiki/Modul-11-:-Selection-Sort)
 * [Modul 12 :  Quick Sort](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/wiki/Modul-12-:-Quick-Sort)
+* [Modul 13 : Insertion Sort](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/wiki/Modul-13-:-Insertion-Sort)
