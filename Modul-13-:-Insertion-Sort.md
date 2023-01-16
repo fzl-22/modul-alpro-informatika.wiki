@@ -92,7 +92,7 @@ Output :
 Karena `Insertion Sort` adalah sebuah algoritma, maka insertion sort dapat memiliki berbagai jenis versi kode program. 
 
 # Soal Latihan
-<!-- Bocchi adalah seorang siswa SMA introvert yang sedang menikmati liburan musim panasnya dirumah. Suatu hari karena bosan di rumah, Bocchi memilih untuk tidur namun tidak bisa, ia ingat suatu metode untuk tidur dengan menghitung sebuah baris angka. Namun, Bocchi bingung untuk menghitung baris angka dari kecil ke besar atau besar ke kecil. Untuk itu, Bocchi memilih mengkombinasikan keduanya. Bantu Bocchi untuk membuat sebuah baris angka yang mengkombinasikan kedua urutan baris angka tersebut dengan menggunakan insertion sort, sehingga Bocchi dapat tidur dengan nyenyak.
+Bocchi adalah seorang siswa SMA introvert yang sedang menikmati liburan musim panasnya dirumah. Suatu hari karena bosan di rumah, Bocchi memilih untuk tidur namun tidak bisa, ia ingat suatu metode untuk tidur dengan menghitung sebuah baris angka. Namun, Bocchi bingung untuk menghitung baris angka dari kecil ke besar atau besar ke kecil. Untuk itu, Bocchi memilih mengkombinasikan keduanya. Bantu Bocchi untuk membuat sebuah baris angka yang mengkombinasikan kedua urutan baris angka tersebut dengan menggunakan insertion sort, sehingga Bocchi dapat tidur dengan nyenyak.
 
 Input merupakan sebuah baris array yang terdiri dari angka seperti di bawah ini :  
 ``````
@@ -103,4 +103,3 @@ Output :
 Baris 1 : 1 1 2 2 3 3 4 4 5 5 9 9 8 8 7 7 6 6
 Baris 2 : 1 9 2 8 3 7 4 6 5 5 6 4 7 3 8 2 9 1 
 ``````
--->
