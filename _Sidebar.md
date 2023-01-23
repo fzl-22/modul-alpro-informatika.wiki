@@ -13,3 +13,4 @@
 * [Modul 11 : Selection Sort](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/wiki/Modul-11-:-Selection-Sort)
 * [Modul 12 :  Quick Sort](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/wiki/Modul-12-:-Quick-Sort)
 * [Modul 13 : Insertion Sort](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/wiki/Modul-13-:-Insertion-Sort)
+* [Modul 14 : Fungsi Rekursif](https://github.com/fzl-22/ALPRO-Informatika-ITTelkomSurabaya/wiki/Modul-14-:-Fungsi-Rekursif)
