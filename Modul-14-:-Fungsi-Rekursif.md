@@ -61,7 +61,7 @@ int main(){
 
     int result = power(basis, pangkat);
     
-    printf("Hasil dari %d^%d adalah $d", basis, pangkat, result);
+    printf("Hasil dari %d^%d adalah %d", basis, pangkat, result);
     return 0;
 }
 `````
