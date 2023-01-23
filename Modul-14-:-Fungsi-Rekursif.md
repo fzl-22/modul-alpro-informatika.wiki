@@ -45,8 +45,8 @@ Dengan observasi di atas, maka dapat dituliskan kode program fungsi $power(a, n)
 #include <stdio.h>
 
 int power(int a, int n){
-    if(n > 0) return a*power(a, n - 1); # recursive case
-    else return 1; # base case
+    if(n > 0) return a*power(a, n - 1); // recursive case
+    else return 1; // base case
 }
 
 int main(){
