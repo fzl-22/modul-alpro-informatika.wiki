@@ -26,7 +26,7 @@ FUNCTION bukaBoneka(BonekaMatryoshka):
 	END IF
 END FUNCTION
 ```
-## 2. Recursiive Dalam Struktur Data Stack
+## 2. Recursive Dalam Struktur Data Stack
 
 Untuk lebih memahami recursive maka akan lebih mudah jika divisualisasikan melalui struktur data stack, hal tersebut dikarenakan recursive merupakan salah satu implementasi dari sruktur data stack. Visualisasi struktur data stack pada recursive dapat dilihat pada gambar di bawah ini :
 
