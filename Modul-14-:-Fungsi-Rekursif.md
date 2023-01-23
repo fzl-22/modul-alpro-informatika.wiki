@@ -26,8 +26,15 @@ FUNCTION bukaBoneka(BonekaMatryoshka):
 	END IF
 END FUNCTION
 ```
+## 2. Revursive Dalam Struktur Data Stack
 
-## 2. Studi Kasus Fungsi Perpangkatan
+Untuk lebih memahami recursive maka akan lebih mudah jika divisualisasikan melalui struktur data stack, hal tersebut dikarenakan recursive merupakan salah satu implementasi dari sruktur data stack. Visualisasi struktur data stack pada recursive dapat dilihat pada gambar di bawah ini :
+
+![image](https://user-images.githubusercontent.com/94579033/211184617-93a2ac29-bcc1-4855-b39e-e4eb7c23cd44.png)
+
+Pada gambar kotak di atas merupakan kondisi ketika fungsi memanggil dirinya sendiri dan gambar kotak di bawah merupakan kondisi ketika base case telah ditemukan dan fungsi mulai melakukan return value.
+
+## 3. Studi Kasus Fungsi Perpangkatan
 
 Sebagai contoh, kita akan membuat fungsi rekursif untuk menghitung pangkat dari suatu bilangan bulat. Definisikan fungsi $power(a, n)$ adalah perpangkatan bilangan $a$ terhadap $n$. Atau dengan definisi lain, dinyatakan bahwa $power(a, n)$ adalah perkalian berulang bilangan $a$ sebanyak $n$-kali. Sehingga, dapat dituliskan sebagai berikut:
 
