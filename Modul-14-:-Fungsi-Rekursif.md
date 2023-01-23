@@ -1,6 +1,6 @@
 # Fungsi Rekursif
 
-Fungsi rekursif adalah fungsi yang memanggil dirinya sendiri. Masih bingung? Mari kita pahami maksud dari rekursi (*recursion*) terlebih dahulu!
+Fungsi rekursif adalah fungsi yang memanggil dirinya sendiri. Masih bingung? Mari kita pahami maksud dari rekursi (*recursion*) terlebih dahulu, baik secara intuitif maupun teknikal.
 
 ## 1. Konsep Rekursi: Recursive Case dan Base Case
 
