@@ -47,7 +47,7 @@ Dengan observasi di atas, maka dapat dituliskan kode program fungsi $power(a, n)
 int power(int a, int n){
     if(n > 0)       // recursive case
         return a*power(a, n - 1);
-    else if(n == 0) // base case
+    else            // base case
         return 1;
 }
 
