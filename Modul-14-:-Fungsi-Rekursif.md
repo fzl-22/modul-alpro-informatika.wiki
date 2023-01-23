@@ -72,3 +72,5 @@ int main(){
     return 0;
 }
 `````
+
+Dalam visualisasi dengan struktur data stack, studi kasus di atas dapat dilihat seperti pada gambar berikut:
