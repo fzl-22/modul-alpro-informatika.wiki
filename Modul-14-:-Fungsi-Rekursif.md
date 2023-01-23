@@ -34,7 +34,7 @@ Sebagai contoh, kita akan membuat fungsi rekursif untuk menghitung pangkat dari 
 [[https://github.com/fzl-22/ALPRO-SainsData-ITTelkomSurabaya/blob/master/images/power%20function%20equation.png]]
 
 Hal tersebut bisa kita buktikan dengan observasi sederhana seperti berikut:
-$$power(5,4)=5\times 5^3=5\times 5\times 5^2=5\times 5\times 5\times 5^1=5\times 5\times 5\times 5\times 5^0=5\times 5\times 5\times 5\times 1$$
+$$power(5,4)=5^4=5\times 5^3=5\times 5\times 5^2=5\times 5\times 5\times 5^1=5\times 5\times 5\times 5\times 5^0=5\times 5\times 5\times 5\times 1$$
 Perhatikan bahwa:
 - Fungsi $power(a, n)$ akan terus memanggil dirinya sendiri selama $n>0$ (**recursive case**)
 - Fungsi $power(a,n)$ akan berhenti memanggil dirinya sendiri saat $n=0$ (**base case**)
