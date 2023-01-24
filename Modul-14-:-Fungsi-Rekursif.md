@@ -76,4 +76,15 @@ int main(){
 ## Latihan Soal
 
 
-Buatlah sebuah fungsi `multiply(x, n)` yang mengembalikan nilai hasil dari `x` dikalikan dengan `n` dengan menggunakan rekursi, dengan `x` dan `n` adalah bilangan non-negatif. 
+1. Buatlah sebuah fungsi `multiply(x, n)` yang mengembalikan nilai hasil dari `x` dikalikan dengan `n` dengan menggunakan rekursi, dengan `x` dan `n` adalah bilangan non-negatif.
+
+2. Buatlah sebuah fungsi recursive `descending(n)` yang melakukan output angka descending dari 1 hingga n.
+
+Sample Input 
+``````
+5
+``````
+Sample Output
+``````
+1 2 3 4 5
+`````` 
