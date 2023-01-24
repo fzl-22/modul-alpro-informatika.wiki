@@ -88,7 +88,7 @@ int main(){
    10
    ``````
 
-2. Buatlah sebuah fungsi recursive `descending(n)` yang melakukan output angka descending dari 1 hingga n.
+2. Buatlah sebuah fungsi recursive `ascending(n)` yang melakukan output angka descending dari 1 hingga n.
 
    Sample Input 
    ``````
