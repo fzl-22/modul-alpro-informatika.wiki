@@ -72,3 +72,8 @@ int main(){
     return 0;
 }
 `````
+
+## Latihan Soal
+
+
+Buatlah sebuah fungsi `multiply(x, n)` yang mengembalikan nilai hasil dari `x` dikalikan dengan `n` dengan menggunakan rekursi, dengan `x` dan `n` adalah bilangan non-negatif. 
