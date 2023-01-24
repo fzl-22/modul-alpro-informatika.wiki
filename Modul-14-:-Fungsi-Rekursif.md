@@ -78,6 +78,16 @@ int main(){
 
 1. Buatlah sebuah fungsi `multiply(x, n)` yang mengembalikan nilai hasil dari `x` dikalikan dengan `n` dengan menggunakan rekursi, dengan `x` dan `n` adalah bilangan non-negatif.
 
+Sample Input
+``````
+5 
+2
+``````
+Sample Ouput
+``````
+10
+``````
+
 2. Buatlah sebuah fungsi recursive `descending(n)` yang melakukan output angka descending dari 1 hingga n.
 
 Sample Input 
